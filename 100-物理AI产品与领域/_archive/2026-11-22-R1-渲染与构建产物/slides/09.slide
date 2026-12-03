@@ -1,0 +1,66 @@
+<Slide style={{
+    width: '1280px',
+    height: '720px',
+    padding: '56px 60px',
+    background: '#FFFFFF',
+    flexDirection: 'column',
+    gap: '20px',
+}}>
+    <Box style={{ flexDirection: 'column', gap: '12px' }}>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: '12px' }}>
+            <Box style={{ width: '30px', height: '30px', background: '#193B5B', borderRadius: '3px', justifyContent: 'center', alignItems: 'center' }}>
+                <Text style={{ fontSize: '15px', fontWeight: 'bold', color: '#FFFFFF' }}>01</Text>
+            </Box>
+            <Text style={{ fontSize: '30px', fontWeight: 'bold', color: '#193B5B', lineHeight: '1.25', flex: '1' }}>
+                推翻带来的三个直接后果
+            </Text>
+        </Box>
+        <Box style={{ height: '1px', background: '#E7ECF0', width: '100%' }} />
+    </Box>
+    <Box style={{ flexDirection: 'row', gap: '20px', flex: '1' }}>
+        <Box style={{ flex: '1', flexDirection: 'column', gap: '12px' }}>
+            <Box style={{ flexDirection: 'column', gap: '9px', padding: '16px', background: '#FFFFFF', border: '1px solid #D5D9DF', borderRadius: '6px' }}>
+                <Text style={{ fontSize: '16px', fontWeight: 'bold', color: '#193B5B', lineHeight: '1.4' }}>
+                    后果一：工具真空不成立
+                </Text>
+                <Text style={{ fontSize: '15px', color: '#242D36', fontWeight: 'normal', lineHeight: '1.5' }}>
+                    可用理由收敛为两项：<b style="color:#B07D1F">闭环</b>与<b style="color:#B07D1F">可签字</b>，代码库已具备。
+                </Text>
+            </Box>            <Box style={{ flexDirection: 'column', gap: '9px', padding: '16px', background: '#FFFFFF', border: '1px solid #D5D9DF', borderRadius: '6px' }}>
+                <Text style={{ fontSize: '16px', fontWeight: 'bold', color: '#193B5B', lineHeight: '1.4' }}>
+                    后果二：客户清单改按「有无台架」重排
+                </Text>
+                <Text style={{ fontSize: '15px', color: '#242D36', fontWeight: 'normal', lineHeight: '1.5' }}>
+                    现 57 家按行业划分，未覆盖无台架企业 —— 该部分此前未纳入。
+                </Text>
+            </Box>
+        </Box>
+        <Box style={{ flex: '1', flexDirection: 'column', gap: '12px' }}>
+            <Box style={{ flexDirection: 'column', gap: '9px', padding: '16px', background: '#FFFFFF', border: '1px dashed #D8C0C0', borderRadius: '6px' }}>
+                <Text style={{ fontSize: '16px', fontWeight: 'bold', color: '#8A1E1E', lineHeight: '1.4' }}>
+                    后果三：直客模式的资质前置
+                </Text>
+                <Text style={{ fontSize: '15px', color: '#242D36', fontWeight: 'normal', lineHeight: '1.5' }}>
+                    三项资质均不满足 —— 需走代理体系，或聚焦他人未覆盖的交付段。
+                </Text>
+            </Box>            <Box style={{ flexDirection: 'column', gap: '9px', padding: '16px', background: '#FFFFFF', border: '1px solid #D5D9DF', borderRadius: '6px' }}>
+                <Text style={{ fontSize: '16px', fontWeight: 'bold', color: '#2F6B4F', lineHeight: '1.4' }}>
+                    三条推翻的作用
+                </Text>
+            <Box style={{ flexDirection: 'column', gap: '7px' }}>
+                <Box style={{ flexDirection: 'row', gap: '9px', alignItems: 'flex-start' }}>
+                    <Box style={{ width: '5px', height: '5px', background: '#7896B2', marginTop: '8px', borderRadius: '3px' }} />
+                    <Text style={{ fontSize: '15px', color: '#5B6B7B', lineHeight: '1.5', flex: '1' }}>作用一：把「做什么」从假设变为可判定项</Text>
+                </Box>                <Box style={{ flexDirection: 'row', gap: '9px', alignItems: 'flex-start' }}>
+                    <Box style={{ width: '5px', height: '5px', background: '#7896B2', marginTop: '8px', borderRadius: '3px' }} />
+                    <Text style={{ fontSize: '15px', color: '#5B6B7B', lineHeight: '1.5', flex: '1' }}>作用二：每条推翻对应一个具体动作项</Text>
+                </Box>            </Box>
+            </Box>
+        </Box>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: '60px', right: '60px', bottom: '26px', flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+        <Text style={{ fontSize: '13px', color: '#8A97A5' }}>本页为讲稿 1.x 的收敛页 ｜ 无新增数据</Text>
+        <Text style={{ fontSize: '13px', color: '#8A97A5' }}>9 / 29</Text>
+    </Box>
+</Slide>

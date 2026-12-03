@@ -1,0 +1,78 @@
+<Slide style={{
+    width: '1280px',
+    height: '720px',
+    padding: '56px 60px',
+    background: '#FFFFFF',
+    flexDirection: 'column',
+    gap: '20px',
+}}>
+    <Box style={{ flexDirection: 'column', gap: '12px' }}>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: '12px' }}>
+            <Box style={{ width: '30px', height: '30px', background: '#193B5B', borderRadius: '3px', justifyContent: 'center', alignItems: 'center' }}>
+                <Text style={{ fontSize: '15px', fontWeight: 'bold', color: '#FFFFFF' }}>01</Text>
+            </Box>
+            <Text style={{ fontSize: '30px', fontWeight: 'bold', color: '#193B5B', lineHeight: '1.25', flex: '1' }}>
+                推翻② · 排除法：3.64 亿 ÷ 14.75 亿 = 24.7%
+            </Text>
+        </Box>
+        <Box style={{ height: '1px', background: '#E7ECF0', width: '100%' }} />
+    </Box>
+    <Box style={{ flexDirection: 'row', gap: '22px', flex: '1' }}>
+        <Box style={{ flex: '1.4', flexDirection: 'column', gap: '11px' }}>
+            <Table
+                style={{ width: '100%', height: '280px' }}
+                defaultTextStyle={{ fontSize: '15px', textAlign: 'left', color: '#242D36' }}
+                defaultCellStyle={{
+                    border: {
+                        left: { width: 1, color: '#E7ECF0' },
+                        right: { width: 1, color: '#E7ECF0' },
+                        top: { width: 1, color: '#E7ECF0' },
+                        bottom: { width: 1, color: '#E7ECF0' },
+                    },
+                    padding: '8px 12px',
+                    verticalAlign: 'middle',
+                }}
+                columnWidths={[1.7, 1.5, 1.4, 1.1]}
+                cells={[[{"text": "公司", "textStyle": {"bold": true, "color": "#FFFFFF"}, "cellStyle": {"background": {"color": "#193B5B"}}}, {"text": "2025 营收", "textStyle": {"bold": true, "color": "#FFFFFF"}, "cellStyle": {"background": {"color": "#193B5B"}}}, {"text": "2025 研发费用", "textStyle": {"bold": true, "color": "#FFFFFF"}, "cellStyle": {"background": {"color": "#193B5B"}}}, {"text": "研发费用率", "textStyle": {"bold": true, "color": "#FFFFFF"}, "cellStyle": {"background": {"color": "#193B5B"}}}], [{"text": "星宇车灯 601799", "textStyle": {}, "cellStyle": {}}, {"text": "152.57 亿", "textStyle": {}, "cellStyle": {}}, {"text": "8.837 亿", "textStyle": {}, "cellStyle": {}}, {"text": "5.79%", "textStyle": {}, "cellStyle": {}}], [{"text": "九州风神 874058", "textStyle": {}, "cellStyle": {}}, {"text": "10.53 亿（−11.66%）", "textStyle": {}, "cellStyle": {}}, {"text": "0.820 亿", "textStyle": {}, "cellStyle": {}}, {"text": "7.79%", "textStyle": {}, "cellStyle": {}}], [{"text": "飞荣达 300602", "textStyle": {}, "cellStyle": {}}, {"text": "65.27 亿", "textStyle": {}, "cellStyle": {}}, {"text": "3.510 亿", "textStyle": {}, "cellStyle": {}}, {"text": "5.38%", "textStyle": {}, "cellStyle": {}}], [{"text": "中石科技 300684", "textStyle": {}, "cellStyle": {}}, {"text": "18.35 亿", "textStyle": {}, "cellStyle": {}}, {"text": "1.018 亿", "textStyle": {}, "cellStyle": {}}, {"text": "5.55%", "textStyle": {}, "cellStyle": {}}], [{"text": "思泉新材 301489", "textStyle": {}, "cellStyle": {}}, {"text": "—", "textStyle": {}, "cellStyle": {}}, {"text": "0.564 亿", "textStyle": {}, "cellStyle": {}}, {"text": "—", "textStyle": {}, "cellStyle": {}}], [{"text": "合计", "textStyle": {}, "cellStyle": {}}, {"text": "", "textStyle": {}, "cellStyle": {}}, {"text": "14.75 亿", "textStyle": {}, "cellStyle": {}}, {"text": "", "textStyle": {}, "cellStyle": {}}]]}
+            />
+                <Text style={{ fontSize: '13px', color: '#8A97A5', fontWeight: 'normal', lineHeight: '1.5' }}>
+                    法定披露（年报）｜ 算术可复核
+                </Text>
+        </Box>
+        <Box style={{ flex: '1', flexDirection: 'column', gap: '12px' }}>
+            <Box style={{ flexDirection: 'column', gap: '9px', padding: '16px', background: '#FFFFFF', border: '1px solid #D5D9DF', borderRadius: '6px' }}>
+                <Text style={{ fontSize: '16px', fontWeight: 'bold', color: '#193B5B', lineHeight: '1.4' }}>
+                    排除法测算
+                </Text>
+            <Box style={{ flexDirection: 'column', gap: '7px' }}>
+                <Box style={{ flexDirection: 'row', gap: '9px', alignItems: 'flex-start' }}>
+                    <Box style={{ width: '5px', height: '5px', background: '#7896B2', marginTop: '8px', borderRadius: '3px' }} />
+                    <Text style={{ fontSize: '15px', color: '#5B6B7B', lineHeight: '1.5', flex: '1' }}>IDC：2025 中国电子散热<b>仿真软件</b>市场 <b style="color:#B07D1F">3.64 亿元</b></Text>
+                </Box>                <Box style={{ flexDirection: 'row', gap: '9px', alignItems: 'flex-start' }}>
+                    <Box style={{ width: '5px', height: '5px', background: '#7896B2', marginTop: '8px', borderRadius: '3px' }} />
+                    <Text style={{ fontSize: '15px', color: '#5B6B7B', lineHeight: '1.5', flex: '1' }}>若国内最有钱、最愿意买软件的这 5 家要撑起它，需占研发费 <b style="color:#8A1E1E">24.7%</b></Text>
+                </Box>                <Box style={{ flexDirection: 'row', gap: '9px', alignItems: 'flex-start' }}>
+                    <Box style={{ width: '5px', height: '5px', background: '#7896B2', marginTop: '8px', borderRadius: '3px' }} />
+                    <Text style={{ fontSize: '15px', color: '#5B6B7B', lineHeight: '1.5', flex: '1' }}>对应 24.7% 研发费用率 —— 高于常见硬件企业可承受区间</Text>
+                </Box>            </Box>
+            </Box>            <Box style={{ flexDirection: 'column', gap: '9px', padding: '16px', background: '#FFFFFF', border: '1px dashed #D8C0C0', borderRadius: '6px' }}>
+                <Text style={{ fontSize: '16px', fontWeight: 'bold', color: '#8A1E1E', lineHeight: '1.4' }}>
+                    池子归属判定
+                </Text>
+            <Box style={{ flexDirection: 'column', gap: '7px' }}>
+                <Box style={{ flexDirection: 'row', gap: '9px', alignItems: 'flex-start' }}>
+                    <Box style={{ width: '5px', height: '5px', background: '#7896B2', marginTop: '8px', borderRadius: '3px' }} />
+                    <Text style={{ fontSize: '14px', color: '#5B6B7B', lineHeight: '1.5', flex: '1' }}>军工院所 / 主机厂 / 海外 — 三类当前均无公开采购证据</Text>
+                </Box>                <Box style={{ flexDirection: 'row', gap: '9px', alignItems: 'flex-start' }}>
+                    <Box style={{ width: '5px', height: '5px', background: '#7896B2', marginTop: '8px', borderRadius: '3px' }} />
+                    <Text style={{ fontSize: '14px', color: '#5B6B7B', lineHeight: '1.5', flex: '1' }}>★ 缺五参数：目标企业有效总数、可购买团队数、年度可执行支出、采购周期、赢单概率</Text>
+                </Box>            </Box>
+            </Box>
+        </Box>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: '60px', right: '60px', bottom: '26px', flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+        <Text style={{ fontSize: '13px', color: '#8A97A5' }}>一手来源：A股 2025 年报研发费用 ｜ 讲稿 1.2 · 1分40秒</Text>
+        <Text style={{ fontSize: '13px', color: '#8A97A5' }}>6 / 29</Text>
+    </Box>
+</Slide>

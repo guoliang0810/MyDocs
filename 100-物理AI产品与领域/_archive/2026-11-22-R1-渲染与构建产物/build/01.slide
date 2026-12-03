@@ -1,0 +1,96 @@
+<Slide style={{
+    width: '1280px',
+    height: '720px',
+    padding: '56px 60px',
+    background: '#FFFFFF',
+    flexDirection: 'column',
+    justifyContent: 'space-between',
+}}>
+    <Box style={{
+        flexDirection: 'column',
+        gap: '28px',
+    }}>
+        <Box style={{
+            flexDirection: 'row',
+            alignItems: 'center',
+            gap: '14px',
+        }}>
+            <Box style={{ width: '44px', height: '6px', background: '#B07D1F' }} />
+            <Text style={{ fontSize: '16px', color: '#7896B2', letterSpacing: '3px' }}>
+                战略与投资部 · 行业研究
+            </Text>
+        </Box>
+
+        <Box style={{
+            flexDirection: 'column',
+            gap: '18px',
+            maxWidth: '960px',
+        }}>
+            <Text style={{
+                fontSize: '62px',
+                fontWeight: 'bold',
+                color: '#193B5B',
+                lineHeight: '1.15',
+            }}>
+                散热调研汇报
+            </Text>
+            <Text style={{
+                fontSize: '26px',
+                color: '#242D36',
+                lineHeight: '1.5',
+            }}>
+                三条被推翻的判断，与三个需要您拍板的决定
+            </Text>
+            <Box style={{
+                flexDirection: 'row',
+                gap: '12px',
+                marginTop: '6px',
+            }}>
+                <Box style={{
+                    padding: '8px 16px',
+                    border: '1px solid #D5D9DF',
+                    borderRadius: '4px',
+                    background: '#FFFFFF',
+                }}>
+                    <Text style={{ fontSize: '15px', color: '#5B6B7B' }}>3 份研究文档</Text>
+                </Box>
+                <Box style={{
+                    padding: '8px 16px',
+                    border: '1px solid #D5D9DF',
+                    borderRadius: '4px',
+                    background: '#FFFFFF',
+                }}>
+                    <Text style={{ fontSize: '15px', color: '#5B6B7B' }}>4 份一手取证原文</Text>
+                </Box>
+                <Box style={{
+                    padding: '8px 16px',
+                    border: '1px solid #D5D9DF',
+                    borderRadius: '4px',
+                    background: '#FFFFFF',
+                }}>
+                    <Text style={{ fontSize: '15px', color: '#5B6B7B' }}>781KB 结构化证据台账</Text>
+                </Box>
+            </Box>
+        </Box>
+    </Box>
+
+    <Box style={{
+        flexDirection: 'column',
+        gap: '10px',
+    }}>
+        <Box style={{ height: '1px', background: '#E7ECF0', width: '100%' }} />
+        <Box style={{
+            flexDirection: 'row',
+            justifyContent: 'space-between',
+            alignItems: 'flex-end',
+            width: '100%',
+        }}>
+            <Text style={{ fontSize: '15px', color: '#5B6B7B' }}>
+                汇报人：刘国亮（产品负责人 / 前置交付工程师）
+            </Text>
+            <Text style={{ fontSize: '15px', color: '#5B6B7B' }}>
+                2026 年 10 月 29 日
+            </Text>
+        </Box>
+    </Box>
+</Slide>

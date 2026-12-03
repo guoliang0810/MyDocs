@@ -1,0 +1,93 @@
+<Slide style={{
+    width: '1280px',
+    height: '720px',
+    padding: '56px 60px',
+    background: '#FFFFFF',
+    flexDirection: 'column',
+    gap: '20px',
+}}>
+    <Box style={{ flexDirection: 'column', gap: '12px' }}>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: '12px' }}>
+            <Box style={{ width: '30px', height: '30px', background: '#193B5B', borderRadius: '3px', justifyContent: 'center', alignItems: 'center' }}>
+                <Text style={{ fontSize: '15px', fontWeight: 'bold', color: '#FFFFFF' }}>05</Text>
+            </Box>
+            <Text style={{ fontSize: '30px', fontWeight: 'bold', color: '#193B5B', lineHeight: '1.25', flex: '1' }}>
+                四个独占失效模式 —— 低 k 结构件是一维热阻法不可解的缺口
+            </Text>
+        </Box>
+        <Box style={{ height: '1px', background: '#E7ECF0', width: '100%' }} />
+    </Box>
+
+    <Box style={{ flexDirection: 'column', gap: '12px', flex: '1' }}>
+        <Table
+            style={{ width: '100%', height: '290px' }}
+            defaultTextStyle={{ fontSize: '12px', textAlign: 'left', color: '#242D36' }}
+            defaultCellStyle={{
+                border: {
+                    left: { width: 1, color: '#E7ECF0' },
+                    right: { width: 1, color: '#E7ECF0' },
+                    top: { width: 1, color: '#E7ECF0' },
+                    bottom: { width: 1, color: '#E7ECF0' },
+                },
+                padding: '6px 11px',
+                verticalAlign: 'middle',
+            }}
+            columnWidths={[1.2, 3.4, 2.0, 1.4]}
+            cells={[
+                [
+                    { text: '失效模式', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#193B5B' } } },
+                    { text: '现象（逐字 / 数据）', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#193B5B' } } },
+                    { text: '传统方法为何解不了', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#193B5B' } } },
+                    { text: '对应能力', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#193B5B' } } },
+                ],
+                [
+                    { text: '界面热阻未知' },
+                    { text: '「你以为硅脂是 3.5 W/m·K，实际上它在 85℃ 下只表现出 1.2」' },
+                    { text: '热阻网络要求预先给定界面热阻 —— 而它正是待设计的未知量' },
+                    { text: '界面热阻参数化建模' },
+                ],
+                [
+                    { text: '展热路径未设计' },
+                    { text: 'k≈0.5 W/(m·K) 结构件中，热流如何展开本身是设计变量' },
+                    { text: '一维网络无法表达路径拓扑' },
+                    { text: '展热路径优化' },
+                ],
+                [
+                    { text: '假设错而非精度错' },
+                    { text: '「仿真预测 110℃，实测 128℃，偏差 18℃…不是微调参数能解决的小问题。如果模型本身的热传导路径假设是错的，那所有基于这个模型做的设计决策全部都要重新审视」' },
+                    { text: '加余量掩盖不了路径错误' },
+                    { text: '模型假设可追溯 + 可签字' },
+                ],
+                [
+                    { text: '无实测可对标' },
+                    { text: '「未经校准的模型在不同工况下平均误差达 9.3℃，而校准后的模型误差稳定在 1.2℃ 以内」；可接受误差带 ±5%~±15%' },
+                    { text: '没有台架就永远无法校准' },
+                    { text: '闭环工作流 + 不确定度边界' },
+                ],
+            ]}
+        />
+        <Box style={{ flexDirection: 'row', gap: '18px', flex: '1' }}>
+            <Box style={{ flex: '1', flexDirection: 'column', gap: '8px', padding: '15px', background: '#193B5B', borderRadius: '6px' }}>
+                <Text style={{ fontSize: '14px', fontWeight: 'bold', color: '#C6D5E2' }}>
+                    ⭐ 护城河的正式表述
+                </Text>
+                <Text style={{ fontSize: '13px', fontWeight: 'bold', color: '#FFFFFF', lineHeight: '1.5' }}>
+                    在 k≈0.5 W/(m·K) 的结构件场景中，界面热阻与展热路径本身是待设计的未知量，而热阻网络要求你预先给定它 —— 这是 Excel 一维方法在原理上不可解、FNO+CHT 可解的唯一真实缺口。
+                </Text>
+            </Box>
+            <Box style={{ flex: '1', flexDirection: 'column', gap: '8px', padding: '15px', border: '1px dashed #D8C0C0', borderRadius: '6px' }}>
+                <Text style={{ fontSize: '14px', fontWeight: 'bold', color: '#8A1E1E' }}>
+                    ⭐ 需要同时承认的事实
+                </Text>
+                <Text style={{ fontSize: '12px', color: '#5B6B7B', lineHeight: '1.5' }}>
+                    热阻网络在很多工况误差仅 1.31%–10.7%（含 LED 热管 1.31%、变压器 2.9%/10.7% 两处一手期刊证据）。所以命题不是「更准的仿真」，而是「把 Excel 原理上给不出的一维解，变成可签字的三维解」。
+                </Text>
+            </Box>
+        </Box>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: '60px', right: '60px', bottom: '26px', flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+        <Text style={{ fontSize: '13px', color: '#8A97A5' }}>一手来源：取证3 立即动作 3 + 取证4 D/C 段 ｜ 讲稿 六 · 3分钟</Text>
+        <Text style={{ fontSize: '13px', color: '#8A97A5' }}>31 / 36</Text>
+    </Box>
+</Slide>

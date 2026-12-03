@@ -1,0 +1,21 @@
+## 交付方法论索引
+  200-FDE交付与客户学习\010-交付方法论\交付方法论索引.md
+## 交付说明与报告规范
+  <none>
+## PoC验收模板
+  <none>
+## 验证证据矩阵
+  <none>
+## 01-散热行业与业务机会主报告
+  <none>
+## 00-散热调研文件索引-2026-10-28
+  <none>
+## README
+  200-FDE交付与客户学习\020-客户档案\README.md
+  200-FDE交付与客户学习\030-会议与复盘\README.md
+  220-AI工程与智能体学习\020-agent学习教程\README.md
+  220-AI工程与智能体学习\030-实战笔记\README.md
+  400-分享\02-vibe coding分享\.build\structure-film\node_modules\@img\colour\README.md
+  400-分享\02-vibe coding分享\.build\structure-film\node_modules\@img\sharp-win32-x64\README.md
+  400-分享\02-vibe coding分享\.build\structure-film\node_modules\@napi-rs\canvas\README.md
+  400-分享\02-vibe coding分享\.build\structure-film\node_modules\@napi-rs\canvas-win32-x64-msvc\README.md

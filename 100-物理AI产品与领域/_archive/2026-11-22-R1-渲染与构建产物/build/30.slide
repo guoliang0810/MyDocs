@@ -1,0 +1,46 @@
+<Slide style={{
+    width: '1280px',
+    height: '720px',
+    padding: '56px 60px',
+    background: '#FFFFFF',
+    flexDirection: 'column',
+    justifyContent: 'space-between',
+}}>
+    <Box style={{ flexDirection: 'column', gap: '10px' }}>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: '14px' }}>
+            <Box style={{ width: '44px', height: '6px', background: '#B07D1F' }} />
+            <Text style={{ fontSize: '16px', color: '#7896B2', letterSpacing: '3px' }}>05</Text>
+        </Box>
+        <Text style={{ fontSize: '54px', fontWeight: 'bold', color: '#193B5B', lineHeight: '1.2' }}>
+            护城河与我们的切入
+        </Text>
+        <Text style={{ fontSize: '20px', color: '#5B6B7B', lineHeight: '1.5', marginTop: '4px' }}>
+            AI 解决不了什么已经清楚了。那我们的护城河在哪儿，怎么切进去？
+        </Text>
+    </Box>
+
+    <Box style={{ flexDirection: 'column', gap: '20px', padding: '32px 36px', background: '#193B5B', borderRadius: '8px' }}>
+            <Box style={{ flexDirection: 'row', gap: '12px', alignItems: 'flex-start' }}>
+                <Box style={{ width: '6px', height: '6px', background: '#B07D1F', marginTop: '9px', borderRadius: '3px' }} />
+                <Text style={{ fontSize: '19px', color: '#FFFFFF', lineHeight: '1.5', flex: '1' }}>
+                    护城河不在算法　<span style={{ color: '#9FB6CA', fontSize: '16px' }}>在四个独占失效模式：界面热阻、展热路径、假设错、无台架</span>
+                </Text>
+            </Box>
+            <Box style={{ flexDirection: 'row', gap: '12px', alignItems: 'flex-start' }}>
+                <Box style={{ width: '6px', height: '6px', background: '#B07D1F', marginTop: '9px', borderRadius: '3px' }} />
+                <Text style={{ fontSize: '19px', color: '#FFFFFF', lineHeight: '1.5', flex: '1' }}>
+                    唯一真实缺口　<span style={{ color: '#9FB6CA', fontSize: '16px' }}>k≈0.5 结构件中，热阻网络原理上给不出一维解</span>
+                </Text>
+            </Box>
+            <Box style={{ flexDirection: 'row', gap: '12px', alignItems: 'flex-start' }}>
+                <Box style={{ width: '6px', height: '6px', background: '#B07D1F', marginTop: '9px', borderRadius: '3px' }} />
+                <Text style={{ fontSize: '19px', color: '#FFFFFF', lineHeight: '1.5', flex: '1' }}>
+                    切入方式　<span style={{ color: '#9FB6CA', fontSize: '16px' }}>公信力 → 定价锚 → 交付盲测，每步自带证伪条件</span>
+                </Text>
+            </Box>
+    </Box>
+    <Box style={{ position: 'absolute', left: '60px', right: '60px', bottom: '26px', flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+        <Text style={{ fontSize: '13px', color: '#8A97A5' }}>六段：5 分钟</Text>
+        <Text style={{ fontSize: '13px', color: '#8A97A5' }}>30 / 36</Text>
+    </Box>
+</Slide>

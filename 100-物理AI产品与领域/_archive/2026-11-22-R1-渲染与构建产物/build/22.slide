@@ -1,0 +1,65 @@
+<Slide style={{
+    width: '1280px',
+    height: '720px',
+    padding: '56px 60px',
+    background: '#FFFFFF',
+    flexDirection: 'column',
+    gap: '20px',
+}}>
+    <Box style={{ flexDirection: 'column', gap: '12px' }}>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: '12px' }}>
+            <Box style={{ width: '30px', height: '30px', background: '#193B5B', borderRadius: '3px', justifyContent: 'center', alignItems: 'center' }}>
+                <Text style={{ fontSize: '15px', fontWeight: 'bold', color: '#FFFFFF' }}>03</Text>
+            </Box>
+            <Text style={{ fontSize: '30px', fontWeight: 'bold', color: '#193B5B', lineHeight: '1.25', flex: '1' }}>
+                坐标系对比与同型号多工况容量差异
+            </Text>
+        </Box>
+        <Box style={{ height: '1px', background: '#E7ECF0', width: '100%' }} />
+    </Box>
+    <Box style={{ flexDirection: 'column', gap: '13px', flex: '1' }}>
+            <Table
+                style={{ width: '100%', height: '190px' }}
+                defaultTextStyle={{ fontSize: '15px', textAlign: 'left', color: '#242D36' }}
+                defaultCellStyle={{
+                    border: {
+                        left: { width: 1, color: '#E7ECF0' },
+                        right: { width: 1, color: '#E7ECF0' },
+                        top: { width: 1, color: '#E7ECF0' },
+                        bottom: { width: 1, color: '#E7ECF0' },
+                    },
+                    padding: '8px 12px',
+                    verticalAlign: 'middle',
+                }}
+                columnWidths={[1.1, 2.2, 3.4]}
+                cells={[[{"text": "", "textStyle": {"bold": true, "color": "#FFFFFF"}, "cellStyle": {"background": {"color": "#193B5B"}}}, {"text": "旧坐标系", "textStyle": {"bold": true, "color": "#FFFFFF"}, "cellStyle": {"background": {"color": "#193B5B"}}}, {"text": "新坐标系", "textStyle": {"bold": true, "color": "#FFFFFF"}, "cellStyle": {"background": {"color": "#193B5B"}}}], [{"text": "机柜功率", "textStyle": {}, "cellStyle": {}}, {"text": "风冷上限约 20 kW", "textStyle": {}, "cellStyle": {}}, {"text": "当前 AI 训练机柜 100 kW+，下一代 130–140 kW", "textStyle": {}, "cellStyle": {}}], [{"text": "卖法", "textStyle": {}, "cellStyle": {}}, {"text": "卖件，元/件，比价", "textStyle": {}, "cellStyle": {}}, {"text": "卖系统，元/kW、元/柜，集采入围", "textStyle": {}, "cellStyle": {}}], [{"text": "技术前沿", "textStyle": {}, "cellStyle": {}}, {"text": "翅片优化", "textStyle": {}, "cellStyle": {}}, {"text": "冷板—CDU—管路—冷却液—控制", "textStyle": {}, "cellStyle": {}}], [{"text": "隐含漏算", "textStyle": {}, "cellStyle": {}}, {"text": "只算材料件", "textStyle": {}, "cellStyle": {}}, {"text": "★ 漏掉 CDU、管路、快接、冷却液、调试运维 — 常占液冷系统价值一半以上", "textStyle": {}, "cellStyle": {}}]]}
+            />
+                <Text style={{ fontSize: '16px', color: '#B07D1F', fontWeight: 'bold', lineHeight: '1.5' }}>
+                    ★ 以 2025 年结构件市场推 2028 年结论将产生方向性偏差。
+                </Text>
+                <Text style={{ fontSize: '16px', color: '#242D36', fontWeight: 'bold', lineHeight: '1.5' }}>
+                    同一型号在不同工况下的容量差异（台达 GoCool-1500）
+                </Text>
+            <Table
+                style={{ width: '100%', height: '175px' }}
+                defaultTextStyle={{ fontSize: '14px', textAlign: 'left', color: '#242D36' }}
+                defaultCellStyle={{
+                    border: {
+                        left: { width: 1, color: '#E7ECF0' },
+                        right: { width: 1, color: '#E7ECF0' },
+                        top: { width: 1, color: '#E7ECF0' },
+                        bottom: { width: 1, color: '#E7ECF0' },
+                    },
+                    padding: '8px 12px',
+                    verticalAlign: 'middle',
+                }}
+                columnWidths={[1.4, 1.2, 1.1, 1.3, 1.4]}
+                cells={[[{"text": "台达 GoCool-1500", "textStyle": {"bold": true, "color": "#FFFFFF"}, "cellStyle": {"background": {"color": "#193B5B"}}}, {"text": "散热容量", "textStyle": {"bold": true, "color": "#FFFFFF"}, "cellStyle": {"background": {"color": "#193B5B"}}}, {"text": "逼近温差", "textStyle": {"bold": true, "color": "#FFFFFF"}, "cellStyle": {"background": {"color": "#193B5B"}}}, {"text": "二次流量", "textStyle": {"bold": true, "color": "#FFFFFF"}, "cellStyle": {"background": {"color": "#193B5B"}}}, {"text": "比流量", "textStyle": {"bold": true, "color": "#FFFFFF"}, "cellStyle": {"background": {"color": "#193B5B"}}}], [{"text": "", "textStyle": {}, "cellStyle": {}}, {"text": "1500 kW", "textStyle": {}, "cellStyle": {}}, {"text": "6℃", "textStyle": {}, "cellStyle": {}}, {"text": "1500 L/min", "textStyle": {}, "cellStyle": {}}, {"text": "1.0 L/min/kW", "textStyle": {}, "cellStyle": {}}], [{"text": "", "textStyle": {}, "cellStyle": {}}, {"text": "1375 kW", "textStyle": {}, "cellStyle": {}}, {"text": "6℃", "textStyle": {}, "cellStyle": {}}, {"text": "1650 L/min", "textStyle": {}, "cellStyle": {}}, {"text": "1.2 L/min/kW", "textStyle": {}, "cellStyle": {}}], [{"text": "", "textStyle": {}, "cellStyle": {}}, {"text": "1250 kW", "textStyle": {}, "cellStyle": {}}, {"text": "5℃", "textStyle": {}, "cellStyle": {}}, {"text": "1500 L/min", "textStyle": {}, "cellStyle": {}}, {"text": "1.2 L/min/kW", "textStyle": {}, "cellStyle": {}}], [{"text": "同一型号", "textStyle": {}, "cellStyle": {}}, {"text": "1016 kW", "textStyle": {}, "cellStyle": {}}, {"text": "4℃", "textStyle": {}, "cellStyle": {}}, {"text": "1524 L/min", "textStyle": {}, "cellStyle": {}}, {"text": "1.5 L/min/kW", "textStyle": {}, "cellStyle": {}}]]}
+            />
+    </Box>
+
+    <Box style={{ position: 'absolute', left: '60px', right: '60px', bottom: '26px', flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+        <Text style={{ fontSize: '13px', color: '#8A97A5' }}>一手来源：台达官方规格页 ｜ 讲稿 3.2 + 4.4 · 1.5分钟</Text>
+        <Text style={{ fontSize: '13px', color: '#8A97A5' }}>22 / 36</Text>
+    </Box>
+</Slide>

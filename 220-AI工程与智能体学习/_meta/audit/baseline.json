@@ -1,0 +1,1253 @@
+{
+  "summary": {
+    "label": "baseline",
+    "generated_at": "2026-11-22T21:38:06",
+    "root": "C:\\Users\\liuguoliang\\Desktop\\MyDocs\\220-AI工程与智能体学习",
+    "files": 43,
+    "chars": 66133,
+    "non_ws_chars": 56408,
+    "structured_units": 1754,
+    "info_points": 1359,
+    "structure_density_per_1k": 26.52,
+    "info_density_per_1k": 20.55,
+    "avg_chars_per_file": 1538.0,
+    "issues": 65,
+    "issue_counts": {
+      "wiki_broken": 5,
+      "wiki_stale_prefix": 18,
+      "missing_frontmatter": 42
+    },
+    "duplicate_groups": 0,
+    "dir_stats": {
+      "(root)": {
+        "files": 1,
+        "chars": 3452,
+        "info_points": 46
+      },
+      "010-基础理论": {
+        "files": 2,
+        "chars": 1957,
+        "info_points": 25
+      },
+      "020-agent学习教程": {
+        "files": 29,
+        "chars": 42868,
+        "info_points": 1053
+      },
+      "030-实战笔记": {
+        "files": 5,
+        "chars": 10611,
+        "info_points": 138
+      },
+      "040-框架选型": {
+        "files": 1,
+        "chars": 1015,
+        "info_points": 19
+      },
+      "090-归档-历史快照": {
+        "files": 5,
+        "chars": 6230,
+        "info_points": 78
+      }
+    },
+    "top_files_by_info": [
+      {
+        "path": "020-agent学习教程/课程资料/00-课纲与里程碑.md",
+        "info_points": 62,
+        "chars": 2657
+      },
+      {
+        "path": "020-agent学习教程/每日/Day21.md",
+        "info_points": 48,
+        "chars": 1595
+      },
+      {
+        "path": "020-agent学习教程/每日/Day13.md",
+        "info_points": 47,
+        "chars": 1642
+      },
+      {
+        "path": "00-Agent知识体系索引.md",
+        "info_points": 46,
+        "chars": 3452
+      },
+      {
+        "path": "020-agent学习教程/每日/Day18.md",
+        "info_points": 44,
+        "chars": 1540
+      },
+      {
+        "path": "020-agent学习教程/每日/Day01.md",
+        "info_points": 43,
+        "chars": 2077
+      },
+      {
+        "path": "020-agent学习教程/每日/Day02.md",
+        "info_points": 41,
+        "chars": 1723
+      },
+      {
+        "path": "020-agent学习教程/课程资料/01-教师总教案.md",
+        "info_points": 41,
+        "chars": 1148
+      },
+      {
+        "path": "020-agent学习教程/每日/Day05.md",
+        "info_points": 40,
+        "chars": 1932
+      },
+      {
+        "path": "020-agent学习教程/每日/Day08.md",
+        "info_points": 40,
+        "chars": 1349
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "00-Agent知识体系索引.md",
+      "chars": 3452,
+      "non_ws_chars": 2993,
+      "lines": 86,
+      "h1": 1,
+      "has_frontmatter": true,
+      "headings": 7,
+      "table_rows": 27,
+      "list_items": 10,
+      "code_blocks": 0,
+      "norm_markers": 3,
+      "unit_mentions": 6,
+      "structured_units": 44,
+      "info_points": 46,
+      "wiki_links": 22,
+      "md_links": 0,
+      "sha256": "8b5340406bbeba47"
+    },
+    {
+      "path": "010-基础理论/LLM原理与局限性.md",
+      "chars": 759,
+      "non_ws_chars": 631,
+      "lines": 23,
+      "h1": 1,
+      "has_frontmatter": false,
+      "headings": 4,
+      "table_rows": 0,
+      "list_items": 12,
+      "code_blocks": 0,
+      "norm_markers": 0,
+      "unit_mentions": 0,
+      "structured_units": 16,
+      "info_points": 12,
+      "wiki_links": 0,
+      "md_links": 0,
+      "sha256": "c8aa3c88f95e97dc"
+    },
+    {
+      "path": "010-基础理论/Prompt-Engineering-Advanced.md",
+      "chars": 1198,
+      "non_ws_chars": 1039,
+      "lines": 39,
+      "h1": 1,
+      "has_frontmatter": false,
+      "headings": 6,
+      "table_rows": 0,
+      "list_items": 9,
+      "code_blocks": 1,
+      "norm_markers": 1,
+      "unit_mentions": 2,
+      "structured_units": 16,
+      "info_points": 13,
+      "wiki_links": 1,
+      "md_links": 0,
+      "sha256": "afdf3d5798625eb0"
+    },
+    {
+      "path": "020-agent学习教程/README.md",
+      "chars": 873,
+      "non_ws_chars": 765,
+      "lines": 40,
+      "h1": 1,
+      "has_frontmatter": false,
+      "headings": 4,
+      "table_rows": 0,
+      "list_items": 28,
+      "code_blocks": 0,
+      "norm_markers": 0,
+      "unit_mentions": 3,
+      "structured_units": 32,
+      "info_points": 31,
+      "wiki_links": 0,
+      "md_links": 0,
+      "sha256": "5c584ee027487799"
+    },
+    {
+      "path": "020-agent学习教程/每日/00-每日目录.md",
+      "chars": 926,
+      "non_ws_chars": 813,
+      "lines": 32,
+      "h1": 1,
+      "has_frontmatter": false,
+      "headings": 5,
+      "table_rows": 0,
+      "list_items": 21,
+      "code_blocks": 0,
+      "norm_markers": 0,
+      "unit_mentions": 5,
+      "structured_units": 26,
+      "info_points": 26,
+      "wiki_links": 0,
+      "md_links": 0,
+      "sha256": "5874dc6ef37b774d"
+    },
+    {
+      "path": "020-agent学习教程/每日/Day01.md",
+      "chars": 2077,
+      "non_ws_chars": 1767,
+      "lines": 119,
+      "h1": 1,
+      "has_frontmatter": false,
+      "headings": 24,
+      "table_rows": 0,
+      "list_items": 38,
+      "code_blocks": 2,
+      "norm_markers": 0,
+      "unit_mentions": 3,
+      "structured_units": 64,
+      "info_points": 43,
+      "wiki_links": 0,
+      "md_links": 0,
+      "sha256": "14a340edde2a6fe9"
+    },
+    {
+      "path": "020-agent学习教程/每日/Day02.md",
+      "chars": 1723,
+      "non_ws_chars": 1468,
+      "lines": 93,
+      "h1": 1,
+      "has_frontmatter": false,
+      "headings": 20,
+      "table_rows": 0,
+      "list_items": 37,
+      "code_blocks": 0,
+      "norm_markers": 2,
+      "unit_mentions": 2,
+      "structured_units": 57,
+      "info_points": 41,
+      "wiki_links": 0,
+      "md_links": 0,
+      "sha256": "27ee4678d3849661"
+    },
+    {
+      "path": "020-agent学习教程/每日/Day03.md",
+      "chars": 1747,
+      "non_ws_chars": 1503,
+      "lines": 90,
+      "h1": 1,
+      "has_frontmatter": false,
+      "headings": 20,
+      "table_rows": 0,
+      "list_items": 35,
+      "code_blocks": 0,
+      "norm_markers": 1,
+      "unit_mentions": 1,
+      "structured_units": 55,
+      "info_points": 37,
+      "wiki_links": 0,
+      "md_links": 0,
+      "sha256": "9520717ce8fa4e00"
+    },
+    {
+      "path": "020-agent学习教程/每日/Day04.md",
+      "chars": 1712,
+      "non_ws_chars": 1485,
+      "lines": 96,
+      "h1": 1,
+      "has_frontmatter": false,
+      "headings": 20,
+      "table_rows": 0,
+      "list_items": 34,
+      "code_blocks": 1,
+      "norm_markers": 2,
+      "unit_mentions": 2,
+      "structured_units": 55,
+      "info_points": 39,
+      "wiki_links": 0,
+      "md_links": 0,
+      "sha256": "6a65692cfa900672"
+    },
+    {
+      "path": "020-agent学习教程/每日/Day05.md",
+      "chars": 1932,
+      "non_ws_chars": 1701,
+      "lines": 96,
+      "h1": 1,
+      "has_frontmatter": false,
+      "headings": 20,
+      "table_rows": 0,
+      "list_items": 37,
+      "code_blocks": 0,
+      "norm_markers": 2,
+      "unit_mentions": 1,
+      "structured_units": 57,
+      "info_points": 40,
+      "wiki_links": 0,
+      "md_links": 0,
+      "sha256": "3ee83e7220e8cc4d"
+    },
+    {
+      "path": "020-agent学习教程/每日/Day06.md",
+      "chars": 1604,
+      "non_ws_chars": 1383,
+      "lines": 86,
+      "h1": 1,
+      "has_frontmatter": false,
+      "headings": 20,
+      "table_rows": 0,
+      "list_items": 31,
+      "code_blocks": 0,
+      "norm_markers": 2,
+      "unit_mentions": 3,
+      "structured_units": 51,
+      "info_points": 36,
+      "wiki_links": 0,
+      "md_links": 0,
+      "sha256": "544d0e4c7751bac1"
+    },
+    {
+      "path": "020-agent学习教程/每日/Day07.md",
+      "chars": 1657,
+      "non_ws_chars": 1443,
+      "lines": 88,
+      "h1": 1,
+      "has_frontmatter": false,
+      "headings": 20,
+      "table_rows": 0,
+      "list_items": 33,
+      "code_blocks": 0,
+      "norm_markers": 1,
+      "unit_mentions": 2,
+      "structured_units": 53,
+      "info_points": 36,
+      "wiki_links": 0,
+      "md_links": 0,
+      "sha256": "bb3fcd7fa15a8f3a"
+    },
+    {
+      "path": "020-agent学习教程/每日/Day08.md",
+      "chars": 1349,
+      "non_ws_chars": 1163,
+      "lines": 84,
+      "h1": 1,
+      "has_frontmatter": false,
+      "headings": 20,
+      "table_rows": 0,
+      "list_items": 31,
+      "code_blocks": 0,
+      "norm_markers": 8,
+      "unit_mentions": 1,
+      "structured_units": 51,
+      "info_points": 40,
+      "wiki_links": 0,
+      "md_links": 0,
+      "sha256": "950f9a4692b1effa"
+    },
+    {
+      "path": "020-agent学习教程/每日/Day09.md",
+      "chars": 1512,
+      "non_ws_chars": 1306,
+      "lines": 93,
+      "h1": 1,
+      "has_frontmatter": false,
+      "headings": 20,
+      "table_rows": 0,
+      "list_items": 30,
+      "code_blocks": 1,
+      "norm_markers": 1,
+      "unit_mentions": 2,
+      "structured_units": 51,
+      "info_points": 34,
+      "wiki_links": 0,
+      "md_links": 0,
+      "sha256": "a6adff2e896ae3cc"
+    },
+    {
+      "path": "020-agent学习教程/每日/Day10.md",
+      "chars": 1595,
+      "non_ws_chars": 1393,
+      "lines": 83,
+      "h1": 1,
+      "has_frontmatter": false,
+      "headings": 20,
+      "table_rows": 0,
+      "list_items": 32,
+      "code_blocks": 0,
+      "norm_markers": 0,
+      "unit_mentions": 1,
+      "structured_units": 52,
+      "info_points": 33,
+      "wiki_links": 0,
+      "md_links": 0,
+      "sha256": "0273e6d2c6411734"
+    },
+    {
+      "path": "020-agent学习教程/每日/Day11.md",
+      "chars": 1439,
+      "non_ws_chars": 1238,
+      "lines": 87,
+      "h1": 1,
+      "has_frontmatter": false,
+      "headings": 20,
+      "table_rows": 0,
+      "list_items": 31,
+      "code_blocks": 0,
+      "norm_markers": 1,
+      "unit_mentions": 4,
+      "structured_units": 51,
+      "info_points": 36,
+      "wiki_links": 0,
+      "md_links": 0,
+      "sha256": "32295c7600a5320c"
+    },
+    {
+      "path": "020-agent学习教程/每日/Day12.md",
+      "chars": 1637,
+      "non_ws_chars": 1400,
+      "lines": 95,
+      "h1": 1,
+      "has_frontmatter": false,
+      "headings": 20,
+      "table_rows": 0,
+      "list_items": 30,
+      "code_blocks": 1,
+      "norm_markers": 4,
+      "unit_mentions": 3,
+      "structured_units": 51,
+      "info_points": 38,
+      "wiki_links": 0,
+      "md_links": 0,
+      "sha256": "8c564d5505758878"
+    },
+    {
+      "path": "020-agent学习教程/每日/Day13.md",
+      "chars": 1642,
+      "non_ws_chars": 1422,
+      "lines": 96,
+      "h1": 1,
+      "has_frontmatter": false,
+      "headings": 20,
+      "table_rows": 0,
+      "list_items": 38,
+      "code_blocks": 0,
+      "norm_markers": 7,
+      "unit_mentions": 2,
+      "structured_units": 58,
+      "info_points": 47,
+      "wiki_links": 0,
+      "md_links": 0,
+      "sha256": "08ff070c06fbf3b8"
+    },
+    {
+      "path": "020-agent学习教程/每日/Day14.md",
+      "chars": 1648,
+      "non_ws_chars": 1395,
+      "lines": 96,
+      "h1": 1,
+      "has_frontmatter": false,
+      "headings": 20,
+      "table_rows": 0,
+      "list_items": 35,
+      "code_blocks": 0,
+      "norm_markers": 1,
+      "unit_mentions": 4,
+      "structured_units": 55,
+      "info_points": 40,
+      "wiki_links": 0,
+      "md_links": 0,
+      "sha256": "34f0c359696e3eed"
+    },
+    {
+      "path": "020-agent学习教程/每日/Day15.md",
+      "chars": 1393,
+      "non_ws_chars": 1153,
+      "lines": 94,
+      "h1": 1,
+      "has_frontmatter": false,
+      "headings": 20,
+      "table_rows": 0,
+      "list_items": 31,
+      "code_blocks": 0,
+      "norm_markers": 6,
+      "unit_mentions": 3,
+      "structured_units": 51,
+      "info_points": 40,
+      "wiki_links": 0,
+      "md_links": 0,
+      "sha256": "47b49177b0f4660a"
+    },
+    {
+      "path": "020-agent学习教程/每日/Day16.md",
+      "chars": 1444,
+      "non_ws_chars": 1223,
+      "lines": 93,
+      "h1": 1,
+      "has_frontmatter": false,
+      "headings": 20,
+      "table_rows": 0,
+      "list_items": 34,
+      "code_blocks": 0,
+      "norm_markers": 1,
+      "unit_mentions": 0,
+      "structured_units": 54,
+      "info_points": 35,
+      "wiki_links": 0,
+      "md_links": 0,
+      "sha256": "7eba45e538de8d13"
+    },
+    {
+      "path": "020-agent学习教程/每日/Day17.md",
+      "chars": 1490,
+      "non_ws_chars": 1274,
+      "lines": 90,
+      "h1": 1,
+      "has_frontmatter": false,
+      "headings": 20,
+      "table_rows": 0,
+      "list_items": 27,
+      "code_blocks": 1,
+      "norm_markers": 0,
+      "unit_mentions": 1,
+      "structured_units": 48,
+      "info_points": 29,
+      "wiki_links": 0,
+      "md_links": 0,
+      "sha256": "4a2c56a984a86193"
+    },
+    {
+      "path": "020-agent学习教程/每日/Day18.md",
+      "chars": 1540,
+      "non_ws_chars": 1309,
+      "lines": 95,
+      "h1": 1,
+      "has_frontmatter": false,
+      "headings": 20,
+      "table_rows": 0,
+      "list_items": 37,
+      "code_blocks": 0,
+      "norm_markers": 4,
+      "unit_mentions": 3,
+      "structured_units": 57,
+      "info_points": 44,
+      "wiki_links": 0,
+      "md_links": 0,
+      "sha256": "3aa712bd591e2dd8"
+    },
+    {
+      "path": "020-agent学习教程/每日/Day19.md",
+      "chars": 1383,
+      "non_ws_chars": 1107,
+      "lines": 100,
+      "h1": 1,
+      "has_frontmatter": false,
+      "headings": 20,
+      "table_rows": 0,
+      "list_items": 27,
+      "code_blocks": 0,
+      "norm_markers": 9,
+      "unit_mentions": 3,
+      "structured_units": 47,
+      "info_points": 39,
+      "wiki_links": 0,
+      "md_links": 0,
+      "sha256": "cdfab1194f362b29"
+    },
+    {
+      "path": "020-agent学习教程/每日/Day20.md",
+      "chars": 1672,
+      "non_ws_chars": 1406,
+      "lines": 93,
+      "h1": 1,
+      "has_frontmatter": false,
+      "headings": 20,
+      "table_rows": 0,
+      "list_items": 34,
+      "code_blocks": 0,
+      "norm_markers": 1,
+      "unit_mentions": 4,
+      "structured_units": 54,
+      "info_points": 39,
+      "wiki_links": 0,
+      "md_links": 0,
+      "sha256": "5e3210e555b7cb99"
+    },
+    {
+      "path": "020-agent学习教程/每日/Day21.md",
+      "chars": 1595,
+      "non_ws_chars": 1307,
+      "lines": 104,
+      "h1": 1,
+      "has_frontmatter": false,
+      "headings": 20,
+      "table_rows": 0,
+      "list_items": 35,
+      "code_blocks": 0,
+      "norm_markers": 8,
+      "unit_mentions": 5,
+      "structured_units": 55,
+      "info_points": 48,
+      "wiki_links": 0,
+      "md_links": 0,
+      "sha256": "bdfa93121a7b98c4"
+    },
+    {
+      "path": "020-agent学习教程/课程资料/00-课纲与里程碑.md",
+      "chars": 2657,
+      "non_ws_chars": 2401,
+      "lines": 92,
+      "h1": 1,
+      "has_frontmatter": false,
+      "headings": 14,
+      "table_rows": 0,
+      "list_items": 52,
+      "code_blocks": 0,
+      "norm_markers": 0,
+      "unit_mentions": 10,
+      "structured_units": 66,
+      "info_points": 62,
+      "wiki_links": 0,
+      "md_links": 0,
+      "sha256": "15400e4e08a475f3"
+    },
+    {
+      "path": "020-agent学习教程/课程资料/01-教师总教案.md",
+      "chars": 1148,
+      "non_ws_chars": 993,
+      "lines": 62,
+      "h1": 1,
+      "has_frontmatter": false,
+      "headings": 11,
+      "table_rows": 0,
+      "list_items": 31,
+      "code_blocks": 0,
+      "norm_markers": 2,
+      "unit_mentions": 8,
+      "structured_units": 42,
+      "info_points": 41,
+      "wiki_links": 0,
+      "md_links": 0,
+      "sha256": "577fd7ae9690933d"
+    },
+    {
+      "path": "020-agent学习教程/课程资料/02-学生总手册.md",
+      "chars": 833,
+      "non_ws_chars": 736,
+      "lines": 46,
+      "h1": 1,
+      "has_frontmatter": false,
+      "headings": 6,
+      "table_rows": 0,
+      "list_items": 23,
+      "code_blocks": 0,
+      "norm_markers": 0,
+      "unit_mentions": 5,
+      "structured_units": 29,
+      "info_points": 28,
+      "wiki_links": 0,
+      "md_links": 0,
+      "sha256": "c99ce85ed62d828d"
+    },
+    {
+      "path": "020-agent学习教程/附录/00-环境搭建与自检.md",
+      "chars": 751,
+      "non_ws_chars": 600,
+      "lines": 62,
+      "h1": 1,
+      "has_frontmatter": false,
+      "headings": 9,
+      "table_rows": 0,
+      "list_items": 3,
+      "code_blocks": 5,
+      "norm_markers": 1,
+      "unit_mentions": 0,
+      "structured_units": 17,
+      "info_points": 9,
+      "wiki_links": 0,
+      "md_links": 0,
+      "sha256": "b1ad52cbce820bde"
+    },
+    {
+      "path": "020-agent学习教程/附录/01-评分量表与提交规范.md",
+      "chars": 511,
+      "non_ws_chars": 448,
+      "lines": 32,
+      "h1": 1,
+      "has_frontmatter": false,
+      "headings": 4,
+      "table_rows": 0,
+      "list_items": 14,
+      "code_blocks": 0,
+      "norm_markers": 1,
+      "unit_mentions": 0,
+      "structured_units": 18,
+      "info_points": 15,
+      "wiki_links": 0,
+      "md_links": 0,
+      "sha256": "049914beae410392"
+    },
+    {
+      "path": "020-agent学习教程/附录/02-DeerFlow对照阅读索引.md",
+      "chars": 1378,
+      "non_ws_chars": 1226,
+      "lines": 55,
+      "h1": 1,
+      "has_frontmatter": false,
+      "headings": 13,
+      "table_rows": 0,
+      "list_items": 26,
+      "code_blocks": 0,
+      "norm_markers": 1,
+      "unit_mentions": 0,
+      "structured_units": 39,
+      "info_points": 27,
+      "wiki_links": 0,
+      "md_links": 0,
+      "sha256": "ad485932369358fd"
+    },
+    {
+      "path": "030-实战笔记/01-大模型基础与Prompt/01-LLM核心原理.md",
+      "chars": 1914,
+      "non_ws_chars": 1578,
+      "lines": 59,
+      "h1": 1,
+      "has_frontmatter": false,
+      "headings": 10,
+      "table_rows": 6,
+      "list_items": 27,
+      "code_blocks": 0,
+      "norm_markers": 1,
+      "unit_mentions": 2,
+      "structured_units": 43,
+      "info_points": 36,
+      "wiki_links": 0,
+      "md_links": 0,
+      "sha256": "b1884afe47b6c972"
+    },
+    {
+      "path": "030-实战笔记/01-大模型基础与Prompt/02-Prompt工程进阶.md",
+      "chars": 2018,
+      "non_ws_chars": 1695,
+      "lines": 86,
+      "h1": 1,
+      "has_frontmatter": false,
+      "headings": 10,
+      "table_rows": 0,
+      "list_items": 24,
+      "code_blocks": 2,
+      "norm_markers": 2,
+      "unit_mentions": 1,
+      "structured_units": 36,
+      "info_points": 29,
+      "wiki_links": 0,
+      "md_links": 0,
+      "sha256": "f3738a1b3e5bc7cf"
+    },
+    {
+      "path": "030-实战笔记/02-RAG检索增强生成/01-RAG架构与实战.md",
+      "chars": 2164,
+      "non_ws_chars": 1710,
+      "lines": 73,
+      "h1": 1,
+      "has_frontmatter": false,
+      "headings": 11,
+      "table_rows": 5,
+      "list_items": 18,
+      "code_blocks": 1,
+      "norm_markers": 0,
+      "unit_mentions": 2,
+      "structured_units": 35,
+      "info_points": 26,
+      "wiki_links": 0,
+      "md_links": 0,
+      "sha256": "15b4291dd4e154a3"
+    },
+    {
+      "path": "030-实战笔记/03-LangChain开发实战/01-LangChain核心组件.md",
+      "chars": 3218,
+      "non_ws_chars": 2746,
+      "lines": 116,
+      "h1": 1,
+      "has_frontmatter": false,
+      "headings": 13,
+      "table_rows": 0,
+      "list_items": 24,
+      "code_blocks": 2,
+      "norm_markers": 0,
+      "unit_mentions": 0,
+      "structured_units": 39,
+      "info_points": 26,
+      "wiki_links": 0,
+      "md_links": 0,
+      "sha256": "2143ddd3a689327c"
+    },
+    {
+      "path": "030-实战笔记/README.md",
+      "chars": 1297,
+      "non_ws_chars": 1083,
+      "lines": 40,
+      "h1": 1,
+      "has_frontmatter": false,
+      "headings": 6,
+      "table_rows": 0,
+      "list_items": 21,
+      "code_blocks": 0,
+      "norm_markers": 0,
+      "unit_mentions": 0,
+      "structured_units": 27,
+      "info_points": 21,
+      "wiki_links": 4,
+      "md_links": 2,
+      "sha256": "95959814e774d3a3"
+    },
+    {
+      "path": "040-框架选型/LangGraph-vs-CrewAI.md",
+      "chars": 1015,
+      "non_ws_chars": 859,
+      "lines": 32,
+      "h1": 1,
+      "has_frontmatter": false,
+      "headings": 5,
+      "table_rows": 0,
+      "list_items": 17,
+      "code_blocks": 0,
+      "norm_markers": 0,
+      "unit_mentions": 2,
+      "structured_units": 22,
+      "info_points": 19,
+      "wiki_links": 0,
+      "md_links": 0,
+      "sha256": "68ac869f2fb8f8f4"
+    },
+    {
+      "path": "090-归档-历史快照/Paper-List-2025.md",
+      "chars": 1408,
+      "non_ws_chars": 1199,
+      "lines": 33,
+      "h1": 1,
+      "has_frontmatter": false,
+      "headings": 5,
+      "table_rows": 0,
+      "list_items": 14,
+      "code_blocks": 0,
+      "norm_markers": 1,
+      "unit_mentions": 10,
+      "structured_units": 19,
+      "info_points": 25,
+      "wiki_links": 1,
+      "md_links": 0,
+      "sha256": "a9c9a4298cb6f7d6"
+    },
+    {
+      "path": "090-归档-历史快照/Paper-List-2026.md",
+      "chars": 1280,
+      "non_ws_chars": 1106,
+      "lines": 31,
+      "h1": 1,
+      "has_frontmatter": false,
+      "headings": 5,
+      "table_rows": 0,
+      "list_items": 12,
+      "code_blocks": 0,
+      "norm_markers": 0,
+      "unit_mentions": 4,
+      "structured_units": 17,
+      "info_points": 16,
+      "wiki_links": 0,
+      "md_links": 0,
+      "sha256": "242a4d49cb5143ca"
+    },
+    {
+      "path": "090-归档-历史快照/大厂落地/Google-Gemini-Eco.md",
+      "chars": 1291,
+      "non_ws_chars": 1046,
+      "lines": 34,
+      "h1": 1,
+      "has_frontmatter": false,
+      "headings": 4,
+      "table_rows": 0,
+      "list_items": 13,
+      "code_blocks": 0,
+      "norm_markers": 0,
+      "unit_mentions": 0,
+      "structured_units": 17,
+      "info_points": 13,
+      "wiki_links": 0,
+      "md_links": 0,
+      "sha256": "e2b6fab4a02d1248"
+    },
+    {
+      "path": "090-归档-历史快照/大厂落地/Microsoft-Autonomous-Agents.md",
+      "chars": 1013,
+      "non_ws_chars": 852,
+      "lines": 30,
+      "h1": 1,
+      "has_frontmatter": false,
+      "headings": 3,
+      "table_rows": 0,
+      "list_items": 11,
+      "code_blocks": 0,
+      "norm_markers": 0,
+      "unit_mentions": 0,
+      "structured_units": 14,
+      "info_points": 11,
+      "wiki_links": 0,
+      "md_links": 0,
+      "sha256": "87735c2e03add1d4"
+    },
+    {
+      "path": "090-归档-历史快照/大厂落地/OpenAI-Operator.md",
+      "chars": 1238,
+      "non_ws_chars": 1043,
+      "lines": 34,
+      "h1": 1,
+      "has_frontmatter": false,
+      "headings": 4,
+      "table_rows": 0,
+      "list_items": 9,
+      "code_blocks": 0,
+      "norm_markers": 2,
+      "unit_mentions": 2,
+      "structured_units": 13,
+      "info_points": 13,
+      "wiki_links": 0,
+      "md_links": 0,
+      "sha256": "ffbc71063676e6be"
+    }
+  ],
+  "issues": [
+    {
+      "type": "wiki_broken",
+      "file": "00-Agent知识体系索引.md",
+      "detail": "100-物理AI产品与领域/020-领域知识/LLM在物理仿真中的角色边界"
+    },
+    {
+      "type": "wiki_broken",
+      "file": "00-Agent知识体系索引.md",
+      "detail": "100-物理AI产品与领域/020-领域知识/代理模型与神经算子工程化"
+    },
+    {
+      "type": "wiki_stale_prefix",
+      "file": "00-Agent知识体系索引.md",
+      "detail": "300-AI工程与智能体/010-基础理论/LLM原理与局限性"
+    },
+    {
+      "type": "wiki_stale_prefix",
+      "file": "00-Agent知识体系索引.md",
+      "detail": "300-AI工程与智能体/010-基础理论/Prompt-Engineering-Advanced"
+    },
+    {
+      "type": "wiki_stale_prefix",
+      "file": "00-Agent知识体系索引.md",
+      "detail": "300-AI工程与智能体/040-框架选型/LangGraph-vs-CrewAI"
+    },
+    {
+      "type": "wiki_stale_prefix",
+      "file": "00-Agent知识体系索引.md",
+      "detail": "300-AI工程与智能体/030-实战笔记/01-大模型基础与Prompt/01-LLM核心原理"
+    },
+    {
+      "type": "wiki_stale_prefix",
+      "file": "00-Agent知识体系索引.md",
+      "detail": "300-AI工程与智能体/030-实战笔记/01-大模型基础与Prompt/02-Prompt工程进阶"
+    },
+    {
+      "type": "wiki_stale_prefix",
+      "file": "00-Agent知识体系索引.md",
+      "detail": "300-AI工程与智能体/030-实战笔记/02-RAG检索增强生成/01-RAG架构与实战"
+    },
+    {
+      "type": "wiki_stale_prefix",
+      "file": "00-Agent知识体系索引.md",
+      "detail": "300-AI工程与智能体/030-实战笔记/03-LangChain开发实战/01-LangChain核心组件"
+    },
+    {
+      "type": "wiki_stale_prefix",
+      "file": "00-Agent知识体系索引.md",
+      "detail": "300-AI工程与智能体/020-DeerFlow课程包/README"
+    },
+    {
+      "type": "wiki_stale_prefix",
+      "file": "00-Agent知识体系索引.md",
+      "detail": "300-AI工程与智能体/090-归档-历史快照/Paper-List-2025"
+    },
+    {
+      "type": "wiki_stale_prefix",
+      "file": "00-Agent知识体系索引.md",
+      "detail": "300-AI工程与智能体/090-归档-历史快照/Paper-List-2026"
+    },
+    {
+      "type": "wiki_stale_prefix",
+      "file": "00-Agent知识体系索引.md",
+      "detail": "300-AI工程与智能体/090-归档-历史快照/大厂落地/OpenAI-Operator"
+    },
+    {
+      "type": "wiki_stale_prefix",
+      "file": "00-Agent知识体系索引.md",
+      "detail": "300-AI工程与智能体/090-归档-历史快照/大厂落地/Google-Gemini-Eco"
+    },
+    {
+      "type": "wiki_stale_prefix",
+      "file": "00-Agent知识体系索引.md",
+      "detail": "300-AI工程与智能体/090-归档-历史快照/大厂落地/Microsoft-Autonomous-Agents"
+    },
+    {
+      "type": "wiki_stale_prefix",
+      "file": "00-Agent知识体系索引.md",
+      "detail": "300-AI工程与智能体/030-实战笔记/03-LangChain开发实战/01-LangChain核心组件"
+    },
+    {
+      "type": "wiki_stale_prefix",
+      "file": "00-Agent知识体系索引.md",
+      "detail": "300-AI工程与智能体/030-实战笔记/01-大模型基础与Prompt/01-LLM核心原理"
+    },
+    {
+      "type": "wiki_stale_prefix",
+      "file": "00-Agent知识体系索引.md",
+      "detail": "300-AI工程与智能体/030-实战笔记/02-RAG检索增强生成/01-RAG架构与实战"
+    },
+    {
+      "type": "wiki_stale_prefix",
+      "file": "00-Agent知识体系索引.md",
+      "detail": "300-AI工程与智能体/040-框架选型/LangGraph-vs-CrewAI"
+    },
+    {
+      "type": "wiki_stale_prefix",
+      "file": "00-Agent知识体系索引.md",
+      "detail": "300-AI工程与智能体/010-基础理论/Prompt-Engineering-Advanced"
+    },
+    {
+      "type": "wiki_broken",
+      "file": "00-Agent知识体系索引.md",
+      "detail": "100-物理AI产品与领域/020-领域知识/领域知识索引"
+    },
+    {
+      "type": "missing_frontmatter",
+      "file": "010-基础理论/LLM原理与局限性.md",
+      "detail": "缺少 YAML frontmatter"
+    },
+    {
+      "type": "missing_frontmatter",
+      "file": "010-基础理论/Prompt-Engineering-Advanced.md",
+      "detail": "缺少 YAML frontmatter"
+    },
+    {
+      "type": "wiki_broken",
+      "file": "010-基础理论/Prompt-Engineering-Advanced.md",
+      "detail": "100-物理AI产品与领域/020-领域知识/LLM在物理仿真中的角色边界"
+    },
+    {
+      "type": "missing_frontmatter",
+      "file": "020-agent学习教程/README.md",
+      "detail": "缺少 YAML frontmatter"
+    },
+    {
+      "type": "missing_frontmatter",
+      "file": "020-agent学习教程/每日/00-每日目录.md",
+      "detail": "缺少 YAML frontmatter"
+    },
+    {
+      "type": "missing_frontmatter",
+      "file": "020-agent学习教程/每日/Day01.md",
+      "detail": "缺少 YAML frontmatter"
+    },
+    {
+      "type": "missing_frontmatter",
+      "file": "020-agent学习教程/每日/Day02.md",
+      "detail": "缺少 YAML frontmatter"
+    },
+    {
+      "type": "missing_frontmatter",
+      "file": "020-agent学习教程/每日/Day03.md",
+      "detail": "缺少 YAML frontmatter"
+    },
+    {
+      "type": "missing_frontmatter",
+      "file": "020-agent学习教程/每日/Day04.md",
+      "detail": "缺少 YAML frontmatter"
+    },
+    {
+      "type": "missing_frontmatter",
+      "file": "020-agent学习教程/每日/Day05.md",
+      "detail": "缺少 YAML frontmatter"
+    },
+    {
+      "type": "missing_frontmatter",
+      "file": "020-agent学习教程/每日/Day06.md",
+      "detail": "缺少 YAML frontmatter"
+    },
+    {
+      "type": "missing_frontmatter",
+      "file": "020-agent学习教程/每日/Day07.md",
+      "detail": "缺少 YAML frontmatter"
+    },
+    {
+      "type": "missing_frontmatter",
+      "file": "020-agent学习教程/每日/Day08.md",
+      "detail": "缺少 YAML frontmatter"
+    },
+    {
+      "type": "missing_frontmatter",
+      "file": "020-agent学习教程/每日/Day09.md",
+      "detail": "缺少 YAML frontmatter"
+    },
+    {
+      "type": "missing_frontmatter",
+      "file": "020-agent学习教程/每日/Day10.md",
+      "detail": "缺少 YAML frontmatter"
+    },
+    {
+      "type": "missing_frontmatter",
+      "file": "020-agent学习教程/每日/Day11.md",
+      "detail": "缺少 YAML frontmatter"
+    },
+    {
+      "type": "missing_frontmatter",
+      "file": "020-agent学习教程/每日/Day12.md",
+      "detail": "缺少 YAML frontmatter"
+    },
+    {
+      "type": "missing_frontmatter",
+      "file": "020-agent学习教程/每日/Day13.md",
+      "detail": "缺少 YAML frontmatter"
+    },
+    {
+      "type": "missing_frontmatter",
+      "file": "020-agent学习教程/每日/Day14.md",
+      "detail": "缺少 YAML frontmatter"
+    },
+    {
+      "type": "missing_frontmatter",
+      "file": "020-agent学习教程/每日/Day15.md",
+      "detail": "缺少 YAML frontmatter"
+    },
+    {
+      "type": "missing_frontmatter",
+      "file": "020-agent学习教程/每日/Day16.md",
+      "detail": "缺少 YAML frontmatter"
+    },
+    {
+      "type": "missing_frontmatter",
+      "file": "020-agent学习教程/每日/Day17.md",
+      "detail": "缺少 YAML frontmatter"
+    },
+    {
+      "type": "missing_frontmatter",
+      "file": "020-agent学习教程/每日/Day18.md",
+      "detail": "缺少 YAML frontmatter"
+    },
+    {
+      "type": "missing_frontmatter",
+      "file": "020-agent学习教程/每日/Day19.md",
+      "detail": "缺少 YAML frontmatter"
+    },
+    {
+      "type": "missing_frontmatter",
+      "file": "020-agent学习教程/每日/Day20.md",
+      "detail": "缺少 YAML frontmatter"
+    },
+    {
+      "type": "missing_frontmatter",
+      "file": "020-agent学习教程/每日/Day21.md",
+      "detail": "缺少 YAML frontmatter"
+    },
+    {
+      "type": "missing_frontmatter",
+      "file": "020-agent学习教程/课程资料/00-课纲与里程碑.md",
+      "detail": "缺少 YAML frontmatter"
+    },
+    {
+      "type": "missing_frontmatter",
+      "file": "020-agent学习教程/课程资料/01-教师总教案.md",
+      "detail": "缺少 YAML frontmatter"
+    },
+    {
+      "type": "missing_frontmatter",
+      "file": "020-agent学习教程/课程资料/02-学生总手册.md",
+      "detail": "缺少 YAML frontmatter"
+    },
+    {
+      "type": "missing_frontmatter",
+      "file": "020-agent学习教程/附录/00-环境搭建与自检.md",
+      "detail": "缺少 YAML frontmatter"
+    },
+    {
+      "type": "missing_frontmatter",
+      "file": "020-agent学习教程/附录/01-评分量表与提交规范.md",
+      "detail": "缺少 YAML frontmatter"
+    },
+    {
+      "type": "missing_frontmatter",
+      "file": "020-agent学习教程/附录/02-DeerFlow对照阅读索引.md",
+      "detail": "缺少 YAML frontmatter"
+    },
+    {
+      "type": "missing_frontmatter",
+      "file": "030-实战笔记/01-大模型基础与Prompt/01-LLM核心原理.md",
+      "detail": "缺少 YAML frontmatter"
+    },
+    {
+      "type": "missing_frontmatter",
+      "file": "030-实战笔记/01-大模型基础与Prompt/02-Prompt工程进阶.md",
+      "detail": "缺少 YAML frontmatter"
+    },
+    {
+      "type": "missing_frontmatter",
+      "file": "030-实战笔记/02-RAG检索增强生成/01-RAG架构与实战.md",
+      "detail": "缺少 YAML frontmatter"
+    },
+    {
+      "type": "missing_frontmatter",
+      "file": "030-实战笔记/03-LangChain开发实战/01-LangChain核心组件.md",
+      "detail": "缺少 YAML frontmatter"
+    },
+    {
+      "type": "missing_frontmatter",
+      "file": "030-实战笔记/README.md",
+      "detail": "缺少 YAML frontmatter"
+    },
+    {
+      "type": "missing_frontmatter",
+      "file": "040-框架选型/LangGraph-vs-CrewAI.md",
+      "detail": "缺少 YAML frontmatter"
+    },
+    {
+      "type": "missing_frontmatter",
+      "file": "090-归档-历史快照/Paper-List-2025.md",
+      "detail": "缺少 YAML frontmatter"
+    },
+    {
+      "type": "wiki_broken",
+      "file": "090-归档-历史快照/Paper-List-2025.md",
+      "detail": "100-物理AI产品与领域/020-领域知识/领域知识索引"
+    },
+    {
+      "type": "missing_frontmatter",
+      "file": "090-归档-历史快照/Paper-List-2026.md",
+      "detail": "缺少 YAML frontmatter"
+    },
+    {
+      "type": "missing_frontmatter",
+      "file": "090-归档-历史快照/大厂落地/Google-Gemini-Eco.md",
+      "detail": "缺少 YAML frontmatter"
+    },
+    {
+      "type": "missing_frontmatter",
+      "file": "090-归档-历史快照/大厂落地/Microsoft-Autonomous-Agents.md",
+      "detail": "缺少 YAML frontmatter"
+    },
+    {
+      "type": "missing_frontmatter",
+      "file": "090-归档-历史快照/大厂落地/OpenAI-Operator.md",
+      "detail": "缺少 YAML frontmatter"
+    }
+  ],
+  "duplicates": []
+}

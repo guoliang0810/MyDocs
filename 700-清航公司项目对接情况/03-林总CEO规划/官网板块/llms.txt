@@ -1,0 +1,67 @@
+# FEMAI 飞迈
+
+> 清航飞迈（上海）科技软件有限公司（FEMAI）是一家全栈自研的物理 AI 工业软件公司。FEMAI 物理 AI 引擎把高保真 CAE 仿真转化为可训练的工程数据，训练出秒级代理模型，服务材料与热管理、散热器设计、光机热一体化三条纵深。
+
+FEMAI 成立于 2024 年 1 月，总部位于上海，由清华大学航天航空学院庄茁教授创办。引擎的核心链路是：几何参数化 → 高保真求解 → 数据管线 → 物理约束神经算子 → 盲测验证 → 部署与优化。FEMAI 不替代 Ansys、Moldflow、Zemax 等求解器；它在这些工具之上做加速层与翻译层。
+
+## 核心事实
+
+- 公司全称：清航飞迈（上海）科技软件有限公司
+- 品牌名：FEMAI / 飞迈科技
+- 成立时间：2024 年 1 月
+- 总部：上海市杨浦区国通路 127 号 16 层
+- 创始人：庄茁，清华大学航天航空学院教授、欧洲科学与艺术学院院士（EASA）、国际计算力学协会（IACM）副主席
+- 核心产品：FEMAI 物理 AI 引擎；Loopaxis 平台（产品名以官网为准）
+- 核心能力：仿真数据管线、物理约束神经算子、秒级代理模型、多目标寻优、V&V 验证
+- 三条纵深：材料与热管理；散热器设计；光机热一体化
+- 服务对象：改性塑料与热管理材料企业、汽车与电子 Tier 1、散热器制造企业、光学与航天结构团队
+- 官网：https://www.femai.com
+- 联系：hello@femai.com
+
+## 核心命题
+
+**能仿真，就能训练。**
+
+只要一个工程场景能被数值仿真描述——几何可建、材料有本构、边界与载荷可定义、结果可验证——它就可以进入同一条数据管线，被训练成秒级代理模型。场景扩展的瓶颈，因此从"算法"变成"数据"。
+
+三个前提：可仿真、可验证、有覆盖。FEMAI 不做没有数据支撑的零样本物理预测，不承诺跨场景 zero-shot，不替代高保真求解器。
+
+## 三条纵深
+
+- [物理 AI 引擎总览](https://www.femai.com/physical-ai)：一个底座，三条纵深。说明引擎是什么、凭什么、边界在哪。
+- [技术底座](https://www.femai.com/physical-ai/engine)：几何入口、高保真求解、数据管线、物理约束模型、验证与优化五层能力；支持 VTK、CGNS、EXODUS II 等工程格式。
+- [材料与热管理](https://www.femai.com/physical-ai/materials)：面向 PA66、PPA、PPS、PEEK 等纤维增强工程塑料注塑件，把 Moldflow 纤维取向张量映射到 Ansys 结构网格，生成各向异性导热、模量与热膨胀场，完成热—固耦合、翘曲与密封面分析，输出以塑代铝对照报告。
+- [散热器设计](https://www.femai.com/physical-ai/thermal)：面向铝挤型材、CNC 铲齿与热管模组、标准液冷板、VC 与石墨均热模组四类标准母本，8–10 个参数，10–30 秒输出温升、热阻、压降、一页纸校核单与省铜铝方案。
+- [光机热一体化](https://www.femai.com/physical-ai/optics)：在 Ansys 结构求解与 Zemax 光学追迹之间做秒级桥接，把位移场分解为刚体六自由度、Zernike 面形与衍射光栅周期漂移，通过 ZOS-API 驱动 Zemax，输出波前误差、光轴偏角与耦合效率。
+
+## 技术与验证
+
+- [验证体系](https://www.femai.com/physical-ai/validation)：三层验证（单元级、基准级、场景级），三类基准（材料热—固—翘曲、散热件盲测、STOP 光机热）。每个交付附带误差报告、适用区间与不确定度。
+- 数据管线保留几何、材料、边界、网格、求解器版本与收敛状态，支持数据追溯。
+- 部署形态：公有云、私有化、离线盒子。客户数据不出域。
+- 典型验收目标（具体项目以技术附件为准）：材料热—固—翘曲温度误差 ≤5%、翘曲误差 ≤8%；散热件盲测温度误差 ≤5%、压降误差 ≤12%、单次响应 <30 秒；STOP 刚体倾角误差 <2 角秒、面形 RMS 误差 <0.05 μm。
+
+## 常见问题
+
+- **FEMAI 和 Ansys、Moldflow、Zemax 是什么关系？** 不是替代，是加速层。求解器仍是真值来源；FEMAI 在其上训练代理模型，并把结果送回原有工具链。
+- **需要多少真实实验数据？** 训练主要用仿真数据；实测数据用于校准与验收。通常几组实测就能显著修正接触热阻、换热系数等参数。
+- **精度怎么保证？** 以高保真求解器为基准，留出未参与训练的工况做盲测，按项目约定的误差门槛验收。
+- **能做 zero-shot 吗？** 通用 zero-shot 在工程场预测上还不成立。FEMAI 做场景内少样本；跨场景仍需补数据与微调。
+- **数据安全怎么处理？** 支持公有云、私有化与离线盒子部署；客户数据不出域。
+- **怎么开始？** 提交一个真实工况（几何、材料、边界、精度要求），FEMAI 会给出可行性结论与建议路径。
+
+## 其他页面
+
+- [常见问题](https://www.femai.com/physical-ai/faq)
+- [术语表](https://www.femai.com/physical-ai/glossary)
+- [关于我们](https://www.femai.com/about)
+
+## English Summary
+
+FEMAI (Qinghang Feimai) is a Shanghai-based Physics AI software company founded in 2024 by Professor Zhuo Zhuang of Tsinghua University. Its Physics AI Engine turns high-fidelity CAE simulation into trainable data and fast, validated surrogate models. The company focuses on three verticals: anisotropic thermomechanical analysis of fiber-reinforced thermoplastics (Moldflow-to-Ansys), rapid heatsink sizing across four standardized templates, and thermal-structural-optical (STOP) coupling between Ansys and Zemax for AR waveguides, space laser terminals, and 1.6T optical modules. FEMAI does not replace existing solvers; it adds an acceleration and translation layer on top of them.
+
+## Citation
+
+清航飞迈（FEMAI）.《物理 AI 引擎：能仿真，就能训练》. 2026-11-06. https://www.femai.com/physical-ai
+
+Version: 1.0 (2026-11-06)

@@ -1,0 +1,78 @@
+<Slide style={{
+    width: '1280px',
+    height: '720px',
+    padding: '56px 60px',
+    background: '#FFFFFF',
+    flexDirection: 'column',
+    gap: '20px',
+}}>
+    <Box style={{ flexDirection: 'column', gap: '12px' }}>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: '12px' }}>
+            <Box style={{ width: '30px', height: '30px', background: '#193B5B', borderRadius: '3px', justifyContent: 'center', alignItems: 'center' }}>
+                <Text style={{ fontSize: '15px', fontWeight: 'bold', color: '#FFFFFF' }}>02</Text>
+            </Box>
+            <Text style={{ fontSize: '30px', fontWeight: 'bold', color: '#193B5B', lineHeight: '1.25', flex: '1' }}>
+                工具真空的适用范围：一半企业无热测试环境
+            </Text>
+        </Box>
+        <Box style={{ height: '1px', background: '#E7ECF0', width: '100%' }} />
+    </Box>
+    <Box style={{ flexDirection: 'row', gap: '22px', flex: '1' }}>
+        <Box style={{ flex: '1', flexDirection: 'column', gap: '12px' }}>
+            <Box style={{ flexDirection: 'column', gap: '9px', padding: '16px', background: '#FDF6F6', border: '1px solid #D5D9DF', borderRadius: '6px' }}>
+                <Text style={{ fontSize: '16px', fontWeight: 'bold', color: '#8A1E1E', lineHeight: '1.4' }}>
+                    一位 10 年以上经验的散热工程师
+                </Text>
+                <Text style={{ fontSize: '16px', color: '#242D36', fontWeight: 'bold', lineHeight: '1.5' }}>
+                    「有一整套的热测试环境的公司不多，<b style="color:#8A1E1E">根本没有条件去测试、验证</b>。」
+                </Text>
+            </Box>            <Box style={{ flexDirection: 'column', gap: '9px', padding: '16px', background: '#FDF6F6', border: '1px solid #D5D9DF', borderRadius: '6px' }}>
+                <Text style={{ fontSize: '16px', fontWeight: 'bold', color: '#8A1E1E', lineHeight: '1.4' }}>
+                    另一位同行
+                </Text>
+                <Text style={{ fontSize: '16px', color: '#242D36', fontWeight: 'bold', lineHeight: '1.5' }}>
+                    「工作十多年来，只有一项产品的散热细节设计是跑在 EE/ME 前面。真悲哀～～～也难怪做散热的愈來愈不值錢了。」
+                </Text>
+            </Box>
+        </Box>
+        <Box style={{ flex: '1', flexDirection: 'column', gap: '12px' }}>
+            <Box style={{ flexDirection: 'column', gap: '9px', padding: '16px', background: '#FFFFFF', border: '1px solid #D5D9DF', borderRadius: '6px' }}>
+                <Text style={{ fontSize: '16px', fontWeight: 'bold', color: '#193B5B', lineHeight: '1.4' }}>
+                    两段一手自述的对照
+                </Text>
+            <Box style={{ flexDirection: 'column', gap: '7px' }}>
+                <Box style={{ flexDirection: 'row', gap: '9px', alignItems: 'flex-start' }}>
+                    <Box style={{ width: '5px', height: '5px', background: '#7896B2', marginTop: '8px', borderRadius: '3px' }} />
+                    <Text style={{ fontSize: '15px', color: '#5B6B7B', lineHeight: '1.5', flex: '1' }}><b>有台架的企业</b> — 台架为唯一硬标准</Text>
+                </Box>                <Box style={{ flexDirection: 'row', gap: '9px', alignItems: 'flex-start' }}>
+                    <Box style={{ width: '5px', height: '5px', background: '#7896B2', marginTop: '8px', borderRadius: '3px' }} />
+                    <Text style={{ fontSize: '15px', color: '#5B6B7B', lineHeight: '1.5', flex: '1' }}><b>无台架的企业</b> — 仿真为<b style="color:#B07D1F">唯一可选项</b></Text>
+                </Box>            </Box>
+            </Box>            <Box style={{ flexDirection: 'column', gap: '9px', padding: '16px', background: '#FFFFFF', border: '1px solid #D5D9DF', borderRadius: '6px' }}>
+                <Text style={{ fontSize: '16px', fontWeight: 'bold', color: '#B07D1F', lineHeight: '1.4' }}>
+                    适用对象
+                </Text>
+            <Box style={{ flexDirection: 'column', gap: '7px' }}>
+                <Box style={{ flexDirection: 'row', gap: '9px', alignItems: 'flex-start' }}>
+                    <Box style={{ width: '5px', height: '5px', background: '#7896B2', marginTop: '8px', borderRadius: '3px' }} />
+                    <Text style={{ fontSize: '15px', color: '#5B6B7B', lineHeight: '1.5', flex: '1' }}>该类企业<b>既不在上市公司名单，也不在行业展会名录</b></Text>
+                </Box>                <Box style={{ flexDirection: 'row', gap: '9px', alignItems: 'flex-start' }}>
+                    <Box style={{ width: '5px', height: '5px', background: '#7896B2', marginTop: '8px', borderRadius: '3px' }} />
+                    <Text style={{ fontSize: '15px', color: '#5B6B7B', lineHeight: '1.5', flex: '1' }}>★ 客户分层改按<b style='color:#B07D1F'>「有无台架」</b>，原按行业划分</Text>
+                </Box>            </Box>
+            </Box>            <Box style={{ flexDirection: 'column', gap: '9px', padding: '16px', background: '#FFFFFF', border: '1px solid #D5D9DF', borderRadius: '6px' }}>
+                <Text style={{ fontSize: '16px', fontWeight: 'bold', color: '#7896B2', lineHeight: '1.4' }}>
+                    识别方法
+                </Text>
+                <Text style={{ fontSize: '15px', color: '#242D36', fontWeight: 'normal', lineHeight: '1.5' }}>
+                    以招标文件关键词识别：有台架者会写测试要求，无台架者仅写仿真/热分析/温度场。
+                </Text>
+            </Box>
+        </Box>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: '60px', right: '60px', bottom: '26px', flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+        <Text style={{ fontSize: '13px', color: '#8A97A5' }}>一手来源：工程师一手自述 ｜ 讲稿 2.2 · 2分钟 · 本次最重要发现</Text>
+        <Text style={{ fontSize: '13px', color: '#8A97A5' }}>12 / 29</Text>
+    </Box>
+</Slide>

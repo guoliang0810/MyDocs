@@ -1,0 +1,79 @@
+<Slide style={{
+    width: '1280px',
+    height: '720px',
+    padding: '56px 60px',
+    background: '#FFFFFF',
+    flexDirection: 'column',
+    gap: '20px',
+}}>
+    <Box style={{ flexDirection: 'column', gap: '12px' }}>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: '12px' }}>
+            <Box style={{ width: '30px', height: '30px', background: '#193B5B', borderRadius: '3px', justifyContent: 'center', alignItems: 'center' }}>
+                <Text style={{ fontSize: '15px', fontWeight: 'bold', color: '#FFFFFF' }}>02</Text>
+            </Box>
+            <Text style={{ fontSize: '30px', fontWeight: 'bold', color: '#193B5B', lineHeight: '1.25', flex: '1' }}>
+                真竞品：「什么都不做」— 替代价格为零
+            </Text>
+        </Box>
+        <Box style={{ height: '1px', background: '#E7ECF0', width: '100%' }} />
+    </Box>
+    <Box style={{ flexDirection: 'row', gap: '22px', flex: '1' }}>
+        <Box style={{ flex: '1.2', flexDirection: 'column', gap: '13px' }}>
+                <Text style={{ fontSize: '17px', color: '#242D36', fontWeight: 'bold', lineHeight: '1.5' }}>
+                    客户三级替代账
+                </Text>            <Box style={{ flexDirection: 'column', gap: '9px', padding: '16px', background: '#FFFFFF', border: '1px solid #D5D9DF', borderRadius: '6px' }}>
+                <Text style={{ fontSize: '16px', fontWeight: 'bold', color: '#7896B2', lineHeight: '1.4' }}>
+                    ① Excel 热阻网络 + 加余量设计
+                </Text>
+                <Text style={{ fontSize: '14px', color: '#5B6B7B', fontWeight: 'normal', lineHeight: '1.5' }}>
+                    成本近乎为零，但有规模天花板
+                </Text>
+            </Box>            <Box style={{ flexDirection: 'column', gap: '9px', padding: '16px', background: '#FFFFFF', border: '1px solid #D5D9DF', borderRadius: '6px' }}>
+                <Text style={{ fontSize: '16px', fontWeight: 'bold', color: '#7896B2', lineHeight: '1.4' }}>
+                    ② 花钱做台架
+                </Text>
+                <Text style={{ fontSize: '14px', color: '#5B6B7B', fontWeight: 'normal', lineHeight: '1.5' }}>
+                    真实但要预算、要人、要时间
+                </Text>
+            </Box>            <Box style={{ flexDirection: 'column', gap: '9px', padding: '16px', background: '#FDF6F6', border: '1px solid #D5D9DF', borderRadius: '6px' }}>
+                <Text style={{ fontSize: '16px', fontWeight: 'bold', color: '#8A1E1E', lineHeight: '1.4' }}>
+                    ③ 什么都不做（价格为零）
+                </Text>
+                <Text style={{ fontSize: '15px', color: '#8A1E1E', fontWeight: 'bold', lineHeight: '1.5' }}>
+                    价格为零 ← 这才是真正的对手
+                </Text>
+            </Box>                <Text style={{ fontSize: '16px', color: '#B07D1F', fontWeight: 'bold', lineHeight: '1.5' }}>
+                    ★ 功能对比表缺少第三级选项，该维度需重建。
+                </Text>
+        </Box>
+        <Box style={{ flex: '1', flexDirection: 'column', gap: '12px' }}>
+            <Box style={{ flexDirection: 'column', gap: '9px', padding: '16px', background: '#FFFFFF', border: '1px solid #D5D9DF', borderRadius: '6px' }}>
+                <Text style={{ fontSize: '16px', fontWeight: 'bold', color: '#193B5B', lineHeight: '1.4' }}>
+                    Excel 热阻网络的规模天花板
+                </Text>
+            <Box style={{ flexDirection: 'column', gap: '7px' }}>
+                <Box style={{ flexDirection: 'row', gap: '9px', alignItems: 'flex-start' }}>
+                    <Box style={{ width: '5px', height: '5px', background: '#7896B2', marginTop: '8px', borderRadius: '3px' }} />
+                    <Text style={{ fontSize: '16px', color: '#5B6B7B', lineHeight: '1.5', flex: '1' }}><b>10 个节点 = 45 个热阻</b></Text>
+                </Box>                <Box style={{ flexDirection: 'row', gap: '9px', alignItems: 'flex-start' }}>
+                    <Box style={{ width: '5px', height: '5px', background: '#7896B2', marginTop: '8px', borderRadius: '3px' }} />
+                    <Text style={{ fontSize: '16px', color: '#5B6B7B', lineHeight: '1.5', flex: '1' }}><b>20 个节点 = 190 项</b></Text>
+                </Box>            </Box>                <Text style={{ fontSize: '13px', color: '#8A97A5', fontWeight: 'normal', lineHeight: '1.5' }}>
+                    Ross Wilcoxon, <i>Electronics Cooling</i> 2011：超过这个量级「录入成本很可能大到收益被压过」
+                </Text>
+            </Box>            <Box style={{ flexDirection: 'column', gap: '9px', padding: '16px', background: '#FFFFFF', border: '1px solid #D5D9DF', borderRadius: '6px' }}>
+                <Text style={{ fontSize: '16px', fontWeight: 'bold', color: '#B07D1F', lineHeight: '1.4' }}>
+                    Excel 规模天花板给出的产品定位
+                </Text>
+                <Text style={{ fontSize: '16px', color: '#242D36', fontWeight: 'bold', lineHeight: '1.5' }}>
+                    产品单位定义为<b style="color:#B07D1F">客户 Excel 规模上限之后接续的那一步</b>。
+                </Text>
+            </Box>
+        </Box>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: '60px', right: '60px', bottom: '26px', flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+        <Text style={{ fontSize: '13px', color: '#8A97A5' }}>一手来源：Electronics Cooling 2011 ｜ 讲稿 2.1 · 1分30秒</Text>
+        <Text style={{ fontSize: '13px', color: '#8A97A5' }}>15 / 36</Text>
+    </Box>
+</Slide>

@@ -1,0 +1,701 @@
+{
+ "totals": {
+  "docs": 38,
+  "doc_chars": 583495,
+  "heads": 1241,
+  "table_rows": 5672,
+  "bullets": 1163,
+  "numbers": 18391,
+  "code_blocks": 42,
+  "wikilinks": 295,
+  "data": 2,
+  "office": 2,
+  "code": 16,
+  "junk": 110,
+  "junk_bytes": 3861498
+ },
+ "docs": [
+  {
+   "rel": "000-专家作业标准-四问.md",
+   "size": 31535,
+   "chars": 13617,
+   "heads": 28,
+   "table_rows": 170,
+   "bullets": 6,
+   "numbers": 388,
+   "code": 2
+  },
+  {
+   "rel": "000-多维交叉分析.md",
+   "size": 28859,
+   "chars": 11526,
+   "heads": 18,
+   "table_rows": 126,
+   "bullets": 9,
+   "numbers": 245,
+   "code": 2
+  },
+  {
+   "rel": "000-改写后的原始问题.md",
+   "size": 17052,
+   "chars": 6577,
+   "heads": 24,
+   "table_rows": 14,
+   "bullets": 5,
+   "numbers": 147,
+   "code": 0
+  },
+  {
+   "rel": "010-产品与战略\\BP事实核验与口径修正表.md",
+   "size": 39986,
+   "chars": 18287,
+   "heads": 30,
+   "table_rows": 146,
+   "bullets": 56,
+   "numbers": 627,
+   "code": 0
+  },
+  {
+   "rel": "010-产品与战略\\CTO技术战略与架构决策.md",
+   "size": 87489,
+   "chars": 42554,
+   "heads": 65,
+   "table_rows": 449,
+   "bullets": 11,
+   "numbers": 1385,
+   "code": 4
+  },
+  {
+   "rel": "010-产品与战略\\产品矩阵与定位.md",
+   "size": 10792,
+   "chars": 4426,
+   "heads": 15,
+   "table_rows": 34,
+   "bullets": 13,
+   "numbers": 92,
+   "code": 1
+  },
+  {
+   "rel": "010-产品与战略\\物理AI落地路径与商业判断.md",
+   "size": 11963,
+   "chars": 4890,
+   "heads": 17,
+   "table_rows": 67,
+   "bullets": 14,
+   "numbers": 101,
+   "code": 0
+  },
+  {
+   "rel": "010-产品与战略\\融资BP叙述手册.md",
+   "size": 117049,
+   "chars": 47651,
+   "heads": 114,
+   "table_rows": 587,
+   "bullets": 59,
+   "numbers": 1278,
+   "code": 4
+  },
+  {
+   "rel": "010-产品与战略\\资方视角与资本路径.md",
+   "size": 23890,
+   "chars": 9960,
+   "heads": 26,
+   "table_rows": 131,
+   "bullets": 7,
+   "numbers": 350,
+   "code": 0
+  },
+  {
+   "rel": "020-领域知识\\Aether-Pro代码库核验报告.md",
+   "size": 35004,
+   "chars": 17037,
+   "heads": 24,
+   "table_rows": 68,
+   "bullets": 71,
+   "numbers": 510,
+   "code": 1
+  },
+  {
+   "rel": "020-领域知识\\CAD与几何工程.md",
+   "size": 32647,
+   "chars": 17448,
+   "heads": 37,
+   "table_rows": 191,
+   "bullets": 41,
+   "numbers": 562,
+   "code": 1
+  },
+  {
+   "rel": "020-领域知识\\FDE角色与工作标准.md",
+   "size": 11734,
+   "chars": 5068,
+   "heads": 26,
+   "table_rows": 68,
+   "bullets": 27,
+   "numbers": 51,
+   "code": 1
+  },
+  {
+   "rel": "020-领域知识\\LLM在物理仿真中的角色边界.md",
+   "size": 5732,
+   "chars": 2534,
+   "heads": 13,
+   "table_rows": 19,
+   "bullets": 15,
+   "numbers": 40,
+   "code": 1
+  },
+  {
+   "rel": "020-领域知识\\Sim2Real与物理AI落地.md",
+   "size": 4766,
+   "chars": 2198,
+   "heads": 15,
+   "table_rows": 7,
+   "bullets": 9,
+   "numbers": 22,
+   "code": 0
+  },
+  {
+   "rel": "020-领域知识\\代理模型与神经算子工程化.md",
+   "size": 10683,
+   "chars": 5220,
+   "heads": 23,
+   "table_rows": 39,
+   "bullets": 9,
+   "numbers": 112,
+   "code": 0
+  },
+  {
+   "rel": "020-领域知识\\仿真可信度V-V与标准体系.md",
+   "size": 11181,
+   "chars": 5446,
+   "heads": 13,
+   "table_rows": 62,
+   "bullets": 7,
+   "numbers": 190,
+   "code": 0
+  },
+  {
+   "rel": "020-领域知识\\物理AI技术路线全景.md",
+   "size": 32480,
+   "chars": 15894,
+   "heads": 25,
+   "table_rows": 157,
+   "bullets": 28,
+   "numbers": 579,
+   "code": 0
+  },
+  {
+   "rel": "020-领域知识\\领域知识索引.md",
+   "size": 31202,
+   "chars": 13236,
+   "heads": 19,
+   "table_rows": 69,
+   "bullets": 59,
+   "numbers": 488,
+   "code": 3
+  },
+  {
+   "rel": "030-竞品与市场\\四场景竞品对标与定位重定.md",
+   "size": 54457,
+   "chars": 26070,
+   "heads": 35,
+   "table_rows": 179,
+   "bullets": 33,
+   "numbers": 904,
+   "code": 0
+  },
+  {
+   "rel": "030-竞品与市场\\竞品与市场情报.md",
+   "size": 18668,
+   "chars": 8650,
+   "heads": 20,
+   "table_rows": 60,
+   "bullets": 24,
+   "numbers": 232,
+   "code": 0
+  },
+  {
+   "rel": "030-竞品与市场\\竞品作战手册.md",
+   "size": 33838,
+   "chars": 13777,
+   "heads": 35,
+   "table_rows": 191,
+   "bullets": 6,
+   "numbers": 264,
+   "code": 1
+  },
+  {
+   "rel": "030-竞品与市场\\竞品地图.md",
+   "size": 42582,
+   "chars": 18961,
+   "heads": 28,
+   "table_rows": 164,
+   "bullets": 11,
+   "numbers": 711,
+   "code": 0
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热市场研究报告-市场机会与证据核验-2026-10-28.md",
+   "size": 40326,
+   "chars": 15269,
+   "heads": 27,
+   "table_rows": 121,
+   "bullets": 36,
+   "numbers": 248,
+   "code": 0
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热市场调研-MR作业标准（v4-实取数版）.md",
+   "size": 56361,
+   "chars": 23332,
+   "heads": 52,
+   "table_rows": 223,
+   "bullets": 63,
+   "numbers": 742,
+   "code": 0
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热市场调研-UR作业标准（v4-用户研究视角）.md",
+   "size": 61045,
+   "chars": 26879,
+   "heads": 40,
+   "table_rows": 211,
+   "bullets": 43,
+   "numbers": 862,
+   "code": 2
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热市场调研-专家作业标准（v3-深度版）.md",
+   "size": 37314,
+   "chars": 14513,
+   "heads": 39,
+   "table_rows": 163,
+   "bullets": 31,
+   "numbers": 340,
+   "code": 1
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热市场调研-专家作业标准（v4-仪器版）.md",
+   "size": 49090,
+   "chars": 19585,
+   "heads": 50,
+   "table_rows": 209,
+   "bullets": 47,
+   "numbers": 759,
+   "code": 1
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热市场调研作业方案-专家四问与改写提问.md",
+   "size": 46945,
+   "chars": 19192,
+   "heads": 42,
+   "table_rows": 230,
+   "bullets": 16,
+   "numbers": 570,
+   "code": 1
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热调研-CEO汇报稿（2026-10-29）.md",
+   "size": 35532,
+   "chars": 14254,
+   "heads": 31,
+   "table_rows": 111,
+   "bullets": 23,
+   "numbers": 503,
+   "code": 0
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热调研-作业设计与汇报骨架（2026-10-28）.md",
+   "size": 27691,
+   "chars": 10293,
+   "heads": 29,
+   "table_rows": 108,
+   "bullets": 35,
+   "numbers": 341,
+   "code": 0
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热领域用户研究报告-专家四问与执行方案（2026-10-28）.md",
+   "size": 33343,
+   "chars": 12456,
+   "heads": 29,
+   "table_rows": 113,
+   "bullets": 56,
+   "numbers": 200,
+   "code": 0
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热领域研究-高级IR作业标准（v4-投资研究视角）.md",
+   "size": 61433,
+   "chars": 26650,
+   "heads": 45,
+   "table_rows": 233,
+   "bullets": 57,
+   "numbers": 1213,
+   "code": 0
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热领域调研-专家作业标准（v4-投资视角）.md",
+   "size": 45144,
+   "chars": 18208,
+   "heads": 45,
+   "table_rows": 227,
+   "bullets": 58,
+   "numbers": 578,
+   "code": 0
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\DESIGN.md",
+   "size": 8407,
+   "chars": 3685,
+   "heads": 11,
+   "table_rows": 69,
+   "bullets": 15,
+   "numbers": 275,
+   "code": 0
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\数据与证据\\产业集群与企业底数-2026-11.md",
+   "size": 9530,
+   "chars": 4507,
+   "heads": 12,
+   "table_rows": 36,
+   "bullets": 31,
+   "numbers": 303,
+   "code": 1
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\数据与证据\\外部数据补充-2026-11-02.md",
+   "size": 30378,
+   "chars": 13847,
+   "heads": 20,
+   "table_rows": 0,
+   "bullets": 106,
+   "numbers": 625,
+   "code": 0
+  },
+  {
+   "rel": "050-用户与需求\\产品商业调研方法论.md",
+   "size": 90967,
+   "chars": 36429,
+   "heads": 86,
+   "table_rows": 433,
+   "bullets": 19,
+   "numbers": 1193,
+   "code": 13
+  },
+  {
+   "rel": "050-用户与需求\\用户维度档案.md",
+   "size": 33076,
+   "chars": 13369,
+   "heads": 33,
+   "table_rows": 187,
+   "bullets": 7,
+   "numbers": 361,
+   "code": 2
+  }
+ ],
+ "data": [
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热研究证据台账-2026-10-28.json",
+   "size": 8552,
+   "dir": "040-产品调研\\散热市场产品调研"
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\数据与证据\\目标企业库-长三角珠三角-2026-11.csv",
+   "size": 11955,
+   "dir": "040-产品调研\\散热市场产品调研\\数据与证据"
+  }
+ ],
+ "office": [
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\FEMAI散热器客户拜访清单（精简版）.xlsx",
+   "size": 43265,
+   "dir": "040-产品调研\\散热市场产品调研"
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\散热调研CEO汇报-2026-11-能力对齐版.pptx",
+   "size": 188198,
+   "dir": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报"
+  }
+ ],
+ "code": [
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\工具\\crawl_thermal.py",
+   "size": 8373,
+   "dir": "040-产品调研\\散热市场产品调研\\工具"
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\add_notes.py",
+   "size": 38300,
+   "dir": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报"
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\assemble.py",
+   "size": 3274,
+   "dir": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报"
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\build_deck.py",
+   "size": 107089,
+   "dir": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报"
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\build_deck_ceo_v5.py",
+   "size": 48206,
+   "dir": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报"
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\build_deck_market.py",
+   "size": 57540,
+   "dir": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报"
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\deck_lib.py",
+   "size": 11629,
+   "dir": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报"
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\deconclude_pages.py",
+   "size": 25635,
+   "dir": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报"
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\fix_ai_pages.py",
+   "size": 3602,
+   "dir": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报"
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\fix_expressions.py",
+   "size": 5093,
+   "dir": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报"
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\fix_lt.py",
+   "size": 1811,
+   "dir": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报"
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\gen_slides2.py",
+   "size": 60965,
+   "dir": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报"
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\gen_slides_ai.py",
+   "size": 3973,
+   "dir": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报"
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\gen_slides_old.py",
+   "size": 59854,
+   "dir": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报"
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\_dump_deck.py",
+   "size": 1738,
+   "dir": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报"
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\_patch_dataonly.py",
+   "size": 11207,
+   "dir": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报"
+  }
+ ],
+ "junk_sample": [
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\_dump_deck.txt",
+   "size": 4636,
+   "dir": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报"
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-8ea94b17a7a04b9e90c1400b826a6819\\render\\manifest.json",
+   "size": 5885,
+   "dir": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-8ea94b17a7a04b9e90c1400b826a6819\\render"
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-8ea94b17a7a04b9e90c1400b826a6819\\render\\page-0001.png",
+   "size": 120169,
+   "dir": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-8ea94b17a7a04b9e90c1400b826a6819\\render"
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-8ea94b17a7a04b9e90c1400b826a6819\\render\\page-0002.png",
+   "size": 102719,
+   "dir": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-8ea94b17a7a04b9e90c1400b826a6819\\render"
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-8ea94b17a7a04b9e90c1400b826a6819\\render\\page-0003.png",
+   "size": 100624,
+   "dir": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-8ea94b17a7a04b9e90c1400b826a6819\\render"
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-8ea94b17a7a04b9e90c1400b826a6819\\render\\page-0004.png",
+   "size": 82383,
+   "dir": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-8ea94b17a7a04b9e90c1400b826a6819\\render"
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-8ea94b17a7a04b9e90c1400b826a6819\\render\\page-0005.png",
+   "size": 86093,
+   "dir": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-8ea94b17a7a04b9e90c1400b826a6819\\render"
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-8ea94b17a7a04b9e90c1400b826a6819\\render\\page-0006.png",
+   "size": 89385,
+   "dir": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-8ea94b17a7a04b9e90c1400b826a6819\\render"
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-8ea94b17a7a04b9e90c1400b826a6819\\render\\page-0007.png",
+   "size": 70847,
+   "dir": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-8ea94b17a7a04b9e90c1400b826a6819\\render"
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-8ea94b17a7a04b9e90c1400b826a6819\\render\\page-0008.png",
+   "size": 90068,
+   "dir": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-8ea94b17a7a04b9e90c1400b826a6819\\render"
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-8ea94b17a7a04b9e90c1400b826a6819\\render\\page-0009.png",
+   "size": 97377,
+   "dir": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-8ea94b17a7a04b9e90c1400b826a6819\\render"
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-8ea94b17a7a04b9e90c1400b826a6819\\render\\page-0010.png",
+   "size": 113305,
+   "dir": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-8ea94b17a7a04b9e90c1400b826a6819\\render"
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-8ea94b17a7a04b9e90c1400b826a6819\\render\\page-0011.png",
+   "size": 91133,
+   "dir": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-8ea94b17a7a04b9e90c1400b826a6819\\render"
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-8ea94b17a7a04b9e90c1400b826a6819\\render\\page-0012.png",
+   "size": 73734,
+   "dir": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-8ea94b17a7a04b9e90c1400b826a6819\\render"
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-f8f57eaebf0142bcbd42637dadb59b98\\render\\manifest.json",
+   "size": 3169,
+   "dir": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-f8f57eaebf0142bcbd42637dadb59b98\\render"
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-f8f57eaebf0142bcbd42637dadb59b98\\render\\page-0001.png",
+   "size": 105628,
+   "dir": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-f8f57eaebf0142bcbd42637dadb59b98\\render"
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-f8f57eaebf0142bcbd42637dadb59b98\\render\\page-0002.png",
+   "size": 120169,
+   "dir": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-f8f57eaebf0142bcbd42637dadb59b98\\render"
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-f8f57eaebf0142bcbd42637dadb59b98\\render\\page-0003.png",
+   "size": 100624,
+   "dir": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-f8f57eaebf0142bcbd42637dadb59b98\\render"
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-f8f57eaebf0142bcbd42637dadb59b98\\render\\page-0004.png",
+   "size": 86091,
+   "dir": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-f8f57eaebf0142bcbd42637dadb59b98\\render"
+  },
+  {
+   "rel": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-f8f57eaebf0142bcbd42637dadb59b98\\render\\page-0005.png",
+   "size": 90058,
+   "dir": "040-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-f8f57eaebf0142bcbd42637dadb59b98\\render"
+  }
+ ],
+ "broken_links": [
+  [
+   "000-多维交叉分析.md",
+   "README"
+  ],
+  [
+   "010-产品与战略\\产品矩阵与定位.md",
+   "200-FDE交付与客户/010-交付方法论/交付方法论索引"
+  ],
+  [
+   "010-产品与战略\\物理AI落地路径与商业判断.md",
+   "200-FDE交付与客户/010-交付方法论/交付验收与报告规范"
+  ],
+  [
+   "010-产品与战略\\物理AI落地路径与商业判断.md",
+   "500-模板与规范/PoC方案模板"
+  ],
+  [
+   "010-产品与战略\\物理AI落地路径与商业判断.md",
+   "500-模板与规范/PoC方案模板"
+  ],
+  [
+   "010-产品与战略\\物理AI落地路径与商业判断.md",
+   "200-FDE交付与客户/010-交付方法论/交付验收与报告规范"
+  ],
+  [
+   "010-产品与战略\\融资BP叙述手册.md",
+   "README"
+  ],
+  [
+   "010-产品与战略\\资方视角与资本路径.md",
+   "README"
+  ],
+  [
+   "020-领域知识\\Aether-Pro代码库核验报告.md",
+   "700-职业档案/20-能力与证据/能力证据矩阵"
+  ],
+  [
+   "020-领域知识\\Aether-Pro代码库核验报告.md",
+   "700-职业档案/20-能力与证据/能力证据矩阵"
+  ],
+  [
+   "020-领域知识\\Aether-Pro代码库核验报告.md",
+   "README"
+  ],
+  [
+   "020-领域知识\\Aether-Pro代码库核验报告.md",
+   "700-职业档案/20-能力与证据/能力证据矩阵"
+  ],
+  [
+   "020-领域知识\\FDE角色与工作标准.md",
+   "200-FDE交付与客户/010-交付方法论/交付方法论索引"
+  ],
+  [
+   "020-领域知识\\仿真可信度V-V与标准体系.md",
+   "交付验收与报告规范"
+  ],
+  [
+   "020-领域知识\\领域知识索引.md",
+   "交付验收与报告规范"
+  ],
+  [
+   "020-领域知识\\领域知识索引.md",
+   "README"
+  ],
+  [
+   "020-领域知识\\领域知识索引.md",
+   "400-分享和调研/01-产品调研/散热市场产品调研/01-散热行业与业务机会主报告"
+  ],
+  [
+   "030-竞品与市场\\竞品作战手册.md",
+   "README"
+  ],
+  [
+   "040-产品调研\\散热市场产品调研\\散热调研-CEO汇报稿（2026-10-29）.md",
+   "400-分享和调研/01-产品调研/散热市场产品调研/00-散热调研文件索引-2026-10-28"
+  ],
+  [
+   "050-用户与需求\\产品商业调研方法论.md",
+   "README"
+  ],
+  [
+   "050-用户与需求\\用户维度档案.md",
+   "README"
+  ],
+  [
+   "050-用户与需求\\用户维度档案.md",
+   "200-FDE交付与客户/010-交付方法论/交付方法论索引"
+  ],
+  [
+   "050-用户与需求\\用户维度档案.md",
+   "500-模板与规范/PoC方案模板"
+  ]
+ ]
+}

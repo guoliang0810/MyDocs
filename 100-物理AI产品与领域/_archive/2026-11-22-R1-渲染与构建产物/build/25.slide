@@ -1,0 +1,46 @@
+<Slide style={{
+    width: '1280px',
+    height: '720px',
+    padding: '56px 60px',
+    background: '#FFFFFF',
+    flexDirection: 'column',
+    justifyContent: 'space-between',
+}}>
+    <Box style={{ flexDirection: 'column', gap: '10px' }}>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: '14px' }}>
+            <Box style={{ width: '44px', height: '6px', background: '#B07D1F' }} />
+            <Text style={{ fontSize: '16px', color: '#7896B2', letterSpacing: '3px' }}>04</Text>
+        </Box>
+        <Text style={{ fontSize: '54px', fontWeight: 'bold', color: '#193B5B', lineHeight: '1.2' }}>
+            我们进不去的那道门
+        </Text>
+        <Text style={{ fontSize: '20px', color: '#5B6B7B', lineHeight: '1.5', marginTop: '4px' }}>
+            这是本次调研最意外的发现，也最影响我们能不能做直销。
+        </Text>
+    </Box>
+
+    <Box style={{ flexDirection: 'column', gap: '20px', padding: '32px 36px', background: '#193B5B', borderRadius: '8px' }}>
+            <Box style={{ flexDirection: 'row', gap: '12px', alignItems: 'flex-start' }}>
+                <Box style={{ width: '6px', height: '6px', background: '#B07D1F', marginTop: '9px', borderRadius: '3px' }} />
+                <Text style={{ fontSize: '19px', color: '#FFFFFF', lineHeight: '1.5', flex: '1' }}>
+                    头部客户三个资质条件　<span style={{ color: '#9FB6CA', fontSize: '16px' }}>我们一个都不满足，直客走不通</span>
+                </Text>
+            </Box>
+            <Box style={{ flexDirection: 'row', gap: '12px', alignItems: 'flex-start' }}>
+                <Box style={{ width: '6px', height: '6px', background: '#B07D1F', marginTop: '9px', borderRadius: '3px' }} />
+                <Text style={{ fontSize: '19px', color: '#FFFFFF', lineHeight: '1.5', flex: '1' }}>
+                    但同一个公告里　<span style={{ color: '#9FB6CA', fontSize: '16px' }}>藏着「自动校准 + 不确定性分析」的真需求</span>
+                </Text>
+            </Box>
+            <Box style={{ flexDirection: 'row', gap: '12px', alignItems: 'flex-start' }}>
+                <Box style={{ width: '6px', height: '6px', background: '#B07D1F', marginTop: '9px', borderRadius: '3px' }} />
+                <Text style={{ fontSize: '19px', color: '#FFFFFF', lineHeight: '1.5', flex: '1' }}>
+                    采购预算量级　<span style={{ color: '#9FB6CA', fontSize: '16px' }}>单套软件百万级封顶，决定先做服务</span>
+                </Text>
+            </Box>
+    </Box>
+    <Box style={{ position: 'absolute', left: '60px', right: '60px', bottom: '26px', flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+        <Text style={{ fontSize: '13px', color: '#8A97A5' }}>四段：5 分钟</Text>
+        <Text style={{ fontSize: '13px', color: '#8A97A5' }}>25 / 36</Text>
+    </Box>
+</Slide>

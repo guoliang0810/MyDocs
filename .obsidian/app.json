@@ -6,17 +6,24 @@
     "downscalePercent": 100
   },
   "promptDelete": false,
-  "newFileLocation": "current",
-  "attachmentFolderPath": "./assets",
+  "newFileLocation": "folder",
+  "attachmentFolderPath": "附件",
   "livePreview": true,
   "defaultViewMode": "source",
   "showLineNumber": false,
-  "readableLineLength": true,
+  "readableLineLength": false,
   "strictLineBreaks": false,
   "showFrontmatter": false,
   "foldHeading": true,
   "foldIndent": true,
   "showIndentGuide": true,
   "useMarkdownLinks": true,
-  "newLinkFormat": "relative"
+  "newLinkFormat": "relative",
+  "settingsPopoutWindow": true,
+  "rightToLeft": false,
+  "spellcheck": true,
+  "autoPairBrackets": true,
+  "autoPairMarkdown": true,
+  "autoConvertHtml": true,
+  "vimMode": false
 }

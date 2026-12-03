@@ -1,0 +1,2 @@
+BOM 检查 | 注入：文件头加 UTF-8 BOM | 注入后命中=1 | 还原后=0 | OK
+front matter 完整性 | 注入：删掉 tags 字段 | 注入后命中=0 | 还原后=0 | FAIL

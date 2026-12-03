@@ -1,0 +1,61 @@
+<Slide style={{
+    width: '1280px',
+    height: '720px',
+    padding: '56px 60px',
+    background: '#FFFFFF',
+    flexDirection: 'column',
+    gap: '20px',
+}}>
+    <Box style={{ flexDirection: 'column', gap: '12px' }}>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: '12px' }}>
+            <Box style={{ width: '30px', height: '30px', background: '#193B5B', borderRadius: '3px', justifyContent: 'center', alignItems: 'center' }}>
+                <Text style={{ fontSize: '15px', fontWeight: 'bold', color: '#FFFFFF' }}>03</Text>
+            </Box>
+            <Text style={{ fontSize: '30px', fontWeight: 'bold', color: '#193B5B', lineHeight: '1.25', flex: '1' }}>
+                池子边界：四个数据对象与各自可用性
+            </Text>
+        </Box>
+        <Box style={{ height: '1px', background: '#E7ECF0', width: '100%' }} />
+    </Box>
+    <Box style={{ flexDirection: 'column', gap: '13px', flex: '1' }}>
+            <Table
+                style={{ width: '100%', height: '250px' }}
+                defaultTextStyle={{ fontSize: '14px', textAlign: 'left', color: '#242D36' }}
+                defaultCellStyle={{
+                    border: {
+                        left: { width: 1, color: '#E7ECF0' },
+                        right: { width: 1, color: '#E7ECF0' },
+                        top: { width: 1, color: '#E7ECF0' },
+                        bottom: { width: 1, color: '#E7ECF0' },
+                    },
+                    padding: '8px 12px',
+                    verticalAlign: 'middle',
+                }}
+                columnWidths={[2.3, 1.2, 1.8, 2.5, 0.6]}
+                cells={[[{"text": "数据对象", "textStyle": {"bold": true, "color": "#FFFFFF"}, "cellStyle": {"background": {"color": "#193B5B"}}}, {"text": "数字", "textStyle": {"bold": true, "color": "#FFFFFF"}, "cellStyle": {"background": {"color": "#193B5B"}}}, {"text": "能支持什么", "textStyle": {"bold": true, "color": "#FFFFFF"}, "cellStyle": {"background": {"color": "#193B5B"}}}, {"text": "不能支持什么", "textStyle": {"bold": true, "color": "#FFFFFF"}, "cellStyle": {"background": {"color": "#193B5B"}}}, {"text": "等级", "textStyle": {"bold": true, "color": "#FFFFFF"}, "cellStyle": {"background": {"color": "#193B5B"}}}], [{"text": "2025 中国电子散热仿真软件市场", "textStyle": {}, "cellStyle": {}}, {"text": "3.64 亿元", "textStyle": {}, "cellStyle": {}}, {"text": "判断特定软件赛道量级", "textStyle": {}, "cellStyle": {}}, {"text": "不是散热器/液冷硬件总市场；★ 不是我们的池子", "textStyle": {}, "cellStyle": {}}, {"text": "🟡", "textStyle": {}, "cellStyle": {}}], [{"text": "5 家 A 股散热企业 2025 研发费用", "textStyle": {}, "cellStyle": {}}, {"text": "14.75 亿元", "textStyle": {}, "cellStyle": {}}, {"text": "排除法判定池子归属", "textStyle": {}, "cellStyle": {}}, {"text": "—", "textStyle": {}, "cellStyle": {}}, {"text": "🅐", "textStyle": {}, "cellStyle": {}}], [{"text": "3.64 ÷ 14.75", "textStyle": {}, "cellStyle": {}}, {"text": "24.7%", "textStyle": {}, "cellStyle": {}}, {"text": "撑不住这个池子", "textStyle": {}, "cellStyle": {}}, {"text": "—", "textStyle": {}, "cellStyle": {}}, {"text": "🅐", "textStyle": {}, "cellStyle": {}}], [{"text": "现有客户工作簿", "textStyle": {}, "cellStyle": {}}, {"text": "57 条线索", "textStyle": {}, "cellStyle": {}}, {"text": "公司/产品/地域/触达底表", "textStyle": {}, "cellStyle": {}}, {"text": "无采购证据，不能称 57 个有效买家", "textStyle": {}, "cellStyle": {}}, {"text": "🅐", "textStyle": {}, "cellStyle": {}}], [{"text": "岗位原稿 / 采购原稿", "textStyle": {}, "cellStyle": {}}, {"text": "44 展示行 / 19 项目", "textStyle": {}, "cellStyle": {}}, {"text": "需求与预算的回源入口", "textStyle": {}, "cellStyle": {}}, {"text": "不是已复核合同，不是当前预算", "textStyle": {}, "cellStyle": {}}, {"text": "🅐", "textStyle": {}, "cellStyle": {}}]]}
+            />
+        <Box style={{ flexDirection: 'row', gap: '20px', flex: '1' }}>
+            <Box style={{ flex: '1.2', flexDirection: 'column', gap: '10px', padding: '18px', background: '#193B5B', borderRadius: '6px' }}>
+                                <Text style={{ fontSize: '18px', color: '#FFFFFF', fontWeight: 'bold', lineHeight: '1.5' }}>
+                    ★ 3.64 亿的使用方式：排除法锚点
+                </Text>}
+                                <Text style={{ fontSize: '15px', color: '#C6D5E2', fontWeight: 'normal', lineHeight: '1.5' }}>
+                    反向验证：若该市场规模成立，其购买方须具备的支付能力校验
+                </Text>}
+            </Box>
+            <Box style={{ flex: '1', flexDirection: 'column', gap: '10px', padding: '18px', border: '1px dashed #D8C0C0', borderRadius: '6px' }}>
+                                <Text style={{ fontSize: '16px', color: '#8A1E1E', fontWeight: 'bold', lineHeight: '1.5' }}>
+                    可拿份额：暂不可测算
+                </Text>}
+                                <Text style={{ fontSize: '14px', color: '#5B6B7B', fontWeight: 'normal', lineHeight: '1.5' }}>
+                    缺五个参数：目标企业有效总数、可购买团队数、年度可执行支出、采购周期、赢单概率。
+                </Text>}
+            </Box>
+        </Box>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: '60px', right: '60px', bottom: '26px', flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+        <Text style={{ fontSize: '13px', color: '#8A97A5' }}>一手来源：IDC 官网正文（报告原文未获取）+ A股年报 ｜ 讲稿 3.1 · 2分钟</Text>
+        <Text style={{ fontSize: '13px', color: '#8A97A5' }}>17 / 29</Text>
+    </Box>
+</Slide>

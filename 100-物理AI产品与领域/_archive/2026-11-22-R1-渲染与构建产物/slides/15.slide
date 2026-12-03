@@ -1,0 +1,73 @@
+<Slide style={{
+    width: '1280px',
+    height: '720px',
+    padding: '56px 60px',
+    background: '#FFFFFF',
+    flexDirection: 'column',
+    gap: '20px',
+}}>
+    <Box style={{ flexDirection: 'column', gap: '12px' }}>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: '12px' }}>
+            <Box style={{ width: '30px', height: '30px', background: '#193B5B', borderRadius: '3px', justifyContent: 'center', alignItems: 'center' }}>
+                <Text style={{ fontSize: '15px', fontWeight: 'bold', color: '#FFFFFF' }}>02</Text>
+            </Box>
+            <Text style={{ fontSize: '30px', fontWeight: 'bold', color: '#193B5B', lineHeight: '1.25', flex: '1' }}>
+                两家客户为 GB/T 标准起草单位
+            </Text>
+        </Box>
+        <Box style={{ height: '1px', background: '#E7ECF0', width: '100%' }} />
+    </Box>
+    <Box style={{ flexDirection: 'row', gap: '22px', flex: '1' }}>
+        <Box style={{ flex: '1.2', flexDirection: 'column', gap: '12px' }}>
+            <Box style={{ flexDirection: 'column', gap: '9px', padding: '16px', background: '#FFFFFF', border: '1px solid #D5D9DF', borderRadius: '6px' }}>
+                <Text style={{ fontSize: '16px', fontWeight: 'bold', color: '#193B5B', lineHeight: '1.4' }}>
+                    GB/T 8446.2-2022《电力半导体器件用散热器 第2部分：热阻和流阻测量方法》
+                </Text>
+            <Box style={{ flexDirection: 'column', gap: '7px' }}>
+                <Box style={{ flexDirection: 'row', gap: '9px', alignItems: 'flex-start' }}>
+                    <Box style={{ width: '5px', height: '5px', background: '#7896B2', marginTop: '8px', borderRadius: '3px' }} />
+                    <Text style={{ fontSize: '15px', color: '#5B6B7B', lineHeight: '1.5', flex: '1' }}>起草单位含 <b>广州高澜</b>、<b>祥博传热</b></Text>
+                </Box>            </Box>
+            </Box>            <Box style={{ flexDirection: 'column', gap: '9px', padding: '16px', background: '#FFFFFF', border: '1px solid #D5D9DF', borderRadius: '6px' }}>
+                <Text style={{ fontSize: '16px', fontWeight: 'bold', color: '#193B5B', lineHeight: '1.4' }}>
+                    GB/T 48023-2026《数据中心冷板式液冷系统技术规范》（80 多家）
+                </Text>
+            <Box style={{ flexDirection: 'column', gap: '7px' }}>
+                <Box style={{ flexDirection: 'row', gap: '9px', alignItems: 'flex-start' }}>
+                    <Box style={{ width: '5px', height: '5px', background: '#7896B2', marginTop: '8px', borderRadius: '3px' }} />
+                    <Text style={{ fontSize: '15px', color: '#5B6B7B', lineHeight: '1.5', flex: '1' }}>起草单位含 <b>广州高澜</b>、<b>深圳英维克</b>、<b>祥博传热</b>、<b>东莞市立敏达</b></Text>
+                </Box>            </Box>
+            </Box>
+        </Box>
+        <Box style={{ flex: '1', flexDirection: 'column', gap: '12px' }}>
+            <Box style={{ flexDirection: 'column', gap: '9px', padding: '16px', background: '#FFFFFF', border: '1px solid #D5D9DF', borderRadius: '6px' }}>
+                <Text style={{ fontSize: '16px', fontWeight: 'bold', color: '#B07D1F', lineHeight: '1.4' }}>
+                    英维克在客户清单中列第 57 位
+                </Text>
+                <Text style={{ fontSize: '18px', color: '#242D36', fontWeight: 'bold', lineHeight: '1.5' }}>
+                    ★ 身份为<b style="color:#B07D1F">标准起草单位</b>，非仅为潜在客户。
+                </Text>
+            </Box>            <Box style={{ flexDirection: 'column', gap: '9px', padding: '16px', background: '#FFFFFF', border: '1px solid #D5D9DF', borderRadius: '6px' }}>
+                <Text style={{ fontSize: '16px', fontWeight: 'bold', color: '#2F6B4F', lineHeight: '1.4' }}>
+                    可执行路径
+                </Text>
+            <Box style={{ flexDirection: 'column', gap: '7px' }}>
+                <Box style={{ flexDirection: 'row', gap: '9px', alignItems: 'flex-start' }}>
+                    <Box style={{ width: '5px', height: '5px', background: '#7896B2', marginTop: '8px', borderRadius: '3px' }} />
+                    <Text style={{ fontSize: '15px', color: '#5B6B7B', lineHeight: '1.5', flex: '1' }}>路径：<b>参与标准起草</b></Text>
+                </Box>                <Box style={{ flexDirection: 'row', gap: '9px', alignItems: 'flex-start' }}>
+                    <Box style={{ width: '5px', height: '5px', background: '#7896B2', marginTop: '8px', borderRadius: '3px' }} />
+                    <Text style={{ fontSize: '15px', color: '#5B6B7B', lineHeight: '1.5', flex: '1' }}>依据：后续招标技术条款由标准起草人编写</Text>
+                </Box>                <Box style={{ flexDirection: 'row', gap: '9px', alignItems: 'flex-start' }}>
+                    <Box style={{ width: '5px', height: '5px', background: '#7896B2', marginTop: '8px', borderRadius: '3px' }} />
+                    <Text style={{ fontSize: '15px', color: '#5B6B7B', lineHeight: '1.5', flex: '1' }}>★ 若《参数真实性声明》进入标准，则成为品类级验收语言</Text>
+                </Box>            </Box>
+            </Box>
+        </Box>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: '60px', right: '60px', bottom: '26px', flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+        <Text style={{ fontSize: '13px', color: '#8A97A5' }}>一手来源：GB/T 标准起草单位名单 ｜ 讲稿 2.5 · 1分钟</Text>
+        <Text style={{ fontSize: '13px', color: '#8A97A5' }}>15 / 29</Text>
+    </Box>
+</Slide>

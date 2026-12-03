@@ -1,0 +1,310 @@
+{
+ "totals": {
+  "docs": 37,
+  "chars": 566000,
+  "heads": 1203,
+  "tables": 5501,
+  "bullets": 1179,
+  "numbers": 18054,
+  "units": 25937,
+  "density_per_kchar": 45.8
+ },
+ "docs": [
+  {
+   "rel": "00-索引/01-术语与命名规范.md",
+   "chars": 2614,
+   "heads": 8,
+   "table_rows": 48,
+   "bullets": 7,
+   "numbers": 30
+  },
+  {
+   "rel": "00-索引/02-产品代际与口径对照.md",
+   "chars": 1834,
+   "heads": 6,
+   "table_rows": 25,
+   "bullets": 8,
+   "numbers": 78
+  },
+  {
+   "rel": "00-索引/README.md",
+   "chars": 3399,
+   "heads": 12,
+   "table_rows": 47,
+   "bullets": 8,
+   "numbers": 156
+  },
+  {
+   "rel": "010-产品与战略/BP事实核验与口径修正表.md",
+   "chars": 18365,
+   "heads": 30,
+   "table_rows": 146,
+   "bullets": 56,
+   "numbers": 642
+  },
+  {
+   "rel": "010-产品与战略/CTO技术战略与架构决策.md",
+   "chars": 42580,
+   "heads": 65,
+   "table_rows": 449,
+   "bullets": 11,
+   "numbers": 1390
+  },
+  {
+   "rel": "010-产品与战略/产品矩阵与定位.md",
+   "chars": 6626,
+   "heads": 21,
+   "table_rows": 52,
+   "bullets": 27,
+   "numbers": 168
+  },
+  {
+   "rel": "010-产品与战略/物理AI落地路径与商业判断.md",
+   "chars": 4943,
+   "heads": 17,
+   "table_rows": 67,
+   "bullets": 14,
+   "numbers": 108
+  },
+  {
+   "rel": "010-产品与战略/融资BP叙述手册.md",
+   "chars": 47711,
+   "heads": 114,
+   "table_rows": 587,
+   "bullets": 59,
+   "numbers": 1286
+  },
+  {
+   "rel": "010-产品与战略/资方视角与资本路径.md",
+   "chars": 10115,
+   "heads": 26,
+   "table_rows": 131,
+   "bullets": 7,
+   "numbers": 366
+  },
+  {
+   "rel": "020-领域知识/Aether-Pro代码库核验报告.md",
+   "chars": 17035,
+   "heads": 24,
+   "table_rows": 68,
+   "bullets": 71,
+   "numbers": 508
+  },
+  {
+   "rel": "020-领域知识/CAD与几何工程.md",
+   "chars": 17543,
+   "heads": 37,
+   "table_rows": 191,
+   "bullets": 41,
+   "numbers": 573
+  },
+  {
+   "rel": "020-领域知识/FDE角色与工作标准.md",
+   "chars": 5116,
+   "heads": 26,
+   "table_rows": 68,
+   "bullets": 27,
+   "numbers": 55
+  },
+  {
+   "rel": "020-领域知识/LLM在物理仿真中的角色边界.md",
+   "chars": 4855,
+   "heads": 19,
+   "table_rows": 47,
+   "bullets": 19,
+   "numbers": 77
+  },
+  {
+   "rel": "020-领域知识/Sim2Real与物理AI落地.md",
+   "chars": 5427,
+   "heads": 20,
+   "table_rows": 49,
+   "bullets": 19,
+   "numbers": 98
+  },
+  {
+   "rel": "020-领域知识/代理模型与神经算子工程化.md",
+   "chars": 5289,
+   "heads": 23,
+   "table_rows": 39,
+   "bullets": 9,
+   "numbers": 118
+  },
+  {
+   "rel": "020-领域知识/仿真可信度V-V与标准体系.md",
+   "chars": 5494,
+   "heads": 13,
+   "table_rows": 62,
+   "bullets": 7,
+   "numbers": 194
+  },
+  {
+   "rel": "020-领域知识/物理AI技术路线全景.md",
+   "chars": 16012,
+   "heads": 25,
+   "table_rows": 157,
+   "bullets": 28,
+   "numbers": 592
+  },
+  {
+   "rel": "020-领域知识/领域知识索引.md",
+   "chars": 13997,
+   "heads": 19,
+   "table_rows": 69,
+   "bullets": 59,
+   "numbers": 563
+  },
+  {
+   "rel": "030-竞品与市场/四场景竞品对标与定位重定.md",
+   "chars": 26096,
+   "heads": 35,
+   "table_rows": 179,
+   "bullets": 33,
+   "numbers": 909
+  },
+  {
+   "rel": "030-竞品与市场/竞品与市场情报.md",
+   "chars": 8650,
+   "heads": 20,
+   "table_rows": 60,
+   "bullets": 24,
+   "numbers": 232
+  },
+  {
+   "rel": "030-竞品与市场/竞品作战手册.md",
+   "chars": 13797,
+   "heads": 35,
+   "table_rows": 191,
+   "bullets": 6,
+   "numbers": 266
+  },
+  {
+   "rel": "030-竞品与市场/竞品地图.md",
+   "chars": 18961,
+   "heads": 28,
+   "table_rows": 164,
+   "bullets": 11,
+   "numbers": 711
+  },
+  {
+   "rel": "040-产品调研/散热市场产品调研/散热市场研究报告-市场机会与证据核验-2026-10-28.md",
+   "chars": 15269,
+   "heads": 27,
+   "table_rows": 121,
+   "bullets": 36,
+   "numbers": 248
+  },
+  {
+   "rel": "040-产品调研/散热市场产品调研/散热市场调研-MR作业标准（v4-实取数版）.md",
+   "chars": 23383,
+   "heads": 52,
+   "table_rows": 223,
+   "bullets": 63,
+   "numbers": 747
+  },
+  {
+   "rel": "040-产品调研/散热市场产品调研/散热市场调研-UR作业标准（v4-用户研究视角）.md",
+   "chars": 26945,
+   "heads": 40,
+   "table_rows": 211,
+   "bullets": 43,
+   "numbers": 867
+  },
+  {
+   "rel": "040-产品调研/散热市场产品调研/散热市场调研-专家作业标准（v3-深度版）.md",
+   "chars": 14559,
+   "heads": 39,
+   "table_rows": 163,
+   "bullets": 31,
+   "numbers": 345
+  },
+  {
+   "rel": "040-产品调研/散热市场产品调研/散热市场调研-专家作业标准（v4-仪器版）.md",
+   "chars": 19657,
+   "heads": 50,
+   "table_rows": 209,
+   "bullets": 47,
+   "numbers": 769
+  },
+  {
+   "rel": "040-产品调研/散热市场产品调研/散热市场调研作业方案-专家四问与改写提问.md",
+   "chars": 19296,
+   "heads": 42,
+   "table_rows": 230,
+   "bullets": 16,
+   "numbers": 590
+  },
+  {
+   "rel": "040-产品调研/散热市场产品调研/散热调研-CEO汇报稿（2026-10-29）.md",
+   "chars": 14259,
+   "heads": 31,
+   "table_rows": 111,
+   "bullets": 23,
+   "numbers": 502
+  },
+  {
+   "rel": "040-产品调研/散热市场产品调研/散热调研-作业设计与汇报骨架（2026-10-28）.md",
+   "chars": 10391,
+   "heads": 29,
+   "table_rows": 108,
+   "bullets": 35,
+   "numbers": 356
+  },
+  {
+   "rel": "040-产品调研/散热市场产品调研/散热领域用户研究报告-专家四问与执行方案（2026-10-28）.md",
+   "chars": 12456,
+   "heads": 29,
+   "table_rows": 113,
+   "bullets": 56,
+   "numbers": 200
+  },
+  {
+   "rel": "040-产品调研/散热市场产品调研/散热领域研究-高级IR作业标准（v4-投资研究视角）.md",
+   "chars": 26727,
+   "heads": 45,
+   "table_rows": 233,
+   "bullets": 57,
+   "numbers": 1223
+  },
+  {
+   "rel": "040-产品调研/散热市场产品调研/散热领域调研-专家作业标准（v4-投资视角）.md",
+   "chars": 18254,
+   "heads": 45,
+   "table_rows": 227,
+   "bullets": 58,
+   "numbers": 583
+  },
+  {
+   "rel": "040-产品调研/散热市场产品调研/数据与证据/产业集群与企业底数-2026-11.md",
+   "chars": 4507,
+   "heads": 12,
+   "table_rows": 36,
+   "bullets": 31,
+   "numbers": 303
+  },
+  {
+   "rel": "040-产品调研/散热市场产品调研/数据与证据/外部数据补充-2026-11-02.md",
+   "chars": 13847,
+   "heads": 20,
+   "table_rows": 0,
+   "bullets": 106,
+   "numbers": 625
+  },
+  {
+   "rel": "050-用户与需求/产品商业调研方法论.md",
+   "chars": 36489,
+   "heads": 86,
+   "table_rows": 433,
+   "bullets": 19,
+   "numbers": 1201
+  },
+  {
+   "rel": "050-用户与需求/用户维度档案.md",
+   "chars": 13502,
+   "heads": 33,
+   "table_rows": 187,
+   "bullets": 7,
+   "numbers": 375
+  }
+ ]
+}

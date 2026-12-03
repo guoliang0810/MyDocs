@@ -1,0 +1,6438 @@
+{
+ "root": "C:\\Users\\liuguoliang\\Desktop\\MyDocs",
+ "scanned": 204,
+ "summary": {
+  "active": {
+   "docs": 144,
+   "chars": 929745,
+   "units": 34844,
+   "density": 37.5
+  },
+  "archive": {
+   "docs": 60,
+   "chars": 90156,
+   "units": 3383,
+   "density": 37.5
+  },
+  "all": {
+   "docs": 204,
+   "chars": 1019901,
+   "units": 38227,
+   "density": 37.5
+  }
+ },
+ "links": {
+  "total": 683,
+  "ok": 548,
+  "broken": 121,
+  "ambiguous": 14
+ },
+ "broken": [
+  {
+   "src": "100-物理AI产品与领域/00-索引/01-术语与命名规范.md",
+   "target": "...",
+   "kind": "wiki",
+   "raw": "[[... #标题]]"
+  },
+  {
+   "src": "100-物理AI产品与领域/00-索引/README.md",
+   "target": "100-物理AI产品与领域/...",
+   "kind": "wiki",
+   "raw": "[[100-物理AI产品与领域/...]]"
+  },
+  {
+   "src": "200-FDE交付与客户学习/00-FDE交付总索引.md",
+   "target": "400-分享",
+   "kind": "wiki",
+   "raw": "[[400-分享]]"
+  },
+  {
+   "src": "200-FDE交付与客户学习/00-FDE交付总索引.md",
+   "target": "会议与复盘-索引",
+   "kind": "wiki",
+   "raw": "[[会议与复盘-索引]]"
+  },
+  {
+   "src": "200-FDE交付与客户学习/00-FDE交付总索引.md",
+   "target": "框架改造与二次开发",
+   "kind": "wiki",
+   "raw": "[[框架改造与二次开发]]"
+  },
+  {
+   "src": "200-FDE交付与客户学习/00-FDE交付总索引.md",
+   "target": "AI-CAD-CAE趋势与落地调研-2026-11",
+   "kind": "wiki",
+   "raw": "[[AI-CAD-CAE趋势与落地调研-2026-11]]"
+  },
+  {
+   "src": "200-FDE交付与客户学习/00-FDE交付总索引.md",
+   "target": "持续集成体系",
+   "kind": "wiki",
+   "raw": "[[持续集成体系]]"
+  },
+  {
+   "src": "200-FDE交付与客户学习/00-FDE交付总索引.md",
+   "target": "Jenkins-Job管理",
+   "kind": "wiki",
+   "raw": "[[Jenkins-Job管理]]"
+  },
+  {
+   "src": "200-FDE交付与客户学习/00-FDE交付总索引.md",
+   "target": "参数化与数据驱动",
+   "kind": "wiki",
+   "raw": "[[参数化与数据驱动]]"
+  },
+  {
+   "src": "200-FDE交付与客户学习/00-FDE交付总索引.md",
+   "target": "客户档案-索引",
+   "kind": "wiki",
+   "raw": "[[客户档案-索引]]"
+  },
+  {
+   "src": "200-FDE交付与客户学习/00-FDE交付总索引.md",
+   "target": "会议与复盘-索引",
+   "kind": "wiki",
+   "raw": "[[会议与复盘-索引]]"
+  },
+  {
+   "src": "200-FDE交付与客户学习/010-交付方法论/09-交付物验收评分细则.md",
+   "target": "持续集成体系",
+   "kind": "wiki",
+   "raw": "[[持续集成体系]]"
+  },
+  {
+   "src": "200-FDE交付与客户学习/010-交付方法论/09-交付物验收评分细则.md",
+   "target": "持续集成体系",
+   "kind": "wiki",
+   "raw": "[[持续集成体系]]"
+  },
+  {
+   "src": "200-FDE交付与客户学习/010-交付方法论/交付方法论索引.md",
+   "target": "持续集成体系",
+   "kind": "wiki",
+   "raw": "[[持续集成体系]]"
+  },
+  {
+   "src": "200-FDE交付与客户学习/010-交付方法论/交付方法论索引.md",
+   "target": "参数化与数据驱动",
+   "kind": "wiki",
+   "raw": "[[参数化与数据驱动]]"
+  },
+  {
+   "src": "200-FDE交付与客户学习/010-交付方法论/交付方法论索引.md",
+   "target": "Jenkins-Job管理",
+   "kind": "wiki",
+   "raw": "[[Jenkins-Job管理]]"
+  },
+  {
+   "src": "200-FDE交付与客户学习/010-交付方法论/交付方法论索引.md",
+   "target": "框架改造与二次开发",
+   "kind": "wiki",
+   "raw": "[[框架改造与二次开发]]"
+  },
+  {
+   "src": "200-FDE交付与客户学习/010-交付方法论/交付方法论索引.md",
+   "target": "质量体系对标-四厂",
+   "kind": "wiki",
+   "raw": "[[质量体系对标-四厂]]"
+  },
+  {
+   "src": "200-FDE交付与客户学习/010-交付方法论/交付方法论索引.md",
+   "target": "自动化框架四层分层规范",
+   "kind": "wiki",
+   "raw": "[[自动化框架四层分层规范]]"
+  },
+  {
+   "src": "200-FDE交付与客户学习/010-交付方法论/交付方法论索引.md",
+   "target": "质量体系对标-四厂",
+   "kind": "wiki",
+   "raw": "[[质量体系对标-四厂]]"
+  },
+  {
+   "src": "200-FDE交付与客户学习/010-交付方法论/交付验收与报告规范.md",
+   "target": "持续集成体系",
+   "kind": "wiki",
+   "raw": "[[持续集成体系]]"
+  },
+  {
+   "src": "200-FDE交付与客户学习/020-客户档案/README.md",
+   "target": "200-FDE交付与客户/010-交付方法论/交付方法论索引",
+   "kind": "wiki",
+   "raw": "[[200-FDE交付与客户/010-交付方法论/交付方法论索引]]"
+  },
+  {
+   "src": "200-FDE交付与客户学习/030-会议与复盘/2026-11-02-超集信息AMAX-拜访纪要.md",
+   "target": "03-散热调研结论层",
+   "kind": "wiki",
+   "raw": "[[03-散热调研结论层]]"
+  },
+  {
+   "src": "200-FDE交付与客户学习/030-会议与复盘/2026-11-02-超集信息AMAX-拜访纪要.md",
+   "target": "03-散热调研结论层",
+   "kind": "wiki",
+   "raw": "[[03-散热调研结论层]]"
+  },
+  {
+   "src": "200-FDE交付与客户学习/030-会议与复盘/2026-11-02-超集信息AMAX-拜访纪要.md",
+   "target": "01-散热行业与业务机会主报告",
+   "kind": "wiki",
+   "raw": "[[01-散热行业与业务机会主报告]]"
+  },
+  {
+   "src": "200-FDE交付与客户学习/030-会议与复盘/2026-11-02-超集信息AMAX-拜访纪要.md",
+   "target": "00-散热调研文件索引-2026-10-28",
+   "kind": "wiki",
+   "raw": "[[00-散热调研文件索引-2026-10-28]]"
+  },
+  {
+   "src": "200-FDE交付与客户学习/030-会议与复盘/2026-11-02-超集信息AMAX-拜访纪要.md",
+   "target": "200-FDE交付与客户/030-会议与复盘/README",
+   "kind": "wiki",
+   "raw": "[[200-FDE交付与客户/030-会议与复盘/README]]"
+  },
+  {
+   "src": "210-销售能力学习/000-索引-销售能力学习.md",
+   "target": "010-销售的本质-toB职业规划\\",
+   "kind": "wiki",
+   "raw": "[[010-销售的本质-toB职业规划\\|销售的本质]]"
+  },
+  {
+   "src": "210-销售能力学习/000-索引-销售能力学习.md",
+   "target": "020-大厂ToB销售-岗位流程与学习地图\\",
+   "kind": "wiki",
+   "raw": "[[020-大厂ToB销售-岗位流程与学习地图\\|岗位地图]]"
+  },
+  {
+   "src": "210-销售能力学习/000-索引-销售能力学习.md",
+   "target": "020-大厂ToB销售-岗位流程与学习地图\\",
+   "kind": "wiki",
+   "raw": "[[020-大厂ToB销售-岗位流程与学习地图\\|岗位地图]]"
+  },
+  {
+   "src": "210-销售能力学习/000-索引-销售能力学习.md",
+   "target": "010-销售的本质-toB职业规划\\",
+   "kind": "wiki",
+   "raw": "[[010-销售的本质-toB职业规划\\|销售的本质]]"
+  },
+  {
+   "src": "210-销售能力学习/000-索引-销售能力学习.md",
+   "target": "030-10天销冠训练营-课程表与教案\\",
+   "kind": "wiki",
+   "raw": "[[030-10天销冠训练营-课程表与教案\\|10 天训练营]]"
+  },
+  {
+   "src": "210-销售能力学习/000-索引-销售能力学习.md",
+   "target": "040-ToB销售实战案例集\\",
+   "kind": "wiki",
+   "raw": "[[040-ToB销售实战案例集\\|案例集]]"
+  },
+  {
+   "src": "210-销售能力学习/000-索引-销售能力学习.md",
+   "target": "050-销售总监高难度面试题库-260题\\",
+   "kind": "wiki",
+   "raw": "[[050-销售总监高难度面试题库-260题\\|题库]]"
+  },
+  {
+   "src": "210-销售能力学习/000-索引-销售能力学习.md",
+   "target": "060-大厂ToB销售总监-八周实战路线\\",
+   "kind": "wiki",
+   "raw": "[[060-大厂ToB销售总监-八周实战路线\\|八周路线]]"
+  },
+  {
+   "src": "210-销售能力学习/000-索引-销售能力学习.md",
+   "target": "080-FEMAI客户版演讲稿\\",
+   "kind": "wiki",
+   "raw": "[[080-FEMAI客户版演讲稿\\|演讲稿]]"
+  },
+  {
+   "src": "210-销售能力学习/000-索引-销售能力学习.md",
+   "target": "090-FEMAI公司介绍-28页底稿\\",
+   "kind": "wiki",
+   "raw": "[[090-FEMAI公司介绍-28页底稿\\|公司底稿]]"
+  },
+  {
+   "src": "210-销售能力学习/000-索引-销售能力学习.md",
+   "target": "040-ToB销售实战案例集\\",
+   "kind": "wiki",
+   "raw": "[[040-ToB销售实战案例集\\|案例集]]"
+  },
+  {
+   "src": "210-销售能力学习/000-索引-销售能力学习.md",
+   "target": "010-销售的本质-toB职业规划\\",
+   "kind": "wiki",
+   "raw": "[[010-销售的本质-toB职业规划\\|销售的本质]]"
+  },
+  {
+   "src": "210-销售能力学习/000-索引-销售能力学习.md",
+   "target": "060-大厂ToB销售总监-八周实战路线\\",
+   "kind": "wiki",
+   "raw": "[[060-大厂ToB销售总监-八周实战路线\\|八周路线]]"
+  },
+  {
+   "src": "210-销售能力学习/000-索引-销售能力学习.md",
+   "target": "050-销售总监高难度面试题库-260题\\",
+   "kind": "wiki",
+   "raw": "[[050-销售总监高难度面试题库-260题\\|题库]]"
+  },
+  {
+   "src": "210-销售能力学习/000-索引-销售能力学习.md",
+   "target": "010-销售的本质-toB职业规划\\",
+   "kind": "wiki",
+   "raw": "[[010-销售的本质-toB职业规划\\|销售的本质]]"
+  },
+  {
+   "src": "210-销售能力学习/000-索引-销售能力学习.md",
+   "target": "020-大厂ToB销售-岗位流程与学习地图\\",
+   "kind": "wiki",
+   "raw": "[[020-大厂ToB销售-岗位流程与学习地图\\|岗位地图]]"
+  },
+  {
+   "src": "210-销售能力学习/000-索引-销售能力学习.md",
+   "target": "030-10天销冠训练营-课程表与教案\\",
+   "kind": "wiki",
+   "raw": "[[030-10天销冠训练营-课程表与教案\\|10 天训练营]]"
+  },
+  {
+   "src": "210-销售能力学习/000-索引-销售能力学习.md",
+   "target": "040-ToB销售实战案例集\\",
+   "kind": "wiki",
+   "raw": "[[040-ToB销售实战案例集\\|案例集]]"
+  },
+  {
+   "src": "210-销售能力学习/000-索引-销售能力学习.md",
+   "target": "050-销售总监高难度面试题库-260题\\",
+   "kind": "wiki",
+   "raw": "[[050-销售总监高难度面试题库-260题\\|面试题库]]"
+  },
+  {
+   "src": "210-销售能力学习/000-索引-销售能力学习.md",
+   "target": "060-大厂ToB销售总监-八周实战路线\\",
+   "kind": "wiki",
+   "raw": "[[060-大厂ToB销售总监-八周实战路线\\|八周路线]]"
+  },
+  {
+   "src": "210-销售能力学习/000-索引-销售能力学习.md",
+   "target": "080-FEMAI客户版演讲稿\\",
+   "kind": "wiki",
+   "raw": "[[080-FEMAI客户版演讲稿\\|演讲稿]]"
+  },
+  {
+   "src": "210-销售能力学习/000-索引-销售能力学习.md",
+   "target": "090-FEMAI公司介绍-28页底稿\\",
+   "kind": "wiki",
+   "raw": "[[090-FEMAI公司介绍-28页底稿\\|公司底稿]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/00-Agent知识体系索引.md",
+   "target": "300-AI工程与智能体/010-基础理论/LLM原理与局限性",
+   "kind": "wiki",
+   "raw": "[[300-AI工程与智能体/010-基础理论/LLM原理与局限性]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/00-Agent知识体系索引.md",
+   "target": "300-AI工程与智能体/010-基础理论/Prompt-Engineering-Advanced",
+   "kind": "wiki",
+   "raw": "[[300-AI工程与智能体/010-基础理论/Prompt-Engineering-Advanced]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/00-Agent知识体系索引.md",
+   "target": "300-AI工程与智能体/040-框架选型/LangGraph-vs-CrewAI",
+   "kind": "wiki",
+   "raw": "[[300-AI工程与智能体/040-框架选型/LangGraph-vs-CrewAI]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/00-Agent知识体系索引.md",
+   "target": "300-AI工程与智能体/030-实战笔记/01-大模型基础与Prompt/01-LLM核心原理",
+   "kind": "wiki",
+   "raw": "[[300-AI工程与智能体/030-实战笔记/01-大模型基础与Prompt/01-LLM核心原理]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/00-Agent知识体系索引.md",
+   "target": "300-AI工程与智能体/030-实战笔记/01-大模型基础与Prompt/02-Prompt工程进阶",
+   "kind": "wiki",
+   "raw": "[[300-AI工程与智能体/030-实战笔记/01-大模型基础与Prompt/02-Prompt工程进阶]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/00-Agent知识体系索引.md",
+   "target": "300-AI工程与智能体/030-实战笔记/02-RAG检索增强生成/01-RAG架构与实战",
+   "kind": "wiki",
+   "raw": "[[300-AI工程与智能体/030-实战笔记/02-RAG检索增强生成/01-RAG架构与实战]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/00-Agent知识体系索引.md",
+   "target": "300-AI工程与智能体/030-实战笔记/03-LangChain开发实战/01-LangChain核心组件",
+   "kind": "wiki",
+   "raw": "[[300-AI工程与智能体/030-实战笔记/03-LangChain开发实战/01-LangChain核心组件]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/00-Agent知识体系索引.md",
+   "target": "300-AI工程与智能体/020-DeerFlow课程包/README",
+   "kind": "wiki",
+   "raw": "[[300-AI工程与智能体/020-DeerFlow课程包/README]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/00-Agent知识体系索引.md",
+   "target": "300-AI工程与智能体/090-归档-历史快照/Paper-List-2025",
+   "kind": "wiki",
+   "raw": "[[300-AI工程与智能体/090-归档-历史快照/Paper-List-2025]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/00-Agent知识体系索引.md",
+   "target": "300-AI工程与智能体/090-归档-历史快照/Paper-List-2026",
+   "kind": "wiki",
+   "raw": "[[300-AI工程与智能体/090-归档-历史快照/Paper-List-2026]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/00-Agent知识体系索引.md",
+   "target": "300-AI工程与智能体/090-归档-历史快照/大厂落地/OpenAI-Operator",
+   "kind": "wiki",
+   "raw": "[[300-AI工程与智能体/090-归档-历史快照/大厂落地/OpenAI-Operator]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/00-Agent知识体系索引.md",
+   "target": "300-AI工程与智能体/090-归档-历史快照/大厂落地/Google-Gemini-Eco",
+   "kind": "wiki",
+   "raw": "[[300-AI工程与智能体/090-归档-历史快照/大厂落地/Google-Gemini-Eco]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/00-Agent知识体系索引.md",
+   "target": "300-AI工程与智能体/090-归档-历史快照/大厂落地/Microsoft-Autonomous-Agents",
+   "kind": "wiki",
+   "raw": "[[300-AI工程与智能体/090-归档-历史快照/大厂落地/Microsoft-Autonomous-Agents]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/00-Agent知识体系索引.md",
+   "target": "300-AI工程与智能体/030-实战笔记/03-LangChain开发实战/01-LangChain核心组件",
+   "kind": "wiki",
+   "raw": "[[300-AI工程与智能体/030-实战笔记/03-LangChain开发实战/01-LangChain核心组件]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/00-Agent知识体系索引.md",
+   "target": "300-AI工程与智能体/030-实战笔记/01-大模型基础与Prompt/01-LLM核心原理",
+   "kind": "wiki",
+   "raw": "[[300-AI工程与智能体/030-实战笔记/01-大模型基础与Prompt/01-LLM核心原理]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/00-Agent知识体系索引.md",
+   "target": "300-AI工程与智能体/030-实战笔记/02-RAG检索增强生成/01-RAG架构与实战",
+   "kind": "wiki",
+   "raw": "[[300-AI工程与智能体/030-实战笔记/02-RAG检索增强生成/01-RAG架构与实战]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/00-Agent知识体系索引.md",
+   "target": "300-AI工程与智能体/040-框架选型/LangGraph-vs-CrewAI",
+   "kind": "wiki",
+   "raw": "[[300-AI工程与智能体/040-框架选型/LangGraph-vs-CrewAI]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/00-Agent知识体系索引.md",
+   "target": "300-AI工程与智能体/010-基础理论/Prompt-Engineering-Advanced",
+   "kind": "wiki",
+   "raw": "[[300-AI工程与智能体/010-基础理论/Prompt-Engineering-Advanced]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/00-Agent知识体系索引.md",
+   "target": "300-AI工程与智能体/010-基础理论/LLM原理与局限性",
+   "kind": "wiki",
+   "raw": "[[300-AI工程与智能体/010-基础理论/LLM原理与局限性]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/00-Agent知识体系索引.md",
+   "target": "300-AI工程与智能体/010-基础理论/Prompt-Engineering-Advanced",
+   "kind": "wiki",
+   "raw": "[[300-AI工程与智能体/010-基础理论/Prompt-Engineering-Advanced]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/00-Agent知识体系索引.md",
+   "target": "300-AI工程与智能体/040-框架选型/LangGraph-vs-CrewAI",
+   "kind": "wiki",
+   "raw": "[[300-AI工程与智能体/040-框架选型/LangGraph-vs-CrewAI]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/00-Agent知识体系索引.md",
+   "target": "300-AI工程与智能体/030-实战笔记/01-大模型基础与Prompt/01-LLM核心原理",
+   "kind": "wiki",
+   "raw": "[[300-AI工程与智能体/030-实战笔记/01-大模型基础与Prompt/01-LLM核心原理]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/00-Agent知识体系索引.md",
+   "target": "300-AI工程与智能体/030-实战笔记/01-大模型基础与Prompt/02-Prompt工程进阶",
+   "kind": "wiki",
+   "raw": "[[300-AI工程与智能体/030-实战笔记/01-大模型基础与Prompt/02-Prompt工程进阶]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/00-Agent知识体系索引.md",
+   "target": "300-AI工程与智能体/030-实战笔记/02-RAG检索增强生成/01-RAG架构与实战",
+   "kind": "wiki",
+   "raw": "[[300-AI工程与智能体/030-实战笔记/02-RAG检索增强生成/01-RAG架构与实战]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/00-Agent知识体系索引.md",
+   "target": "300-AI工程与智能体/030-实战笔记/03-LangChain开发实战/01-LangChain核心组件",
+   "kind": "wiki",
+   "raw": "[[300-AI工程与智能体/030-实战笔记/03-LangChain开发实战/01-LangChain核心组件]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/00-Agent知识体系索引.md",
+   "target": "300-AI工程与智能体/020-DeerFlow课程包/README",
+   "kind": "wiki",
+   "raw": "[[300-AI工程与智能体/020-DeerFlow课程包/README]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/00-Agent知识体系索引.md",
+   "target": "300-AI工程与智能体/090-归档-历史快照/Paper-List-2025",
+   "kind": "wiki",
+   "raw": "[[300-AI工程与智能体/090-归档-历史快照/Paper-List-2025]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/00-Agent知识体系索引.md",
+   "target": "300-AI工程与智能体/090-归档-历史快照/Paper-List-2026",
+   "kind": "wiki",
+   "raw": "[[300-AI工程与智能体/090-归档-历史快照/Paper-List-2026]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/00-Agent知识体系索引.md",
+   "target": "300-AI工程与智能体/090-归档-历史快照/大厂落地/OpenAI-Operator",
+   "kind": "wiki",
+   "raw": "[[300-AI工程与智能体/090-归档-历史快照/大厂落地/OpenAI-Operator]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/00-Agent知识体系索引.md",
+   "target": "300-AI工程与智能体/090-归档-历史快照/大厂落地/Google-Gemini-Eco",
+   "kind": "wiki",
+   "raw": "[[300-AI工程与智能体/090-归档-历史快照/大厂落地/Google-Gemini-Eco]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/00-Agent知识体系索引.md",
+   "target": "300-AI工程与智能体/090-归档-历史快照/大厂落地/Microsoft-Autonomous-Agents",
+   "kind": "wiki",
+   "raw": "[[300-AI工程与智能体/090-归档-历史快照/大厂落地/Microsoft-Autonomous-Agents]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/00-Agent知识体系索引.md",
+   "target": "300-AI工程与智能体/030-实战笔记/03-LangChain开发实战/01-LangChain核心组件",
+   "kind": "wiki",
+   "raw": "[[300-AI工程与智能体/030-实战笔记/03-LangChain开发实战/01-LangChain核心组件]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/00-Agent知识体系索引.md",
+   "target": "300-AI工程与智能体/030-实战笔记/01-大模型基础与Prompt/01-LLM核心原理",
+   "kind": "wiki",
+   "raw": "[[300-AI工程与智能体/030-实战笔记/01-大模型基础与Prompt/01-LLM核心原理]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/00-Agent知识体系索引.md",
+   "target": "300-AI工程与智能体/030-实战笔记/02-RAG检索增强生成/01-RAG架构与实战",
+   "kind": "wiki",
+   "raw": "[[300-AI工程与智能体/030-实战笔记/02-RAG检索增强生成/01-RAG架构与实战]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/00-Agent知识体系索引.md",
+   "target": "300-AI工程与智能体/040-框架选型/LangGraph-vs-CrewAI",
+   "kind": "wiki",
+   "raw": "[[300-AI工程与智能体/040-框架选型/LangGraph-vs-CrewAI]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/00-Agent知识体系索引.md",
+   "target": "300-AI工程与智能体/010-基础理论/Prompt-Engineering-Advanced",
+   "kind": "wiki",
+   "raw": "[[300-AI工程与智能体/010-基础理论/Prompt-Engineering-Advanced]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/_meta/00-知识库规范.md",
+   "target": "相对库根路径/文件名",
+   "kind": "wiki",
+   "raw": "[[相对库根路径/文件名]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/_meta/00-知识库规范.md",
+   "target": "010-基础理论/01-LLM-原理与局限",
+   "kind": "wiki",
+   "raw": "[[010-基础理论/01-LLM-原理与局限]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/_meta/00-知识库规范.md",
+   "target": "...",
+   "kind": "wiki",
+   "raw": "[[...]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/_meta/00-知识库规范.md",
+   "target": "...",
+   "kind": "wiki",
+   "raw": "[[...]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/_meta/00-知识库规范.md",
+   "target": "...",
+   "kind": "wiki",
+   "raw": "[[...]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/_meta/00-知识库规范.md",
+   "target": "00-知识库索引",
+   "kind": "wiki",
+   "raw": "[[00-知识库索引]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/_meta/00-知识库规范.md",
+   "target": "_meta/02-术语表",
+   "kind": "wiki",
+   "raw": "[[_meta/02-术语表]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/_meta/00-知识库规范.md",
+   "target": "_meta/tools/kb_audit.py",
+   "kind": "wiki",
+   "raw": "[[_meta/tools/kb_audit.py]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/_meta/01-文档模板.md",
+   "target": "...",
+   "kind": "wiki",
+   "raw": "[[...]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/_meta/01-文档模板.md",
+   "target": "...",
+   "kind": "wiki",
+   "raw": "[[...]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/_meta/01-文档模板.md",
+   "target": "...",
+   "kind": "wiki",
+   "raw": "[[...]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/_meta/01-文档模板.md",
+   "target": "...",
+   "kind": "wiki",
+   "raw": "[[...]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/_meta/01-文档模板.md",
+   "target": "...",
+   "kind": "wiki",
+   "raw": "[[...]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/_meta/01-文档模板.md",
+   "target": "...",
+   "kind": "wiki",
+   "raw": "[[...]]"
+  },
+  {
+   "src": "220-AI工程与智能体学习/_meta/01-文档模板.md",
+   "target": "_meta/02-术语表",
+   "kind": "wiki",
+   "raw": "[[_meta/02-术语表]]"
+  },
+  {
+   "src": "230-工业设计仿真制造学习/01-设计/012-材料与工艺选型对照.md",
+   "target": "061-散热器热仿真与结构优化",
+   "kind": "wiki",
+   "raw": "[[061-散热器热仿真与结构优化]]"
+  },
+  {
+   "src": "230-工业设计仿真制造学习/01-设计/013-公差与装配分析.md",
+   "target": "062-消费电子跌落与公差闭环",
+   "kind": "wiki",
+   "raw": "[[062-消费电子跌落与公差闭环]]"
+  },
+  {
+   "src": "230-工业设计仿真制造学习/02-仿真/022-热与流体仿真判据.md",
+   "target": "061-散热器热仿真与结构优化",
+   "kind": "wiki",
+   "raw": "[[061-散热器热仿真与结构优化]]"
+  },
+  {
+   "src": "230-工业设计仿真制造学习/02-仿真/023-显式动力学与跌落仿真.md",
+   "target": "062-消费电子跌落与公差闭环",
+   "kind": "wiki",
+   "raw": "[[062-消费电子跌落与公差闭环]]"
+  },
+  {
+   "src": "230-工业设计仿真制造学习/04-AI融合/041-代理模型与神经算子.md",
+   "target": "061-散热器热仿真与结构优化",
+   "kind": "wiki",
+   "raw": "[[061-散热器热仿真与结构优化]]"
+  },
+  {
+   "src": "230-工业设计仿真制造学习/04-AI融合/042-仿真数据生成与AI可信度.md",
+   "target": "062-消费电子跌落与公差闭环",
+   "kind": "wiki",
+   "raw": "[[062-消费电子跌落与公差闭环]]"
+  },
+  {
+   "src": "230-工业设计仿真制造学习/05-标准/051-常用标准清单与适用边界.md",
+   "target": "062-消费电子跌落与公差闭环",
+   "kind": "wiki",
+   "raw": "[[062-消费电子跌落与公差闭环]]"
+  },
+  {
+   "src": "500-模板与规范/失效复盘模板.md",
+   "target": "200-FDE交付与客户/010-交付方法论/交付方法论索引",
+   "kind": "wiki",
+   "raw": "[[200-FDE交付与客户/010-交付方法论/交付方法论索引]]"
+  },
+  {
+   "src": "500-模板与规范/工作坊与赋能课模板.md",
+   "target": "300-AI工程与智能体/020-DeerFlow课程包/课程资料/01-教师总教案",
+   "kind": "wiki",
+   "raw": "[[300-AI工程与智能体/020-DeerFlow课程包/课程资料/01-教师总教案]]"
+  },
+  {
+   "src": "500-模板与规范/工作坊与赋能课模板.md",
+   "target": "200-FDE交付与客户/010-交付方法论/交付方法论索引",
+   "kind": "wiki",
+   "raw": "[[200-FDE交付与客户/010-交付方法论/交付方法论索引]]"
+  },
+  {
+   "src": "500-模板与规范/工作坊与赋能课模板.md",
+   "target": "300-AI工程与智能体/020-DeerFlow课程包/课程资料/01-教师总教案",
+   "kind": "wiki",
+   "raw": "[[300-AI工程与智能体/020-DeerFlow课程包/课程资料/01-教师总教案]]"
+  },
+  {
+   "src": "500-模板与规范/模板索引.md",
+   "target": "200-FDE交付与客户/010-交付方法论/交付验收与报告规范",
+   "kind": "wiki",
+   "raw": "[[200-FDE交付与客户/010-交付方法论/交付验收与报告规范]]"
+  },
+  {
+   "src": "500-模板与规范/模板索引.md",
+   "target": "200-FDE交付与客户/010-交付方法论/交付方法论索引",
+   "kind": "wiki",
+   "raw": "[[200-FDE交付与客户/010-交付方法论/交付方法论索引]]"
+  },
+  {
+   "src": "500-模板与规范/100-角色作业标准/110-产品经理作业标准.md",
+   "target": "500-模板与规范/100-角色作业标准/195-项目管理作业标准",
+   "kind": "wiki",
+   "raw": "[[500-模板与规范/100-角色作业标准/195-项目管理作业标准]]"
+  },
+  {
+   "src": "500-模板与规范/100-角色作业标准/110-产品经理作业标准.md",
+   "target": "500-模板与规范/010-通用模板/011-问题契约模板",
+   "kind": "wiki",
+   "raw": "[[500-模板与规范/010-通用模板/011-问题契约模板]]"
+  },
+  {
+   "src": "500-模板与规范/100-角色作业标准/110-产品经理作业标准.md",
+   "target": "500-模板与规范/900-交付模板FDE线/客户档案模板",
+   "kind": "wiki",
+   "raw": "[[500-模板与规范/900-交付模板FDE线/客户档案模板]]"
+  },
+  {
+   "src": "500-模板与规范/100-角色作业标准/110-产品经理作业标准.md",
+   "target": "500-模板与规范/100-角色作业标准/120-项目经理作业标准",
+   "kind": "wiki",
+   "raw": "[[500-模板与规范/100-角色作业标准/120-项目经理作业标准]]"
+  },
+  {
+   "src": "500-模板与规范/100-角色作业标准/110-产品经理作业标准.md",
+   "target": "500-模板与规范/100-角色作业标准/180-销售作业标准",
+   "kind": "wiki",
+   "raw": "[[500-模板与规范/100-角色作业标准/180-销售作业标准]]"
+  },
+  {
+   "src": "500-模板与规范/100-角色作业标准/110-产品经理作业标准.md",
+   "target": "500-模板与规范/100-角色作业标准/150-算法作业标准",
+   "kind": "wiki",
+   "raw": "[[500-模板与规范/100-角色作业标准/150-算法作业标准]]"
+  },
+  {
+   "src": "500-模板与规范/100-角色作业标准/110-产品经理作业标准.md",
+   "target": "500-模板与规范/100-角色作业标准/170-仿真作业标准",
+   "kind": "wiki",
+   "raw": "[[500-模板与规范/100-角色作业标准/170-仿真作业标准]]"
+  },
+  {
+   "src": "600-工作日志与记录/README.md",
+   "target": "600-工作日志与记录/Drawing 2026-10-26 09.39",
+   "kind": "wiki",
+   "raw": "[[600-工作日志与记录/Drawing 2026-10-26 09.39]]"
+  }
+ ],
+ "ambiguous": [
+  {
+   "src": "220-AI工程与智能体学习/00-Agent知识体系索引.md",
+   "target": "README",
+   "kind": "wiki",
+   "raw": "[[README|库首页]]",
+   "candidates": [
+    "100-物理AI产品与领域/00-索引/README.md",
+    "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/030-实战笔记/README.md",
+    "200-FDE交付与客户学习/020-客户档案/README.md",
+    "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/README.md",
+    "220-AI工程与智能体学习/030-实战笔记/README.md",
+    "220-AI工程与智能体学习/020-agent学习教程/README.md",
+    "200-FDE交付与客户学习/030-会议与复盘/README.md",
+    "600-工作日志与记录/README.md"
+   ]
+  },
+  {
+   "src": "220-AI工程与智能体学习/030-实战笔记/README.md",
+   "target": "01-LLM核心原理",
+   "kind": "wiki",
+   "raw": "[[01-LLM核心原理]]",
+   "candidates": [
+    "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/030-实战笔记/01-大模型基础与Prompt/01-LLM核心原理.md",
+    "220-AI工程与智能体学习/030-实战笔记/01-大模型基础与Prompt/01-LLM核心原理.md"
+   ]
+  },
+  {
+   "src": "220-AI工程与智能体学习/030-实战笔记/README.md",
+   "target": "02-Prompt工程进阶",
+   "kind": "wiki",
+   "raw": "[[02-Prompt工程进阶]]",
+   "candidates": [
+    "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/030-实战笔记/01-大模型基础与Prompt/02-Prompt工程进阶.md",
+    "220-AI工程与智能体学习/030-实战笔记/01-大模型基础与Prompt/02-Prompt工程进阶.md"
+   ]
+  },
+  {
+   "src": "220-AI工程与智能体学习/030-实战笔记/README.md",
+   "target": "01-RAG架构与实战",
+   "kind": "wiki",
+   "raw": "[[01-RAG架构与实战]]",
+   "candidates": [
+    "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/030-实战笔记/02-RAG检索增强生成/01-RAG架构与实战.md",
+    "220-AI工程与智能体学习/030-实战笔记/02-RAG检索增强生成/01-RAG架构与实战.md"
+   ]
+  },
+  {
+   "src": "220-AI工程与智能体学习/030-实战笔记/README.md",
+   "target": "01-LangChain核心组件",
+   "kind": "wiki",
+   "raw": "[[01-LangChain核心组件]]",
+   "candidates": [
+    "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/030-实战笔记/03-LangChain开发实战/01-LangChain核心组件.md",
+    "220-AI工程与智能体学习/030-实战笔记/03-LangChain开发实战/01-LangChain核心组件.md"
+   ]
+  },
+  {
+   "src": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/00-Agent知识体系索引.md",
+   "target": "README",
+   "kind": "wiki",
+   "raw": "[[README|库首页]]",
+   "candidates": [
+    "100-物理AI产品与领域/00-索引/README.md",
+    "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/030-实战笔记/README.md",
+    "200-FDE交付与客户学习/020-客户档案/README.md",
+    "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/README.md",
+    "220-AI工程与智能体学习/030-实战笔记/README.md",
+    "220-AI工程与智能体学习/020-agent学习教程/README.md",
+    "200-FDE交付与客户学习/030-会议与复盘/README.md",
+    "600-工作日志与记录/README.md"
+   ]
+  },
+  {
+   "src": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/030-实战笔记/README.md",
+   "target": "01-LLM核心原理",
+   "kind": "wiki",
+   "raw": "[[01-LLM核心原理]]",
+   "candidates": [
+    "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/030-实战笔记/01-大模型基础与Prompt/01-LLM核心原理.md",
+    "220-AI工程与智能体学习/030-实战笔记/01-大模型基础与Prompt/01-LLM核心原理.md"
+   ]
+  },
+  {
+   "src": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/030-实战笔记/README.md",
+   "target": "02-Prompt工程进阶",
+   "kind": "wiki",
+   "raw": "[[02-Prompt工程进阶]]",
+   "candidates": [
+    "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/030-实战笔记/01-大模型基础与Prompt/02-Prompt工程进阶.md",
+    "220-AI工程与智能体学习/030-实战笔记/01-大模型基础与Prompt/02-Prompt工程进阶.md"
+   ]
+  },
+  {
+   "src": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/030-实战笔记/README.md",
+   "target": "01-RAG架构与实战",
+   "kind": "wiki",
+   "raw": "[[01-RAG架构与实战]]",
+   "candidates": [
+    "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/030-实战笔记/02-RAG检索增强生成/01-RAG架构与实战.md",
+    "220-AI工程与智能体学习/030-实战笔记/02-RAG检索增强生成/01-RAG架构与实战.md"
+   ]
+  },
+  {
+   "src": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/030-实战笔记/README.md",
+   "target": "01-LangChain核心组件",
+   "kind": "wiki",
+   "raw": "[[01-LangChain核心组件]]",
+   "candidates": [
+    "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/030-实战笔记/03-LangChain开发实战/01-LangChain核心组件.md",
+    "220-AI工程与智能体学习/030-实战笔记/03-LangChain开发实战/01-LangChain核心组件.md"
+   ]
+  },
+  {
+   "src": "500-模板与规范/FDE工作日志模板.md",
+   "target": "README",
+   "kind": "wiki",
+   "raw": "[[README|库首页]]",
+   "candidates": [
+    "100-物理AI产品与领域/00-索引/README.md",
+    "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/030-实战笔记/README.md",
+    "200-FDE交付与客户学习/020-客户档案/README.md",
+    "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/README.md",
+    "220-AI工程与智能体学习/030-实战笔记/README.md",
+    "220-AI工程与智能体学习/020-agent学习教程/README.md",
+    "200-FDE交付与客户学习/030-会议与复盘/README.md",
+    "600-工作日志与记录/README.md"
+   ]
+  },
+  {
+   "src": "500-模板与规范/模板索引.md",
+   "target": "README",
+   "kind": "wiki",
+   "raw": "[[README|库首页]]",
+   "candidates": [
+    "100-物理AI产品与领域/00-索引/README.md",
+    "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/030-实战笔记/README.md",
+    "200-FDE交付与客户学习/020-客户档案/README.md",
+    "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/README.md",
+    "220-AI工程与智能体学习/030-实战笔记/README.md",
+    "220-AI工程与智能体学习/020-agent学习教程/README.md",
+    "200-FDE交付与客户学习/030-会议与复盘/README.md",
+    "600-工作日志与记录/README.md"
+   ]
+  },
+  {
+   "src": "600-工作日志与记录/2026-11-12.md",
+   "target": "README",
+   "kind": "wiki",
+   "raw": "[[README|库首页]]",
+   "candidates": [
+    "100-物理AI产品与领域/00-索引/README.md",
+    "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/030-实战笔记/README.md",
+    "200-FDE交付与客户学习/020-客户档案/README.md",
+    "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/README.md",
+    "220-AI工程与智能体学习/030-实战笔记/README.md",
+    "220-AI工程与智能体学习/020-agent学习教程/README.md",
+    "200-FDE交付与客户学习/030-会议与复盘/README.md",
+    "600-工作日志与记录/README.md"
+   ]
+  },
+  {
+   "src": "600-工作日志与记录/README.md",
+   "target": "README",
+   "kind": "wiki",
+   "raw": "[[README|库首页]]",
+   "candidates": [
+    "100-物理AI产品与领域/00-索引/README.md",
+    "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/030-实战笔记/README.md",
+    "200-FDE交付与客户学习/020-客户档案/README.md",
+    "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/README.md",
+    "220-AI工程与智能体学习/030-实战笔记/README.md",
+    "220-AI工程与智能体学习/020-agent学习教程/README.md",
+    "200-FDE交付与客户学习/030-会议与复盘/README.md",
+    "600-工作日志与记录/README.md"
+   ]
+  }
+ ],
+ "fm_missing": [
+  "210-销售能力学习/900-原始归档/ToB销售实战案例集.md",
+  "210-销售能力学习/900-原始归档/大厂ToB销售总监-学习与实战路线.md",
+  "210-销售能力学习/900-原始归档/大厂ToB销售总监-高难度面试题库.md",
+  "220-AI工程与智能体学习/010-基础理论/LLM原理与局限性.md",
+  "220-AI工程与智能体学习/010-基础理论/Prompt-Engineering-Advanced.md",
+  "220-AI工程与智能体学习/020-agent学习教程/README.md",
+  "220-AI工程与智能体学习/020-agent学习教程/每日/00-每日目录.md",
+  "220-AI工程与智能体学习/020-agent学习教程/每日/Day01.md",
+  "220-AI工程与智能体学习/020-agent学习教程/每日/Day02.md",
+  "220-AI工程与智能体学习/020-agent学习教程/每日/Day03.md",
+  "220-AI工程与智能体学习/020-agent学习教程/每日/Day04.md",
+  "220-AI工程与智能体学习/020-agent学习教程/每日/Day05.md",
+  "220-AI工程与智能体学习/020-agent学习教程/每日/Day06.md",
+  "220-AI工程与智能体学习/020-agent学习教程/每日/Day07.md",
+  "220-AI工程与智能体学习/020-agent学习教程/每日/Day08.md",
+  "220-AI工程与智能体学习/020-agent学习教程/每日/Day09.md",
+  "220-AI工程与智能体学习/020-agent学习教程/每日/Day10.md",
+  "220-AI工程与智能体学习/020-agent学习教程/每日/Day11.md",
+  "220-AI工程与智能体学习/020-agent学习教程/每日/Day12.md",
+  "220-AI工程与智能体学习/020-agent学习教程/每日/Day13.md",
+  "220-AI工程与智能体学习/020-agent学习教程/每日/Day14.md",
+  "220-AI工程与智能体学习/020-agent学习教程/每日/Day15.md",
+  "220-AI工程与智能体学习/020-agent学习教程/每日/Day16.md",
+  "220-AI工程与智能体学习/020-agent学习教程/每日/Day17.md",
+  "220-AI工程与智能体学习/020-agent学习教程/每日/Day18.md",
+  "220-AI工程与智能体学习/020-agent学习教程/每日/Day19.md",
+  "220-AI工程与智能体学习/020-agent学习教程/每日/Day20.md",
+  "220-AI工程与智能体学习/020-agent学习教程/每日/Day21.md",
+  "220-AI工程与智能体学习/020-agent学习教程/课程资料/00-课纲与里程碑.md",
+  "220-AI工程与智能体学习/020-agent学习教程/课程资料/01-教师总教案.md",
+  "220-AI工程与智能体学习/020-agent学习教程/课程资料/02-学生总手册.md",
+  "220-AI工程与智能体学习/020-agent学习教程/附录/00-环境搭建与自检.md",
+  "220-AI工程与智能体学习/020-agent学习教程/附录/01-评分量表与提交规范.md",
+  "220-AI工程与智能体学习/020-agent学习教程/附录/02-DeerFlow对照阅读索引.md",
+  "220-AI工程与智能体学习/030-实战笔记/README.md",
+  "220-AI工程与智能体学习/030-实战笔记/01-大模型基础与Prompt/01-LLM核心原理.md",
+  "220-AI工程与智能体学习/030-实战笔记/01-大模型基础与Prompt/02-Prompt工程进阶.md",
+  "220-AI工程与智能体学习/030-实战笔记/02-RAG检索增强生成/01-RAG架构与实战.md",
+  "220-AI工程与智能体学习/030-实战笔记/03-LangChain开发实战/01-LangChain核心组件.md",
+  "220-AI工程与智能体学习/040-框架选型/LangGraph-vs-CrewAI.md",
+  "220-AI工程与智能体学习/_meta/audit/baseline.md",
+  "400-分享/02-vibe coding分享/Vibe Coding 之后_演讲稿_研究批判与优化版.md",
+  "700-清航公司项目对接情况/03-林总CEO规划/FEMAI一底三翼_终极深度调研与产品工程落地手册_2026-11-02.md",
+  "700-清航公司项目对接情况/03-林总CEO规划/官网板块/00_README.md",
+  "700-清航公司项目对接情况/本松项目/项目体验优化点.md"
+ ],
+ "fm_missing_keys": [
+  {
+   "path": "100-物理AI产品与领域/010-产品与战略/融资BP叙述手册.md",
+   "missing": [
+    "tags"
+   ]
+  },
+  {
+   "path": "100-物理AI产品与领域/040-产品调研/散热市场产品调研/散热市场研究报告-市场机会与证据核验-2026-10-28.md",
+   "missing": [
+    "updated"
+   ]
+  },
+  {
+   "path": "100-物理AI产品与领域/040-产品调研/散热市场产品调研/散热领域用户研究报告-专家四问与执行方案（2026-10-28）.md",
+   "missing": [
+    "updated"
+   ]
+  },
+  {
+   "path": "210-销售能力学习/900-原始归档/ToB销售实战案例集.md",
+   "missing": [
+    "title",
+    "tags",
+    "status",
+    "updated"
+   ]
+  },
+  {
+   "path": "210-销售能力学习/900-原始归档/大厂ToB销售总监-学习与实战路线.md",
+   "missing": [
+    "title",
+    "tags",
+    "status",
+    "updated"
+   ]
+  },
+  {
+   "path": "210-销售能力学习/900-原始归档/大厂ToB销售总监-高难度面试题库.md",
+   "missing": [
+    "title",
+    "tags",
+    "status",
+    "updated"
+   ]
+  },
+  {
+   "path": "220-AI工程与智能体学习/010-基础理论/LLM原理与局限性.md",
+   "missing": [
+    "title",
+    "tags",
+    "status",
+    "updated"
+   ]
+  },
+  {
+   "path": "220-AI工程与智能体学习/010-基础理论/Prompt-Engineering-Advanced.md",
+   "missing": [
+    "title",
+    "tags",
+    "status",
+    "updated"
+   ]
+  },
+  {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/README.md",
+   "missing": [
+    "title",
+    "tags",
+    "status",
+    "updated"
+   ]
+  },
+  {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/每日/00-每日目录.md",
+   "missing": [
+    "title",
+    "tags",
+    "status",
+    "updated"
+   ]
+  },
+  {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/每日/Day01.md",
+   "missing": [
+    "title",
+    "tags",
+    "status",
+    "updated"
+   ]
+  },
+  {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/每日/Day02.md",
+   "missing": [
+    "title",
+    "tags",
+    "status",
+    "updated"
+   ]
+  },
+  {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/每日/Day03.md",
+   "missing": [
+    "title",
+    "tags",
+    "status",
+    "updated"
+   ]
+  },
+  {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/每日/Day04.md",
+   "missing": [
+    "title",
+    "tags",
+    "status",
+    "updated"
+   ]
+  },
+  {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/每日/Day05.md",
+   "missing": [
+    "title",
+    "tags",
+    "status",
+    "updated"
+   ]
+  },
+  {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/每日/Day06.md",
+   "missing": [
+    "title",
+    "tags",
+    "status",
+    "updated"
+   ]
+  },
+  {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/每日/Day07.md",
+   "missing": [
+    "title",
+    "tags",
+    "status",
+    "updated"
+   ]
+  },
+  {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/每日/Day08.md",
+   "missing": [
+    "title",
+    "tags",
+    "status",
+    "updated"
+   ]
+  },
+  {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/每日/Day09.md",
+   "missing": [
+    "title",
+    "tags",
+    "status",
+    "updated"
+   ]
+  },
+  {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/每日/Day10.md",
+   "missing": [
+    "title",
+    "tags",
+    "status",
+    "updated"
+   ]
+  },
+  {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/每日/Day11.md",
+   "missing": [
+    "title",
+    "tags",
+    "status",
+    "updated"
+   ]
+  },
+  {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/每日/Day12.md",
+   "missing": [
+    "title",
+    "tags",
+    "status",
+    "updated"
+   ]
+  },
+  {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/每日/Day13.md",
+   "missing": [
+    "title",
+    "tags",
+    "status",
+    "updated"
+   ]
+  },
+  {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/每日/Day14.md",
+   "missing": [
+    "title",
+    "tags",
+    "status",
+    "updated"
+   ]
+  },
+  {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/每日/Day15.md",
+   "missing": [
+    "title",
+    "tags",
+    "status",
+    "updated"
+   ]
+  },
+  {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/每日/Day16.md",
+   "missing": [
+    "title",
+    "tags",
+    "status",
+    "updated"
+   ]
+  },
+  {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/每日/Day17.md",
+   "missing": [
+    "title",
+    "tags",
+    "status",
+    "updated"
+   ]
+  },
+  {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/每日/Day18.md",
+   "missing": [
+    "title",
+    "tags",
+    "status",
+    "updated"
+   ]
+  },
+  {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/每日/Day19.md",
+   "missing": [
+    "title",
+    "tags",
+    "status",
+    "updated"
+   ]
+  },
+  {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/每日/Day20.md",
+   "missing": [
+    "title",
+    "tags",
+    "status",
+    "updated"
+   ]
+  },
+  {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/每日/Day21.md",
+   "missing": [
+    "title",
+    "tags",
+    "status",
+    "updated"
+   ]
+  },
+  {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/课程资料/00-课纲与里程碑.md",
+   "missing": [
+    "title",
+    "tags",
+    "status",
+    "updated"
+   ]
+  },
+  {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/课程资料/01-教师总教案.md",
+   "missing": [
+    "title",
+    "tags",
+    "status",
+    "updated"
+   ]
+  },
+  {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/课程资料/02-学生总手册.md",
+   "missing": [
+    "title",
+    "tags",
+    "status",
+    "updated"
+   ]
+  },
+  {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/附录/00-环境搭建与自检.md",
+   "missing": [
+    "title",
+    "tags",
+    "status",
+    "updated"
+   ]
+  },
+  {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/附录/01-评分量表与提交规范.md",
+   "missing": [
+    "title",
+    "tags",
+    "status",
+    "updated"
+   ]
+  },
+  {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/附录/02-DeerFlow对照阅读索引.md",
+   "missing": [
+    "title",
+    "tags",
+    "status",
+    "updated"
+   ]
+  },
+  {
+   "path": "220-AI工程与智能体学习/030-实战笔记/README.md",
+   "missing": [
+    "title",
+    "tags",
+    "status",
+    "updated"
+   ]
+  },
+  {
+   "path": "220-AI工程与智能体学习/030-实战笔记/01-大模型基础与Prompt/01-LLM核心原理.md",
+   "missing": [
+    "title",
+    "tags",
+    "status",
+    "updated"
+   ]
+  },
+  {
+   "path": "220-AI工程与智能体学习/030-实战笔记/01-大模型基础与Prompt/02-Prompt工程进阶.md",
+   "missing": [
+    "title",
+    "tags",
+    "status",
+    "updated"
+   ]
+  },
+  {
+   "path": "220-AI工程与智能体学习/030-实战笔记/02-RAG检索增强生成/01-RAG架构与实战.md",
+   "missing": [
+    "title",
+    "tags",
+    "status",
+    "updated"
+   ]
+  },
+  {
+   "path": "220-AI工程与智能体学习/030-实战笔记/03-LangChain开发实战/01-LangChain核心组件.md",
+   "missing": [
+    "title",
+    "tags",
+    "status",
+    "updated"
+   ]
+  },
+  {
+   "path": "220-AI工程与智能体学习/040-框架选型/LangGraph-vs-CrewAI.md",
+   "missing": [
+    "title",
+    "tags",
+    "status",
+    "updated"
+   ]
+  },
+  {
+   "path": "220-AI工程与智能体学习/_meta/audit/baseline.md",
+   "missing": [
+    "title",
+    "tags",
+    "status",
+    "updated"
+   ]
+  },
+  {
+   "path": "400-分享/02-vibe coding分享/Vibe Coding 之后_演讲稿_研究批判与优化版.md",
+   "missing": [
+    "title",
+    "tags",
+    "status",
+    "updated"
+   ]
+  },
+  {
+   "path": "500-模板与规范/FDE工作日志模板.md",
+   "missing": [
+    "tags",
+    "status",
+    "updated"
+   ]
+  },
+  {
+   "path": "500-模板与规范/工作坊与赋能课模板.md",
+   "missing": [
+    "tags",
+    "status",
+    "updated"
+   ]
+  },
+  {
+   "path": "600-工作日志与记录/2026-11-12.md",
+   "missing": [
+    "tags",
+    "status",
+    "updated"
+   ]
+  },
+  {
+   "path": "600-工作日志与记录/提示词模板.md",
+   "missing": [
+    "tags",
+    "status",
+    "updated"
+   ]
+  },
+  {
+   "path": "700-清航公司项目对接情况/03-林总CEO规划/FEMAI一底三翼_终极深度调研与产品工程落地手册_2026-11-02.md",
+   "missing": [
+    "title",
+    "tags",
+    "status",
+    "updated"
+   ]
+  },
+  {
+   "path": "700-清航公司项目对接情况/03-林总CEO规划/官网板块/00_README.md",
+   "missing": [
+    "title",
+    "tags",
+    "status",
+    "updated"
+   ]
+  },
+  {
+   "path": "700-清航公司项目对接情况/03-林总CEO规划/官网板块/FEMAI官网_AI可发现性实施规范_v1.0.md",
+   "missing": [
+    "tags",
+    "updated"
+   ]
+  },
+  {
+   "path": "700-清航公司项目对接情况/03-林总CEO规划/官网板块/FEMAI官网_物理AI引擎板块_文案总案_v1.0.md",
+   "missing": [
+    "tags",
+    "updated"
+   ]
+  },
+  {
+   "path": "700-清航公司项目对接情况/本松项目/项目体验优化点.md",
+   "missing": [
+    "title",
+    "tags",
+    "status",
+    "updated"
+   ]
+  }
+ ],
+ "status": {
+  "active": 69,
+  "action-required": 7,
+  "公开研究与内部资料审查已完成，客户研究与实验验证待执行": 1,
+  "deprecated": 1,
+  "ready": 1,
+  "桌面研究完成，客户研究与工程验证待执行": 1,
+  "(none)": 49,
+  "v1": 12,
+  "待前端 / SEO 评审": 1,
+  "待评审（市场 / 技术 / 法务）": 1,
+  "draft-for-review": 1
+ },
+ "docs": {
+  "100-物理AI产品与领域/00-索引/01-术语与命名规范.md": {
+   "path": "100-物理AI产品与领域/00-索引/01-术语与命名规范.md",
+   "basename": "01-术语与命名规范",
+   "archive": false,
+   "fm": {
+    "title": "术语与命名规范",
+    "tags": "[规范, 术语表, 命名, 证据等级]",
+    "status": "active",
+    "updated": "2026-11-22",
+    "version": "1.0",
+    "scope": "100-物理AI产品与领域（可推广至全库）"
+   },
+   "has_fm": true,
+   "h1": "术语与命名规范",
+   "h1_count": 1,
+   "chars": 2503,
+   "cjk": 1190,
+   "units": 59,
+   "density": 23.6,
+   "unit_breakdown": {
+    "headings": 8,
+    "table_rows": 22,
+    "list_items": 7,
+    "numbers": 22,
+    "checkboxes": 0,
+    "units": 59
+   }
+  },
+  "100-物理AI产品与领域/00-索引/02-产品代际与口径对照.md": {
+   "path": "100-物理AI产品与领域/00-索引/02-产品代际与口径对照.md",
+   "basename": "02-产品代际与口径对照",
+   "archive": false,
+   "fm": {
+    "title": "产品代际与口径对照",
+    "tags": "[口径, 产品, 数字, 裁决]",
+    "status": "active",
+    "updated": "2026-11-22",
+    "version": "1.0",
+    "evidence_level": "混合"
+   },
+   "has_fm": true,
+   "h1": "产品代际与口径对照",
+   "h1_count": 1,
+   "chars": 1736,
+   "cjk": 846,
+   "units": 92,
+   "density": 53.0,
+   "unit_breakdown": {
+    "headings": 6,
+    "table_rows": 6,
+    "list_items": 8,
+    "numbers": 72,
+    "checkboxes": 0,
+    "units": 92
+   }
+  },
+  "100-物理AI产品与领域/00-索引/90-迭代日志-R1.md": {
+   "path": "100-物理AI产品与领域/00-索引/90-迭代日志-R1.md",
+   "basename": "90-迭代日志-R1",
+   "archive": false,
+   "fm": {
+    "title": "R1 迭代报告（100-物理AI产品与领域）",
+    "tags": "[迭代, 报告, 治理, R1]",
+    "status": "active",
+    "updated": "2026-11-22",
+    "version": "R1"
+   },
+   "has_fm": true,
+   "h1": "R1 迭代报告 · 100-物理AI产品与领域",
+   "h1_count": 1,
+   "chars": 5164,
+   "cjk": 2400,
+   "units": 344,
+   "density": 66.6,
+   "unit_breakdown": {
+    "headings": 12,
+    "table_rows": 19,
+    "list_items": 27,
+    "numbers": 286,
+    "checkboxes": 0,
+    "units": 344
+   }
+  },
+  "100-物理AI产品与领域/00-索引/91-迭代日志-R2.md": {
+   "path": "100-物理AI产品与领域/00-索引/91-迭代日志-R2.md",
+   "basename": "91-迭代日志-R2",
+   "archive": false,
+   "fm": {
+    "title": "R2 迭代报告（100-物理AI产品与领域）",
+    "tags": "[迭代, 报告, 治理, R2]",
+    "status": "active",
+    "updated": "2026-11-22",
+    "version": "R2"
+   },
+   "has_fm": true,
+   "h1": "R2 迭代报告 · 100-物理AI产品与领域",
+   "h1_count": 1,
+   "chars": 3042,
+   "cjk": 1635,
+   "units": 156,
+   "density": 51.3,
+   "unit_breakdown": {
+    "headings": 11,
+    "table_rows": 23,
+    "list_items": 6,
+    "numbers": 116,
+    "checkboxes": 0,
+    "units": 156
+   }
+  },
+  "100-物理AI产品与领域/00-索引/README.md": {
+   "path": "100-物理AI产品与领域/00-索引/README.md",
+   "basename": "README",
+   "archive": false,
+   "fm": {
+    "title": "100-物理AI产品与领域 · 库总览",
+    "tags": "[索引, MOC, 物理AI, 产品]",
+    "status": "active",
+    "updated": "2026-11-22",
+    "version": "R1"
+   },
+   "has_fm": true,
+   "h1": "100-物理AI产品与领域 · 库总览",
+   "h1_count": 1,
+   "chars": 3438,
+   "cjk": 1799,
+   "units": 180,
+   "density": 52.4,
+   "unit_breakdown": {
+    "headings": 12,
+    "table_rows": 22,
+    "list_items": 8,
+    "numbers": 138,
+    "checkboxes": 0,
+    "units": 180
+   }
+  },
+  "100-物理AI产品与领域/010-产品与战略/BP事实核验与口径修正表.md": {
+   "path": "100-物理AI产品与领域/010-产品与战略/BP事实核验与口径修正表.md",
+   "basename": "BP事实核验与口径修正表",
+   "archive": false,
+   "fm": {
+    "title": "BP 事实核验与口径修正表（1026 版）",
+    "tags": "[BP, 事实核验, 口径, 尽调, 风险, v6]",
+    "status": "active",
+    "updated": "2026-10-27",
+    "version": "1.0",
+    "source": "【1026】FEMAI-行业解决方案介绍.pdf（22 页）"
+   },
+   "has_fm": true,
+   "h1": "BP 事实核验与口径修正表（1026 版）",
+   "h1_count": 1,
+   "chars": 18230,
+   "cjk": 8122,
+   "units": 699,
+   "density": 38.3,
+   "unit_breakdown": {
+    "headings": 30,
+    "table_rows": 69,
+    "list_items": 56,
+    "numbers": 544,
+    "checkboxes": 0,
+    "units": 699
+   }
+  },
+  "100-物理AI产品与领域/010-产品与战略/CTO技术战略与架构决策.md": {
+   "path": "100-物理AI产品与领域/010-产品与战略/CTO技术战略与架构决策.md",
+   "basename": "CTO技术战略与架构决策",
+   "archive": false,
+   "fm": {
+    "title": "CTO 技术战略与架构决策",
+    "tags": "[CTO, 技术战略, 架构决策, 求解器, 神经算子, 接触力学, 人才, v6]",
+    "status": "active",
+    "updated": "2026-10-27",
+    "version": "1.0",
+    "perspective": "CTO 视角（内部技术决策文件，非投资人材料）"
+   },
+   "has_fm": true,
+   "h1": "CTO 技术战略与架构决策",
+   "h1_count": 1,
+   "chars": 42440,
+   "cjk": 15586,
+   "units": 1364,
+   "density": 32.1,
+   "unit_breakdown": {
+    "headings": 65,
+    "table_rows": 168,
+    "list_items": 11,
+    "numbers": 1120,
+    "checkboxes": 0,
+    "units": 1364
+   }
+  },
+  "100-物理AI产品与领域/010-产品与战略/产品矩阵与定位.md": {
+   "path": "100-物理AI产品与领域/010-产品与战略/产品矩阵与定位.md",
+   "basename": "产品矩阵与定位",
+   "archive": false,
+   "fm": {
+    "title": "产品矩阵与定位",
+    "tags": "[产品, FEMAI, AICube, Solid, LoopAxis, 需求决策]",
+    "status": "active",
+    "updated": "2026-11-22",
+    "version": "1.1",
+    "supersedes": "2026-10-26 版（补代际映射、判定规则、口径冲突与验证缺口）",
+    "evidence_level": "混合（正文逐条标注）"
+   },
+   "has_fm": true,
+   "h1": "清航飞迈产品矩阵与定位",
+   "h1_count": 1,
+   "chars": 6454,
+   "cjk": 3638,
+   "units": 186,
+   "density": 28.8,
+   "unit_breakdown": {
+    "headings": 21,
+    "table_rows": 7,
+    "list_items": 27,
+    "numbers": 131,
+    "checkboxes": 7,
+    "units": 186
+   }
+  },
+  "100-物理AI产品与领域/010-产品与战略/物理AI落地路径与商业判断.md": {
+   "path": "100-物理AI产品与领域/010-产品与战略/物理AI落地路径与商业判断.md",
+   "basename": "物理AI落地路径与商业判断",
+   "archive": false,
+   "fm": {
+    "title": "物理AI落地路径与商业判断",
+    "tags": "[商业, 落地, 路径选择, 技术承诺, FDE, 决策]",
+    "status": "active",
+    "updated": "2026-10-26",
+    "version": "2.0"
+   },
+   "has_fm": true,
+   "h1": "物理 AI 落地路径与商业判断",
+   "h1_count": 1,
+   "chars": 4847,
+   "cjk": 2705,
+   "units": 153,
+   "density": 31.6,
+   "unit_breakdown": {
+    "headings": 17,
+    "table_rows": 29,
+    "list_items": 14,
+    "numbers": 93,
+    "checkboxes": 8,
+    "units": 153
+   }
+  },
+  "100-物理AI产品与领域/010-产品与战略/融资BP叙述手册.md": {
+   "path": "100-物理AI产品与领域/010-产品与战略/融资BP叙述手册.md",
+   "basename": "融资BP叙述手册",
+   "archive": false,
+   "fm": {
+    "title": "融资BP叙述手册",
+    "tags": "",
+    "status": "action-required",
+    "updated": "2026-10-27",
+    "version": "5"
+   },
+   "has_fm": true,
+   "h1": "融资 BP 叙述手册",
+   "h1_count": 10,
+   "chars": 47614,
+   "cjk": 26629,
+   "units": 1633,
+   "density": 34.3,
+   "unit_breakdown": {
+    "headings": 114,
+    "table_rows": 264,
+    "list_items": 54,
+    "numbers": 1201,
+    "checkboxes": 0,
+    "units": 1633
+   }
+  },
+  "100-物理AI产品与领域/010-产品与战略/资方视角与资本路径.md": {
+   "path": "100-物理AI产品与领域/010-产品与战略/资方视角与资本路径.md",
+   "basename": "资方视角与资本路径",
+   "archive": false,
+   "fm": {
+    "title": "资方视角与资本路径",
+    "tags": "[资方, 融资, 估值, 哈勃, 上市, 退出, IPO]",
+    "status": "active",
+    "updated": "2026-10-26",
+    "version": "4.0"
+   },
+   "has_fm": true,
+   "h1": "资方视角与资本路径",
+   "h1_count": 1,
+   "chars": 10024,
+   "cjk": 5283,
+   "units": 404,
+   "density": 40.3,
+   "unit_breakdown": {
+    "headings": 26,
+    "table_rows": 44,
+    "list_items": 7,
+    "numbers": 327,
+    "checkboxes": 0,
+    "units": 404
+   }
+  },
+  "100-物理AI产品与领域/020-领域知识/Aether-Pro代码库核验报告.md": {
+   "path": "100-物理AI产品与领域/020-领域知识/Aether-Pro代码库核验报告.md",
+   "basename": "Aether-Pro代码库核验报告",
+   "archive": false,
+   "fm": {
+    "title": "Aether Pro 代码库核验报告（代码级事实层）",
+    "tags": "[代码核验, 事实层, Aether, LoopAxis, 技术尽调, 自研度, v6.1]",
+    "status": "active",
+    "updated": "2026-10-28",
+    "version": "1.0",
+    "source": "C:\\ai_agent\\6aabb37206e22b5aaf95316f\\loopaxis-pro-common-algo（dev 分支，HEAD a4358c2，2026-10-12）"
+   },
+   "has_fm": true,
+   "h1": "Aether Pro 代码库核验报告（代码级事实层）",
+   "h1_count": 1,
+   "chars": 16786,
+   "cjk": 5108,
+   "units": 575,
+   "density": 34.3,
+   "unit_breakdown": {
+    "headings": 24,
+    "table_rows": 37,
+    "list_items": 71,
+    "numbers": 443,
+    "checkboxes": 0,
+    "units": 575
+   }
+  },
+  "100-物理AI产品与领域/020-领域知识/CAD与几何工程.md": {
+   "path": "100-物理AI产品与领域/020-领域知识/CAD与几何工程.md",
+   "basename": "CAD与几何工程",
+   "archive": false,
+   "fm": {
+    "title": "CAD与几何工程",
+    "tags": "[CAD, 几何, 网格, 内核, STEP, 几何深度学习]",
+    "status": "active",
+    "updated": "2026-10-26"
+   },
+   "has_fm": true,
+   "h1": "CAD 与几何工程",
+   "h1_count": 1,
+   "chars": 17461,
+   "cjk": 4932,
+   "units": 652,
+   "density": 37.3,
+   "unit_breakdown": {
+    "headings": 37,
+    "table_rows": 106,
+    "list_items": 41,
+    "numbers": 468,
+    "checkboxes": 0,
+    "units": 652
+   }
+  },
+  "100-物理AI产品与领域/020-领域知识/FDE角色与工作标准.md": {
+   "path": "100-物理AI产品与领域/020-领域知识/FDE角色与工作标准.md",
+   "basename": "FDE角色与工作标准",
+   "archive": false,
+   "fm": {
+    "title": "FDE 角色与工作标准",
+    "tags": "[FDE, 交付, 角色, KPI, 评审会]",
+    "status": "active",
+    "updated": "2026-10-26"
+   },
+   "has_fm": true,
+   "h1": "FDE 角色与工作标准",
+   "h1_count": 1,
+   "chars": 5039,
+   "cjk": 2466,
+   "units": 127,
+   "density": 25.2,
+   "unit_breakdown": {
+    "headings": 26,
+    "table_rows": 31,
+    "list_items": 27,
+    "numbers": 43,
+    "checkboxes": 7,
+    "units": 127
+   }
+  },
+  "100-物理AI产品与领域/020-领域知识/LLM在物理仿真中的角色边界.md": {
+   "path": "100-物理AI产品与领域/020-领域知识/LLM在物理仿真中的角色边界.md",
+   "basename": "LLM在物理仿真中的角色边界",
+   "archive": false,
+   "fm": {
+    "title": "LLM 在物理仿真中的角色边界",
+    "tags": "[LLM, 产品原则, 数值红线, CAD, 可追溯]",
+    "status": "active",
+    "updated": "2026-11-22",
+    "version": "1.1",
+    "supersedes": "2026-10-26 版（补判定决策树、溯源字段规范与校验规则、代码生成验收标准、降级策略、评审清单）",
+    "evidence_level": "混合（论文引用 A/B，本库规范标\"定义\"）"
+   },
+   "has_fm": true,
+   "h1": "LLM 在物理仿真中的角色边界",
+   "h1_count": 1,
+   "chars": 4662,
+   "cjk": 2323,
+   "units": 119,
+   "density": 25.5,
+   "unit_breakdown": {
+    "headings": 19,
+    "table_rows": 15,
+    "list_items": 19,
+    "numbers": 66,
+    "checkboxes": 11,
+    "units": 119
+   }
+  },
+  "100-物理AI产品与领域/020-领域知识/Sim2Real与物理AI落地.md": {
+   "path": "100-物理AI产品与领域/020-领域知识/Sim2Real与物理AI落地.md",
+   "basename": "Sim2Real与物理AI落地",
+   "archive": false,
+   "fm": {
+    "title": "Sim2Real 与物理 AI 落地",
+    "tags": "[Sim2Real, 现实差距, 试验闭环, V&V, 盲预测]",
+    "status": "active",
+    "updated": "2026-11-22",
+    "version": "1.1",
+    "supersedes": "2026-10-26 版（补 SRCC 操作定义、配对对照协议、证据阶梯、验收阈值、失败模式）",
+    "evidence_level": "混合（引用标 A/B，本库推断标\"建议/推断\"）"
+   },
+   "has_fm": true,
+   "h1": "Sim2Real 与物理 AI 落地",
+   "h1_count": 1,
+   "chars": 5232,
+   "cjk": 2879,
+   "units": 126,
+   "density": 24.1,
+   "unit_breakdown": {
+    "headings": 20,
+    "table_rows": 15,
+    "list_items": 19,
+    "numbers": 72,
+    "checkboxes": 8,
+    "units": 126
+   }
+  },
+  "100-物理AI产品与领域/020-领域知识/代理模型与神经算子工程化.md": {
+   "path": "100-物理AI产品与领域/020-领域知识/代理模型与神经算子工程化.md",
+   "basename": "代理模型与神经算子工程化",
+   "archive": false,
+   "fm": {
+    "title": "代理模型与神经算子工程化",
+    "tags": "[代理模型, 神经算子, FNO, DeepONet, PINN, Solid]",
+    "status": "active",
+    "updated": "2026-10-26"
+   },
+   "has_fm": true,
+   "h1": "代理模型与神经算子工程化",
+   "h1_count": 1,
+   "chars": 5194,
+   "cjk": 1534,
+   "units": 165,
+   "density": 31.8,
+   "unit_breakdown": {
+    "headings": 23,
+    "table_rows": 26,
+    "list_items": 9,
+    "numbers": 107,
+    "checkboxes": 0,
+    "units": 165
+   }
+  },
+  "100-物理AI产品与领域/020-领域知识/仿真可信度V-V与标准体系.md": {
+   "path": "100-物理AI产品与领域/020-领域知识/仿真可信度V-V与标准体系.md",
+   "basename": "仿真可信度V-V与标准体系",
+   "archive": false,
+   "fm": {
+    "title": "仿真可信度 V&V 与标准体系",
+    "tags": "[V-V, NAFEMS, ASME, GCI, 标准, GB-T]",
+    "status": "active",
+    "updated": "2026-10-26"
+   },
+   "has_fm": true,
+   "h1": "仿真可信度（V&V）与标准体系",
+   "h1_count": 1,
+   "chars": 5404,
+   "cjk": 2095,
+   "units": 217,
+   "density": 40.2,
+   "unit_breakdown": {
+    "headings": 13,
+    "table_rows": 35,
+    "list_items": 7,
+    "numbers": 162,
+    "checkboxes": 0,
+    "units": 217
+   }
+  },
+  "100-物理AI产品与领域/020-领域知识/物理AI技术路线全景.md": {
+   "path": "100-物理AI产品与领域/020-领域知识/物理AI技术路线全景.md",
+   "basename": "物理AI技术路线全景",
+   "archive": false,
+   "fm": {
+    "title": "物理AI技术路线全景",
+    "tags": "[技术路线, 分类学, 选型, 物理AI, 神经算子, MLIP, ROM, PINN]",
+    "status": "active",
+    "updated": "2026-10-26",
+    "version": "3.0"
+   },
+   "has_fm": true,
+   "h1": "物理 AI 技术路线全景",
+   "h1_count": 1,
+   "chars": 15906,
+   "cjk": 5867,
+   "units": 526,
+   "density": 33.1,
+   "unit_breakdown": {
+    "headings": 25,
+    "table_rows": 96,
+    "list_items": 28,
+    "numbers": 377,
+    "checkboxes": 0,
+    "units": 526
+   }
+  },
+  "100-物理AI产品与领域/020-领域知识/领域知识索引.md": {
+   "path": "100-物理AI产品与领域/020-领域知识/领域知识索引.md",
+   "basename": "领域知识索引",
+   "archive": false,
+   "fm": {
+    "title": "领域知识索引",
+    "tags": "[MOC, 领域知识, 物理AI, CAD, CAE, 技术路线, 用户, 资方, 竞品, BP, CTO, 代码核验]",
+    "status": "active",
+    "updated": "2026-10-28",
+    "version": "6.1"
+   },
+   "has_fm": true,
+   "h1": "领域知识索引",
+   "h1_count": 1,
+   "chars": 13883,
+   "cjk": 6506,
+   "units": 591,
+   "density": 42.6,
+   "unit_breakdown": {
+    "headings": 19,
+    "table_rows": 50,
+    "list_items": 59,
+    "numbers": 463,
+    "checkboxes": 0,
+    "units": 591
+   }
+  },
+  "100-物理AI产品与领域/030-竞品与市场/00-竞品索引.md": {
+   "path": "100-物理AI产品与领域/030-竞品与市场/00-竞品索引.md",
+   "basename": "00-竞品索引",
+   "archive": false,
+   "fm": {
+    "title": "竞品与市场 · 索引与引用规则",
+    "tags": "[索引, 竞品, 市场, 边界, 去重]",
+    "status": "active",
+    "updated": "2026-11-22",
+    "version": "1.0",
+    "scope": "030-竞品与市场"
+   },
+   "has_fm": true,
+   "h1": "竞品与市场 · 索引与引用规则",
+   "h1_count": 1,
+   "chars": 1850,
+   "cjk": 1122,
+   "units": 57,
+   "density": 30.8,
+   "unit_breakdown": {
+    "headings": 8,
+    "table_rows": 10,
+    "list_items": 6,
+    "numbers": 33,
+    "checkboxes": 0,
+    "units": 57
+   }
+  },
+  "100-物理AI产品与领域/030-竞品与市场/四场景竞品对标与定位重定.md": {
+   "path": "100-物理AI产品与领域/030-竞品与市场/四场景竞品对标与定位重定.md",
+   "basename": "四场景竞品对标与定位重定",
+   "archive": false,
+   "fm": {
+    "title": "四场景竞品对标与定位重定",
+    "tags": "[竞品, 对标, 定位, 散热, 装配体, 消费电子, 具身智能, v6]",
+    "status": "active",
+    "updated": "2026-10-27",
+    "version": "1.0",
+    "scope": "BP 1026 版四个交付案例"
+   },
+   "has_fm": true,
+   "h1": "四场景竞品对标与定位重定",
+   "h1_count": 1,
+   "chars": 25976,
+   "cjk": 9671,
+   "units": 943,
+   "density": 36.3,
+   "unit_breakdown": {
+    "headings": 35,
+    "table_rows": 100,
+    "list_items": 33,
+    "numbers": 775,
+    "checkboxes": 0,
+    "units": 943
+   }
+  },
+  "100-物理AI产品与领域/030-竞品与市场/竞品与市场情报.md": {
+   "path": "100-物理AI产品与领域/030-竞品与市场/竞品与市场情报.md",
+   "basename": "竞品与市场情报",
+   "archive": false,
+   "fm": {
+    "title": "竞品与市场情报",
+    "tags": "[竞品, 市场, 采购, 定价, 情报, CAD]",
+    "status": "active",
+    "updated": "2026-10-26",
+    "version": "2.0"
+   },
+   "has_fm": true,
+   "h1": "竞品与市场情报",
+   "h1_count": 1,
+   "chars": 8564,
+   "cjk": 2863,
+   "units": 262,
+   "density": 30.6,
+   "unit_breakdown": {
+    "headings": 20,
+    "table_rows": 33,
+    "list_items": 24,
+    "numbers": 185,
+    "checkboxes": 0,
+    "units": 262
+   }
+  },
+  "100-物理AI产品与领域/030-竞品与市场/竞品作战手册.md": {
+   "path": "100-物理AI产品与领域/030-竞品与市场/竞品作战手册.md",
+   "basename": "竞品作战手册",
+   "archive": false,
+   "fm": {
+    "title": "竞品作战手册",
+    "tags": "[竞品, Battlecard, WinLoss, 情报, 定位图, 招标反推]",
+    "status": "active",
+    "updated": "2026-10-27",
+    "version": "5.0"
+   },
+   "has_fm": true,
+   "h1": "竞品作战手册",
+   "h1_count": 8,
+   "chars": 13697,
+   "cjk": 7674,
+   "units": 374,
+   "density": 27.3,
+   "unit_breakdown": {
+    "headings": 35,
+    "table_rows": 90,
+    "list_items": 6,
+    "numbers": 243,
+    "checkboxes": 0,
+    "units": 374
+   }
+  },
+  "100-物理AI产品与领域/030-竞品与市场/竞品地图.md": {
+   "path": "100-物理AI产品与领域/030-竞品与市场/竞品地图.md",
+   "basename": "竞品地图",
+   "archive": false,
+   "fm": {
+    "title": "竞品地图",
+    "tags": "[竞品, 地图, 中标, 财务, 收购, 竞对]",
+    "status": "active",
+    "updated": "2026-10-27",
+    "version": "3.1"
+   },
+   "has_fm": true,
+   "h1": "竞品地图",
+   "h1_count": 1,
+   "chars": 18879,
+   "cjk": 7315,
+   "units": 782,
+   "density": 41.4,
+   "unit_breakdown": {
+    "headings": 28,
+    "table_rows": 89,
+    "list_items": 11,
+    "numbers": 654,
+    "checkboxes": 0,
+    "units": 782
+   }
+  },
+  "100-物理AI产品与领域/040-产品调研/散热市场产品调研/00-作业标准索引.md": {
+   "path": "100-物理AI产品与领域/040-产品调研/散热市场产品调研/00-作业标准索引.md",
+   "basename": "00-作业标准索引",
+   "archive": false,
+   "fm": {
+    "title": "散热调研 · 作业标准与文档索引",
+    "tags": "[索引, 散热, 调研, 作业标准, 版本治理]",
+    "status": "active",
+    "updated": "2026-11-22",
+    "version": "1.0",
+    "scope": "040-产品调研/散热市场产品调研 全部文档"
+   },
+   "has_fm": true,
+   "h1": "散热调研 · 作业标准与文档索引",
+   "h1_count": 1,
+   "chars": 2187,
+   "cjk": 1109,
+   "units": 96,
+   "density": 43.9,
+   "unit_breakdown": {
+    "headings": 8,
+    "table_rows": 6,
+    "list_items": 8,
+    "numbers": 74,
+    "checkboxes": 0,
+    "units": 96
+   }
+  },
+  "100-物理AI产品与领域/040-产品调研/散热市场产品调研/散热市场研究报告-市场机会与证据核验-2026-10-28.md": {
+   "path": "100-物理AI产品与领域/040-产品调研/散热市场产品调研/散热市场研究报告-市场机会与证据核验-2026-10-28.md",
+   "basename": "散热市场研究报告-市场机会与证据核验-2026-10-28",
+   "archive": false,
+   "fm": {
+    "title": "散热市场研究报告：市场机会与证据核验",
+    "date": "2026-10-28",
+    "tags": "[市场研究, 散热, 热设计, 工业软件, FEMAI, 证据核验]",
+    "status": "公开研究与内部资料审查已完成，客户研究与实验验证待执行",
+    "scope": "中国车灯、板卡与散热结构件企业的热设计决策及仿真业务机会"
+   },
+   "has_fm": true,
+   "h1": "散热市场研究报告：市场机会与证据核验",
+   "h1_count": 1,
+   "chars": 15122,
+   "cjk": 10545,
+   "units": 236,
+   "density": 15.6,
+   "unit_breakdown": {
+    "headings": 27,
+    "table_rows": 63,
+    "list_items": 36,
+    "numbers": 110,
+    "checkboxes": 0,
+    "units": 236
+   }
+  },
+  "100-物理AI产品与领域/040-产品调研/散热市场产品调研/散热市场调研-MR作业标准（v4-实取数版）.md": {
+   "path": "100-物理AI产品与领域/040-产品调研/散热市场产品调研/散热市场调研-MR作业标准（v4-实取数版）.md",
+   "basename": "散热市场调研-MR作业标准（v4-实取数版）",
+   "archive": false,
+   "fm": {
+    "title": "散热市场调研 · 高级市场研究员（MR）作业标准 v4 —— 含本轮实取一手数据",
+    "tags": "[产品调研, 散热, 热管理, 市场研究, MR, 一手数据, 口径归一, 三角校验]",
+    "status": "action-required",
+    "updated": "2026-10-28",
+    "version": "4.0",
+    "scope": "MR（市场部/品牌部）视角；本轮已实取一手数据并含口径归一与三角校验",
+    "supersedes": "[[100-物理AI产品与领域/040-产品调研/散热市场产品调研/散热市场调研-专家作业标准（v3-深度版）]]",
+    "related": "[[100-物理AI产品与领域/040-产品调研/散热市场产品调研/散热调研-作业设计与汇报骨架（2026-10-28）]]"
+   },
+   "has_fm": true,
+   "h1": "散热市场调研 · 高级市场研究员（MR）作业标准 v4",
+   "h1_count": 1,
+   "chars": 23062,
+   "cjk": 12252,
+   "units": 929,
+   "density": 40.3,
+   "unit_breakdown": {
+    "headings": 52,
+    "table_rows": 191,
+    "list_items": 63,
+    "numbers": 623,
+    "checkboxes": 0,
+    "units": 929
+   }
+  },
+  "100-物理AI产品与领域/040-产品调研/散热市场产品调研/散热市场调研-UR作业标准（v4-用户研究视角）.md": {
+   "path": "100-物理AI产品与领域/040-产品调研/散热市场产品调研/散热市场调研-UR作业标准（v4-用户研究视角）.md",
+   "basename": "散热市场调研-UR作业标准（v4-用户研究视角）",
+   "archive": false,
+   "fm": {
+    "title": "散热（热管理）领域调研 · 专家作业标准 v4（UR 用户研究视角 · 实取数版）",
+    "tags": "[产品调研, 散热, 热管理, UR, 用户研究, 专家四问, 实取数, 情境访谈]",
+    "status": "action-required",
+    "updated": "2026-10-28",
+    "version": "4.0",
+    "scope": "UR（用研/产品线/设计中心）视角；本轮已实取一手数据（39条JD + 17篇工程师自述 + 招标判据 + 标准原文）",
+    "siblings": "",
+    "supersedes": "[[100-物理AI产品与领域/040-产品调研/散热市场产品调研/散热市场调研-专家作业标准（v3-深度版）]]（仅四问部分）"
+   },
+   "has_fm": true,
+   "h1": "散热（热管理）领域调研 · 专家作业标准 v4（UR 视角）",
+   "h1_count": 1,
+   "chars": 26480,
+   "cjk": 12930,
+   "units": 841,
+   "density": 31.8,
+   "unit_breakdown": {
+    "headings": 40,
+    "table_rows": 106,
+    "list_items": 40,
+    "numbers": 655,
+    "checkboxes": 0,
+    "units": 841
+   }
+  },
+  "100-物理AI产品与领域/040-产品调研/散热市场产品调研/散热市场调研-专家作业标准（v3-深度版）.md": {
+   "path": "100-物理AI产品与领域/040-产品调研/散热市场产品调研/散热市场调研-专家作业标准（v3-深度版）.md",
+   "basename": "散热市场调研-专家作业标准（v3-深度版）",
+   "archive": false,
+   "fm": {
+    "title": "散热市场调研 · 专家作业标准（v3 深度版）",
+    "tags": "[产品调研, 散热, 热管理, 专家四问, 方法论, 深度版]",
+    "status": "deprecated",
+    "updated": "2026-10-28",
+    "version": "3.0",
+    "scope": "只做作业标准与提问改写，不含本轮取数结果",
+    "supersedes": "[[100-物理AI产品与领域/040-产品调研/散热市场产品调研/散热调研-作业设计与汇报骨架（2026-10-28）]]"
+   },
+   "has_fm": true,
+   "h1": "散热市场调研 · 专家作业标准（v3）",
+   "h1_count": 1,
+   "chars": 14475,
+   "cjk": 8055,
+   "units": 421,
+   "density": 29.1,
+   "unit_breakdown": {
+    "headings": 39,
+    "table_rows": 87,
+    "list_items": 31,
+    "numbers": 264,
+    "checkboxes": 0,
+    "units": 421
+   }
+  },
+  "100-物理AI产品与领域/040-产品调研/散热市场产品调研/散热市场调研-专家作业标准（v4-仪器版）.md": {
+   "path": "100-物理AI产品与领域/040-产品调研/散热市场产品调研/散热市场调研-专家作业标准（v4-仪器版）.md",
+   "basename": "散热市场调研-专家作业标准（v4-仪器版）",
+   "archive": false,
+   "fm": {
+    "title": "散热市场调研 · 专家作业标准（v4 仪器版）",
+    "tags": "[产品调研, 散热, 热管理, 专家四问, 方法论, 仪器, 判据]",
+    "status": "action-required",
+    "updated": "2026-10-28",
+    "version": "4.0",
+    "scope": "只回答\"怎么干、干到什么数算过\"，不含本轮取数结果",
+    "supersedes": "[[100-物理AI产品与领域/040-产品调研/散热市场产品调研/散热市场调研-专家作业标准（v3-深度版）]]"
+   },
+   "has_fm": true,
+   "h1": "散热市场调研 · 专家作业标准（v4）",
+   "h1_count": 1,
+   "chars": 19440,
+   "cjk": 11045,
+   "units": 769,
+   "density": 39.6,
+   "unit_breakdown": {
+    "headings": 50,
+    "table_rows": 83,
+    "list_items": 47,
+    "numbers": 589,
+    "checkboxes": 0,
+    "units": 769
+   }
+  },
+  "100-物理AI产品与领域/040-产品调研/散热市场产品调研/散热市场调研作业方案-专家四问与改写提问.md": {
+   "path": "100-物理AI产品与领域/040-产品调研/散热市场产品调研/散热市场调研作业方案-专家四问与改写提问.md",
+   "basename": "散热市场调研作业方案-专家四问与改写提问",
+   "archive": false,
+   "fm": {
+    "title": "散热市场调研作业方案（专家四问 + 改写提问）",
+    "tags": "[散热, 市场调研, 专家作业标准, 竞品, IDC, 拜访清单, 2026Q4]",
+    "status": "active",
+    "updated": "2026-10-28",
+    "version": "1.0",
+    "perspective": "站在清航飞迈内部（产品负责人 + FDE），面向林总的决策汇报"
+   },
+   "has_fm": true,
+   "h1": "散热市场调研作业方案（专家四问 + 改写提问）",
+   "h1_count": 10,
+   "chars": 19140,
+   "cjk": 10388,
+   "units": 626,
+   "density": 32.7,
+   "unit_breakdown": {
+    "headings": 42,
+    "table_rows": 109,
+    "list_items": 16,
+    "numbers": 459,
+    "checkboxes": 0,
+    "units": 626
+   }
+  },
+  "100-物理AI产品与领域/040-产品调研/散热市场产品调研/散热调研-CEO汇报稿（2026-10-29）.md": {
+   "path": "100-物理AI产品与领域/040-产品调研/散热市场产品调研/散热调研-CEO汇报稿（2026-10-29）.md",
+   "basename": "散热调研-CEO汇报稿（2026-10-29）",
+   "archive": false,
+   "fm": {
+    "title": "散热调研 · 给 CEO 的汇报稿",
+    "tags": "[散热, 调研, 汇报, CEO, 决策, 证据, 口径]",
+    "status": "ready",
+    "updated": "2026-10-29",
+    "version": "1.0",
+    "note": "讲稿体，18 分钟 + 8 问预演。所有数字带口径，来源见附录。"
+   },
+   "has_fm": true,
+   "h1": "散热调研汇报（讲稿）",
+   "h1_count": 6,
+   "chars": 14132,
+   "cjk": 8459,
+   "units": 557,
+   "density": 39.4,
+   "unit_breakdown": {
+    "headings": 31,
+    "table_rows": 46,
+    "list_items": 23,
+    "numbers": 457,
+    "checkboxes": 0,
+    "units": 557
+   }
+  },
+  "100-物理AI产品与领域/040-产品调研/散热市场产品调研/散热调研-作业设计与汇报骨架（2026-10-28）.md": {
+   "path": "100-物理AI产品与领域/040-产品调研/散热市场产品调研/散热调研-作业设计与汇报骨架（2026-10-28）.md",
+   "basename": "散热调研-作业设计与汇报骨架（2026-10-28）",
+   "archive": false,
+   "fm": {
+    "title": "散热场景市场调研 · 作业设计与汇报骨架（2026-10-28）",
+    "tags": "[产品调研, 散热, 市场调研, 专家四问, 林总作业, 计划]",
+    "status": "action-required",
+    "updated": "2026-10-28",
+    "version": "2.0",
+    "scope": "只做设计，不做取数；不含任何新查证数据",
+    "related": "[[100-物理AI产品与领域/040-产品调研/散热市场产品调研/散热市场调研作业方案-专家四问与改写提问]]"
+   },
+   "has_fm": true,
+   "h1": "散热场景市场调研 · 作业设计与汇报骨架",
+   "h1_count": 1,
+   "chars": 10175,
+   "cjk": 5543,
+   "units": 429,
+   "density": 42.2,
+   "unit_breakdown": {
+    "headings": 29,
+    "table_rows": 73,
+    "list_items": 35,
+    "numbers": 292,
+    "checkboxes": 0,
+    "units": 429
+   }
+  },
+  "100-物理AI产品与领域/040-产品调研/散热市场产品调研/散热领域用户研究报告-专家四问与执行方案（2026-10-28）.md": {
+   "path": "100-物理AI产品与领域/040-产品调研/散热市场产品调研/散热领域用户研究报告-专家四问与执行方案（2026-10-28）.md",
+   "basename": "散热领域用户研究报告-专家四问与执行方案（2026-10-28）",
+   "archive": false,
+   "fm": {
+    "title": "散热领域用户研究报告：专家四问、证据审查与执行方案",
+    "date": "2026-10-28",
+    "tags": "[散热, 用户研究, B2B, FEMAI, 证据核验, 研究方案]",
+    "status": "桌面研究完成，客户研究与工程验证待执行",
+    "scope": "企业散热结构设计、仿真与优化工作流"
+   },
+   "has_fm": true,
+   "h1": "散热领域用户研究报告",
+   "h1_count": 1,
+   "chars": 12321,
+   "cjk": 8674,
+   "units": 251,
+   "density": 20.4,
+   "unit_breakdown": {
+    "headings": 29,
+    "table_rows": 61,
+    "list_items": 56,
+    "numbers": 105,
+    "checkboxes": 20,
+    "units": 251
+   }
+  },
+  "100-物理AI产品与领域/040-产品调研/散热市场产品调研/散热领域研究-高级IR作业标准（v4-投资研究视角）.md": {
+   "path": "100-物理AI产品与领域/040-产品调研/散热市场产品调研/散热领域研究-高级IR作业标准（v4-投资研究视角）.md",
+   "basename": "散热领域研究-高级IR作业标准（v4-投资研究视角）",
+   "archive": false,
+   "fm": {
+    "title": "散热/热管理领域 · 高级 IR 作业标准（v4）",
+    "tags": "[产品调研, 散热, 热管理, 行业研究, IR, 投资研究, 专家四问, 标的池, 估值锚]",
+    "status": "action-required",
+    "updated": "2026-10-28",
+    "version": "4.0",
+    "scope": "IR（战略/投资部）视角的领域研究作业标准；含 2026-10-28 本轮一手核实结果",
+    "supersedes": "[[100-物理AI产品与领域/040-产品调研/散热市场产品调研/散热市场调研-专家作业标准（v3-深度版）]]",
+    "related": "[[100-物理AI产品与领域/040-产品调研/散热市场产品调研/散热市场调研作业方案-专家四问与改写提问]]"
+   },
+   "has_fm": true,
+   "h1": "散热/热管理领域 · 高级 IR 作业标准（v4）",
+   "h1_count": 1,
+   "chars": 26416,
+   "cjk": 13167,
+   "units": 1282,
+   "density": 48.5,
+   "unit_breakdown": {
+    "headings": 45,
+    "table_rows": 98,
+    "list_items": 57,
+    "numbers": 1082,
+    "checkboxes": 0,
+    "units": 1282
+   }
+  },
+  "100-物理AI产品与领域/040-产品调研/散热市场产品调研/散热领域调研-专家作业标准（v4-投资视角）.md": {
+   "path": "100-物理AI产品与领域/040-产品调研/散热市场产品调研/散热领域调研-专家作业标准（v4-投资视角）.md",
+   "basename": "散热领域调研-专家作业标准（v4-投资视角）",
+   "archive": false,
+   "fm": {
+    "title": "散热（热管理）领域调研 · 专家作业标准 v4（投资视角 · 取证版）",
+    "tags": "[散热, 热管理, 液冷, 专家四问, 投资研究, 尽职调查, 2026]",
+    "status": "action-required",
+    "updated": "2026-10-28",
+    "version": "4.0",
+    "scope": "前提校正 + 专家动作 + 一手素材 + 方法工具 + 独立验证 + 改写题目；含 14 条已核验事实",
+    "supersedes": "[[100-物理AI产品与领域/040-产品调研/散热市场产品调研/散热市场调研-专家作业标准（v3-深度版）]]（仅在\"四问\"部分；v3 的 24 项流程动作仍然有效）"
+   },
+   "has_fm": true,
+   "h1": "散热（热管理）领域调研 · 专家作业标准 v4",
+   "h1_count": 1,
+   "chars": 17985,
+   "cjk": 8975,
+   "units": 696,
+   "density": 38.7,
+   "unit_breakdown": {
+    "headings": 45,
+    "table_rows": 140,
+    "list_items": 58,
+    "numbers": 453,
+    "checkboxes": 0,
+    "units": 696
+   }
+  },
+  "100-物理AI产品与领域/040-产品调研/散热市场产品调研/散热调研CEO汇报/_工程/DESIGN.md": {
+   "path": "100-物理AI产品与领域/040-产品调研/散热市场产品调研/散热调研CEO汇报/_工程/DESIGN.md",
+   "basename": "DESIGN",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "DESIGN.md — 散热调研 CEO 汇报（35 分钟高密度版）",
+   "h1_count": 1,
+   "chars": 3685,
+   "cjk": 1541,
+   "units": 280,
+   "density": 76.0,
+   "unit_breakdown": {
+    "headings": 11,
+    "table_rows": 50,
+    "list_items": 15,
+    "numbers": 204,
+    "checkboxes": 0,
+    "units": 280
+   }
+  },
+  "100-物理AI产品与领域/040-产品调研/散热市场产品调研/数据与证据/产业集群与企业底数-2026-11.md": {
+   "path": "100-物理AI产品与领域/040-产品调研/散热市场产品调研/数据与证据/产业集群与企业底数-2026-11.md",
+   "basename": "产业集群与企业底数-2026-11",
+   "archive": false,
+   "fm": {
+    "title": "散热产业集群与企业底数（长三角 · 珠三角）",
+    "tags": "[040-产品调研]",
+    "status": "active",
+    "updated": "2026-11-02",
+    "version": "1.0",
+    "evidence_level": "混合"
+   },
+   "has_fm": true,
+   "h1": "散热产业集群与企业底数（长三角 · 珠三角）",
+   "h1_count": 1,
+   "chars": 4507,
+   "cjk": 1792,
+   "units": 311,
+   "density": 69.0,
+   "unit_breakdown": {
+    "headings": 12,
+    "table_rows": 16,
+    "list_items": 31,
+    "numbers": 252,
+    "checkboxes": 0,
+    "units": 311
+   }
+  },
+  "100-物理AI产品与领域/040-产品调研/散热市场产品调研/数据与证据/外部数据补充-2026-11-02.md": {
+   "path": "100-物理AI产品与领域/040-产品调研/散热市场产品调研/数据与证据/外部数据补充-2026-11-02.md",
+   "basename": "外部数据补充-2026-11-02",
+   "archive": false,
+   "fm": {
+    "title": "外部数据补充（2026-11-02）",
+    "tags": "[040-产品调研]",
+    "status": "active",
+    "updated": "2026-11-02",
+    "version": "1.0",
+    "evidence_level": "混合"
+   },
+   "has_fm": true,
+   "h1": "外部数据补充（2026-11-02）",
+   "h1_count": 1,
+   "chars": 13847,
+   "cjk": 6419,
+   "units": 706,
+   "density": 51.0,
+   "unit_breakdown": {
+    "headings": 20,
+    "table_rows": 0,
+    "list_items": 106,
+    "numbers": 580,
+    "checkboxes": 0,
+    "units": 706
+   }
+  },
+  "100-物理AI产品与领域/050-用户与需求/产品商业调研方法论.md": {
+   "path": "100-物理AI产品与领域/050-用户与需求/产品商业调研方法论.md",
+   "basename": "产品商业调研方法论",
+   "archive": false,
+   "fm": {
+    "title": "产品商业调研方法论",
+    "tags": "[市场调研, 需求验证, ICP, 定价, TAM-SAM-SOM, WTP]",
+    "status": "active",
+    "updated": "2026-10-27",
+    "version": "5.0"
+   },
+   "has_fm": true,
+   "h1": "产品商业调研方法论（工业软件 / CAE 版）",
+   "h1_count": 9,
+   "chars": 36387,
+   "cjk": 20389,
+   "units": 1222,
+   "density": 33.6,
+   "unit_breakdown": {
+    "headings": 86,
+    "table_rows": 189,
+    "list_items": 19,
+    "numbers": 928,
+    "checkboxes": 0,
+    "units": 1222
+   }
+  },
+  "100-物理AI产品与领域/050-用户与需求/用户维度档案.md": {
+   "path": "100-物理AI产品与领域/050-用户与需求/用户维度档案.md",
+   "basename": "用户维度档案",
+   "archive": false,
+   "fm": {
+    "title": "用户维度档案",
+    "tags": "[用户, 需求, 采纳障碍, 决策链, 信任机制, 用户原话]",
+    "status": "active",
+    "updated": "2026-10-26",
+    "version": "4.0"
+   },
+   "has_fm": true,
+   "h1": "用户维度档案",
+   "h1_count": 1,
+   "chars": 13411,
+   "cjk": 7706,
+   "units": 449,
+   "density": 33.5,
+   "unit_breakdown": {
+    "headings": 33,
+    "table_rows": 82,
+    "list_items": 7,
+    "numbers": 327,
+    "checkboxes": 0,
+    "units": 449
+   }
+  },
+  "100-物理AI产品与领域/090-历史归档/2026-10-27-经营版v6/000-专家作业标准-四问.md": {
+   "path": "100-物理AI产品与领域/090-历史归档/2026-10-27-经营版v6/000-专家作业标准-四问.md",
+   "basename": "000-专家作业标准-四问",
+   "archive": false,
+   "fm": {
+    "title": "专家作业标准：CEO/CTO 经营版（九维）",
+    "tags": "[方法论, 专家作业标准, 元技能, CEO, CTO, 物理AI, 融资BP, 技术决策]",
+    "status": "active",
+    "updated": "2026-10-27",
+    "version": "6.0",
+    "perspective": "以清航飞迈 CEO / CTO 身份经营本公司"
+   },
+   "has_fm": true,
+   "h1": "专家作业标准：CEO/CTO 经营版（九维）",
+   "h1_count": 6,
+   "chars": 13519,
+   "cjk": 6092,
+   "units": 406,
+   "density": 30.0,
+   "unit_breakdown": {
+    "headings": 28,
+    "table_rows": 80,
+    "list_items": 6,
+    "numbers": 292,
+    "checkboxes": 0,
+    "units": 406
+   }
+  },
+  "100-物理AI产品与领域/090-历史归档/2026-10-27-经营版v6/000-多维交叉分析.md": {
+   "path": "100-物理AI产品与领域/090-历史归档/2026-10-27-经营版v6/000-多维交叉分析.md",
+   "basename": "000-多维交叉分析",
+   "archive": false,
+   "fm": {
+    "title": "多维交叉分析",
+    "tags": "[多维, 交叉分析, 技术, 用户, 资方, 产品, 表达, 调研, 竞品, 决策, CTO, 事实]",
+    "status": "active",
+    "updated": "2026-10-27",
+    "version": "6.0"
+   },
+   "has_fm": true,
+   "h1": "多维交叉分析：九维",
+   "h1_count": 6,
+   "chars": 11632,
+   "cjk": 6191,
+   "units": 317,
+   "density": 27.3,
+   "unit_breakdown": {
+    "headings": 18,
+    "table_rows": 75,
+    "list_items": 9,
+    "numbers": 215,
+    "checkboxes": 0,
+    "units": 317
+   }
+  },
+  "100-物理AI产品与领域/090-历史归档/2026-10-27-经营版v6/000-改写后的原始问题.md": {
+   "path": "100-物理AI产品与领域/090-历史归档/2026-10-27-经营版v6/000-改写后的原始问题.md",
+   "basename": "000-改写后的原始问题",
+   "archive": false,
+   "fm": {
+    "title": "改写后的原始问题（CEO/CTO 经营版）",
+    "tags": "[方法论, 提示词, 元技能, CEO, CTO, 物理AI, 融资BP]",
+    "status": "active",
+    "updated": "2026-10-27",
+    "version": "6.0"
+   },
+   "has_fm": true,
+   "h1": "改写后的原始问题（CEO/CTO 经营版）",
+   "h1_count": 2,
+   "chars": 6519,
+   "cjk": 4117,
+   "units": 165,
+   "density": 25.3,
+   "unit_breakdown": {
+    "headings": 24,
+    "table_rows": 5,
+    "list_items": 5,
+    "numbers": 131,
+    "checkboxes": 0,
+    "units": 165
+   }
+  },
+  "100-物理AI产品与领域/_archive/2026-11-22-R1-渲染与构建产物/搬迁清单.md": {
+   "path": "100-物理AI产品与领域/_archive/2026-11-22-R1-渲染与构建产物/搬迁清单.md",
+   "basename": "搬迁清单",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "",
+   "h1_count": 0,
+   "chars": 858,
+   "cjk": 28,
+   "units": 4,
+   "density": 4.7,
+   "unit_breakdown": {
+    "headings": 0,
+    "table_rows": 0,
+    "list_items": 0,
+    "numbers": 4,
+    "checkboxes": 0,
+    "units": 4
+   }
+  },
+  "200-FDE交付与客户学习/00-FDE交付总索引.md": {
+   "path": "200-FDE交付与客户学习/00-FDE交付总索引.md",
+   "basename": "00-FDE交付总索引",
+   "archive": false,
+   "fm": {
+    "title": "FDE 交付与客户 · 总索引",
+    "tags": "[MOC, FDE, 交付, 索引]",
+    "status": "active",
+    "updated": "2026-11-22",
+    "version": "2.0",
+    "scope": "200-FDE交付与客户学习 全库入口；含目录规范、术语表、阅读路径"
+   },
+   "has_fm": true,
+   "h1": "FDE 交付与客户 · 总索引",
+   "h1_count": 1,
+   "chars": 1723,
+   "cjk": 984,
+   "units": 61,
+   "density": 35.4,
+   "unit_breakdown": {
+    "headings": 7,
+    "table_rows": 19,
+    "list_items": 8,
+    "numbers": 27,
+    "checkboxes": 0,
+    "units": 61
+   }
+  },
+  "200-FDE交付与客户学习/010-交付方法论/01-参数化与批量工况驱动.md": {
+   "path": "200-FDE交付与客户学习/010-交付方法论/01-参数化与批量工况驱动.md",
+   "basename": "01-参数化与批量工况驱动",
+   "archive": false,
+   "fm": {
+    "title": "01-参数化与批量工况驱动",
+    "tags": "[参数化, 数据驱动, 批量工况, 仿真, 可复现]",
+    "status": "active",
+    "updated": "2026-11-22",
+    "version": "2.0",
+    "source": "由 [[090-归档-原始底稿/参数化与数据驱动-原始底稿]] 改写（原为 Python 测试框架课程转写）"
+   },
+   "has_fm": true,
+   "h1": "参数化与批量工况驱动",
+   "h1_count": 1,
+   "chars": 2547,
+   "cjk": 1395,
+   "units": 79,
+   "density": 31.0,
+   "unit_breakdown": {
+    "headings": 12,
+    "table_rows": 23,
+    "list_items": 12,
+    "numbers": 32,
+    "checkboxes": 4,
+    "units": 79
+   }
+  },
+  "200-FDE交付与客户学习/010-交付方法论/02-持续集成与回归门禁.md": {
+   "path": "200-FDE交付与客户学习/010-交付方法论/02-持续集成与回归门禁.md",
+   "basename": "02-持续集成与回归门禁",
+   "archive": false,
+   "fm": {
+    "title": "02-持续集成与回归门禁",
+    "tags": "[CI, 可复现, 回归, 门禁, 仿真]",
+    "status": "active",
+    "updated": "2026-11-22",
+    "version": "2.0",
+    "source": "由 [[090-归档-原始底稿/持续集成体系-原始底稿]] 改写（原为测试课程转写）"
+   },
+   "has_fm": true,
+   "h1": "持续集成与回归门禁（仿真交付版）",
+   "h1_count": 1,
+   "chars": 2048,
+   "cjk": 1214,
+   "units": 61,
+   "density": 29.8,
+   "unit_breakdown": {
+    "headings": 11,
+    "table_rows": 18,
+    "list_items": 4,
+    "numbers": 28,
+    "checkboxes": 0,
+    "units": 61
+   }
+  },
+  "200-FDE交付与客户学习/010-交付方法论/03-Jenkins回归流水线.md": {
+   "path": "200-FDE交付与客户学习/010-交付方法论/03-Jenkins回归流水线.md",
+   "basename": "03-Jenkins回归流水线",
+   "archive": false,
+   "fm": {
+    "title": "03-Jenkins回归流水线",
+    "tags": "[Jenkins, CI, 流水线, 回归, 节点]",
+    "status": "active",
+    "updated": "2026-11-22",
+    "version": "2.0",
+    "source": "由 [[090-归档-原始底稿/Jenkins-Job管理-原始底稿]] 改写（原为测试课程转写）"
+   },
+   "has_fm": true,
+   "h1": "Jenkins 回归流水线（仿真版）",
+   "h1_count": 5,
+   "chars": 2314,
+   "cjk": 1013,
+   "units": 69,
+   "density": 29.8,
+   "unit_breakdown": {
+    "headings": 15,
+    "table_rows": 15,
+    "list_items": 11,
+    "numbers": 28,
+    "checkboxes": 5,
+    "units": 69
+   }
+  },
+  "200-FDE交付与客户学习/010-交付方法论/04-开源框架改造与二次开发.md": {
+   "path": "200-FDE交付与客户学习/010-交付方法论/04-开源框架改造与二次开发.md",
+   "basename": "04-开源框架改造与二次开发",
+   "archive": false,
+   "fm": {
+    "title": "04-开源框架改造与二次开发",
+    "tags": "[二次开发, 开源, 决策, 许可证, 交付边界]",
+    "status": "active",
+    "updated": "2026-11-22",
+    "version": "2.0",
+    "source": "由 [[090-归档-原始底稿/框架改造与二次开发-原始底稿]] 改写（原为测试框架改造课程转写）"
+   },
+   "has_fm": true,
+   "h1": "开源框架改造与二次开发（决策纪律版）",
+   "h1_count": 1,
+   "chars": 1912,
+   "cjk": 1171,
+   "units": 43,
+   "density": 22.5,
+   "unit_breakdown": {
+    "headings": 11,
+    "table_rows": 9,
+    "list_items": 10,
+    "numbers": 13,
+    "checkboxes": 0,
+    "units": 43
+   }
+  },
+  "200-FDE交付与客户学习/010-交付方法论/05-质量体系对标-四厂.md": {
+   "path": "200-FDE交付与客户学习/010-交付方法论/05-质量体系对标-四厂.md",
+   "basename": "05-质量体系对标-四厂",
+   "archive": false,
+   "fm": {
+    "title": "05-质量体系对标-四厂",
+    "tags": "[质量体系, 对标, Google, 阿里, 腾讯, 头条, 组织]",
+    "status": "active",
+    "updated": "2026-11-22",
+    "version": "1.0",
+    "source": "合并改写自 [[090-归档-原始底稿/质量体系-Google-原始底稿]]、[[090-归档-原始底稿/质量体系-阿里-原始底稿]]、[[090-归档-原始底稿/质量体系-腾讯-原始底稿]]、[[090-归档-原始底稿/质量体系-头条-原始底稿]]"
+   },
+   "has_fm": true,
+   "h1": "质量体系对标：Google / 阿里 / 腾讯 / 头条",
+   "h1_count": 1,
+   "chars": 2326,
+   "cjk": 1208,
+   "units": 90,
+   "density": 38.7,
+   "unit_breakdown": {
+    "headings": 11,
+    "table_rows": 18,
+    "list_items": 3,
+    "numbers": 58,
+    "checkboxes": 0,
+    "units": 90
+   }
+  },
+  "200-FDE交付与客户学习/010-交付方法论/06-自动化框架四层分层规范.md": {
+   "path": "200-FDE交付与客户学习/010-交付方法论/06-自动化框架四层分层规范.md",
+   "basename": "06-自动化框架四层分层规范",
+   "archive": false,
+   "fm": {
+    "title": "06-自动化框架四层分层规范",
+    "tags": "[架构, 分层, 框架, 仿真, 目录规范]",
+    "status": "active",
+    "updated": "2026-11-22",
+    "version": "1.0",
+    "source": "由 [[090-归档-原始底稿/自动化框架分层规范-历史版-原始底稿]] 改写（原为 UI 自动化四层）"
+   },
+   "has_fm": true,
+   "h1": "自动化框架四层分层规范（仿真版）",
+   "h1_count": 1,
+   "chars": 1741,
+   "cjk": 806,
+   "units": 32,
+   "density": 18.4,
+   "unit_breakdown": {
+    "headings": 8,
+    "table_rows": 10,
+    "list_items": 6,
+    "numbers": 8,
+    "checkboxes": 0,
+    "units": 32
+   }
+  },
+  "200-FDE交付与客户学习/010-交付方法论/09-交付物验收评分细则.md": {
+   "path": "200-FDE交付与客户学习/010-交付方法论/09-交付物验收评分细则.md",
+   "basename": "09-交付物验收评分细则",
+   "archive": false,
+   "fm": {
+    "title": "09-交付物验收评分细则",
+    "tags": "[交付, 验收, 评分, 判据]",
+    "status": "active",
+    "updated": "2026-11-22",
+    "version": "1.0",
+    "source": "由 [[090-归档-原始底稿/交付物验收清单-历史版-原始底稿]] 改写（原为电商测试答辩标准，实算 97 分）"
+   },
+   "has_fm": true,
+   "h1": "交付物验收评分细则（仿真业务版）",
+   "h1_count": 1,
+   "chars": 1528,
+   "cjk": 769,
+   "units": 120,
+   "density": 78.5,
+   "unit_breakdown": {
+    "headings": 6,
+    "table_rows": 18,
+    "list_items": 3,
+    "numbers": 93,
+    "checkboxes": 0,
+    "units": 120
+   }
+  },
+  "200-FDE交付与客户学习/010-交付方法论/交付方法论索引.md": {
+   "path": "200-FDE交付与客户学习/010-交付方法论/交付方法论索引.md",
+   "basename": "交付方法论索引",
+   "archive": false,
+   "fm": {
+    "title": "交付方法论索引",
+    "tags": "[MOC, FDE, 交付, 方法论]",
+    "status": "active",
+    "updated": "2026-11-22",
+    "version": "2.0",
+    "scope": "010-交付方法论 的导航与选型表"
+   },
+   "has_fm": true,
+   "h1": "交付方法论索引",
+   "h1_count": 1,
+   "chars": 1421,
+   "cjk": 893,
+   "units": 44,
+   "density": 31.0,
+   "unit_breakdown": {
+    "headings": 8,
+    "table_rows": 10,
+    "list_items": 5,
+    "numbers": 21,
+    "checkboxes": 0,
+    "units": 44
+   }
+  },
+  "200-FDE交付与客户学习/010-交付方法论/交付验收与报告规范.md": {
+   "path": "200-FDE交付与客户学习/010-交付方法论/交付验收与报告规范.md",
+   "basename": "交付验收与报告规范",
+   "archive": false,
+   "fm": {
+    "title": "交付验收与报告规范",
+    "tags": "[交付, 验收, 报告, 追溯, 签署, 证据包]",
+    "status": "active",
+    "updated": "2026-11-22",
+    "version": "2.0",
+    "scope": "所有对外交付的仿真/优化结果；含证据包、报告 14 章、评分、签署链、包装"
+   },
+   "has_fm": true,
+   "h1": "交付验收与报告规范",
+   "h1_count": 1,
+   "chars": 3983,
+   "cjk": 2290,
+   "units": 174,
+   "density": 43.7,
+   "unit_breakdown": {
+    "headings": 17,
+    "table_rows": 29,
+    "list_items": 26,
+    "numbers": 102,
+    "checkboxes": 10,
+    "units": 174
+   }
+  },
+  "200-FDE交付与客户学习/020-客户档案/README.md": {
+   "path": "200-FDE交付与客户学习/020-客户档案/README.md",
+   "basename": "README",
+   "archive": false,
+   "fm": {
+    "title": "客户档案",
+    "tags": "[MOC, 客户]",
+    "status": "active",
+    "updated": "2026-10-26"
+   },
+   "has_fm": true,
+   "h1": "客户档案",
+   "h1_count": 1,
+   "chars": 497,
+   "cjk": 280,
+   "units": 28,
+   "density": 56.3,
+   "unit_breakdown": {
+    "headings": 5,
+    "table_rows": 3,
+    "list_items": 11,
+    "numbers": 9,
+    "checkboxes": 0,
+    "units": 28
+   }
+  },
+  "200-FDE交付与客户学习/030-会议与复盘/2026-11-02-超集信息AMAX-拜访纪要.md": {
+   "path": "200-FDE交付与客户学习/030-会议与复盘/2026-11-02-超集信息AMAX-拜访纪要.md",
+   "basename": "2026-11-02-超集信息AMAX-拜访纪要",
+   "archive": false,
+   "fm": {
+    "title": "2026-11-02 超集信息（AMAX）拜访纪要 · 提取与研判",
+    "tags": "[客户拜访, AMAX, 超集信息, GPU服务器, 液冷, 散热, 渠道合作, 2026Q4]",
+    "status": "active",
+    "updated": "2026-11-02",
+    "source": "现场录音转写（ASR，未逐字校对）+《超集信息智算解决方案》PDF（50 页，图片版）",
+    "confidence": "🟡 仅访谈口述；数字需二次核（按库内口径纪律，不得称\"已核验\"）",
+    "party": "超集信息 / AMAX（苏州，美资）"
+   },
+   "has_fm": true,
+   "h1": "超集信息（AMAX）拜访纪要 · 提取与研判",
+   "h1_count": 1,
+   "chars": 4766,
+   "cjk": 2721,
+   "units": 238,
+   "density": 49.9,
+   "unit_breakdown": {
+    "headings": 11,
+    "table_rows": 26,
+    "list_items": 35,
+    "numbers": 166,
+    "checkboxes": 0,
+    "units": 238
+   }
+  },
+  "200-FDE交付与客户学习/030-会议与复盘/README.md": {
+   "path": "200-FDE交付与客户学习/030-会议与复盘/README.md",
+   "basename": "README",
+   "archive": false,
+   "fm": {
+    "title": "会议与复盘",
+    "tags": "[MOC, 会议, 复盘]",
+    "status": "active",
+    "updated": "2026-10-26"
+   },
+   "has_fm": true,
+   "h1": "会议与复盘",
+   "h1_count": 1,
+   "chars": 699,
+   "cjk": 356,
+   "units": 32,
+   "density": 45.8,
+   "unit_breakdown": {
+    "headings": 6,
+    "table_rows": 0,
+    "list_items": 9,
+    "numbers": 17,
+    "checkboxes": 0,
+    "units": 32
+   }
+  },
+  "200-FDE交付与客户学习/090-归档-原始底稿/Jenkins-Job管理-原始底稿.md": {
+   "path": "200-FDE交付与客户学习/090-归档-原始底稿/Jenkins-Job管理-原始底稿.md",
+   "basename": "Jenkins-Job管理-原始底稿",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "精选评论`r`n`r`n",
+   "h1_count": 0,
+   "chars": 3453,
+   "cjk": 2004,
+   "units": 17,
+   "density": 4.9,
+   "unit_breakdown": {
+    "headings": 1,
+    "table_rows": 0,
+    "list_items": 5,
+    "numbers": 11,
+    "checkboxes": 0,
+    "units": 17
+   }
+  },
+  "200-FDE交付与客户学习/090-归档-原始底稿/交付物验收清单-历史版-原始底稿.md": {
+   "path": "200-FDE交付与客户学习/090-归档-原始底稿/交付物验收清单-历史版-原始底稿.md",
+   "basename": "交付物验收清单-历史版-原始底稿",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "",
+   "h1_count": 0,
+   "chars": 1159,
+   "cjk": 765,
+   "units": 71,
+   "density": 61.3,
+   "unit_breakdown": {
+    "headings": 0,
+    "table_rows": 35,
+    "list_items": 0,
+    "numbers": 36,
+    "checkboxes": 0,
+    "units": 71
+   }
+  },
+  "200-FDE交付与客户学习/090-归档-原始底稿/参数化与数据驱动-原始底稿.md": {
+   "path": "200-FDE交付与客户学习/090-归档-原始底稿/参数化与数据驱动-原始底稿.md",
+   "basename": "参数化与数据驱动-原始底稿",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "精选评论`r`n`r`n",
+   "h1_count": 0,
+   "chars": 6771,
+   "cjk": 4292,
+   "units": 37,
+   "density": 5.5,
+   "unit_breakdown": {
+    "headings": 1,
+    "table_rows": 0,
+    "list_items": 16,
+    "numbers": 20,
+    "checkboxes": 0,
+    "units": 37
+   }
+  },
+  "200-FDE交付与客户学习/090-归档-原始底稿/持续集成体系-原始底稿.md": {
+   "path": "200-FDE交付与客户学习/090-归档-原始底稿/持续集成体系-原始底稿.md",
+   "basename": "持续集成体系-原始底稿",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "精选评论`r`n`r`n",
+   "h1_count": 0,
+   "chars": 2397,
+   "cjk": 1244,
+   "units": 19,
+   "density": 7.9,
+   "unit_breakdown": {
+    "headings": 1,
+    "table_rows": 0,
+    "list_items": 0,
+    "numbers": 18,
+    "checkboxes": 0,
+    "units": 19
+   }
+  },
+  "200-FDE交付与客户学习/090-归档-原始底稿/框架改造与二次开发-原始底稿.md": {
+   "path": "200-FDE交付与客户学习/090-归档-原始底稿/框架改造与二次开发-原始底稿.md",
+   "basename": "框架改造与二次开发-原始底稿",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "精选评论`r`n`r`n",
+   "h1_count": 0,
+   "chars": 2597,
+   "cjk": 1562,
+   "units": 19,
+   "density": 7.3,
+   "unit_breakdown": {
+    "headings": 1,
+    "table_rows": 0,
+    "list_items": 13,
+    "numbers": 5,
+    "checkboxes": 0,
+    "units": 19
+   }
+  },
+  "200-FDE交付与客户学习/090-归档-原始底稿/自动化框架分层规范-历史版-原始底稿.md": {
+   "path": "200-FDE交付与客户学习/090-归档-原始底稿/自动化框架分层规范-历史版-原始底稿.md",
+   "basename": "自动化框架分层规范-历史版-原始底稿",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "**自动化测试框架**",
+   "h1_count": 0,
+   "chars": 804,
+   "cjk": 504,
+   "units": 11,
+   "density": 13.7,
+   "unit_breakdown": {
+    "headings": 6,
+    "table_rows": 0,
+    "list_items": 0,
+    "numbers": 5,
+    "checkboxes": 0,
+    "units": 11
+   }
+  },
+  "200-FDE交付与客户学习/090-归档-原始底稿/质量体系-Google-原始底稿.md": {
+   "path": "200-FDE交付与客户学习/090-归档-原始底稿/质量体系-Google-原始底稿.md",
+   "basename": "质量体系-Google-原始底稿",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "精选评论`r`n`r`n",
+   "h1_count": 0,
+   "chars": 1492,
+   "cjk": 913,
+   "units": 16,
+   "density": 10.7,
+   "unit_breakdown": {
+    "headings": 1,
+    "table_rows": 0,
+    "list_items": 7,
+    "numbers": 8,
+    "checkboxes": 0,
+    "units": 16
+   }
+  },
+  "200-FDE交付与客户学习/090-归档-原始底稿/质量体系-头条-原始底稿.md": {
+   "path": "200-FDE交付与客户学习/090-归档-原始底稿/质量体系-头条-原始底稿.md",
+   "basename": "质量体系-头条-原始底稿",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "精选评论`r`n`r`n",
+   "h1_count": 0,
+   "chars": 1533,
+   "cjk": 966,
+   "units": 33,
+   "density": 21.5,
+   "unit_breakdown": {
+    "headings": 1,
+    "table_rows": 0,
+    "list_items": 0,
+    "numbers": 32,
+    "checkboxes": 0,
+    "units": 33
+   }
+  },
+  "200-FDE交付与客户学习/090-归档-原始底稿/质量体系-腾讯-原始底稿.md": {
+   "path": "200-FDE交付与客户学习/090-归档-原始底稿/质量体系-腾讯-原始底稿.md",
+   "basename": "质量体系-腾讯-原始底稿",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "精选评论`r`n`r`n",
+   "h1_count": 0,
+   "chars": 1631,
+   "cjk": 850,
+   "units": 13,
+   "density": 8.0,
+   "unit_breakdown": {
+    "headings": 1,
+    "table_rows": 0,
+    "list_items": 0,
+    "numbers": 12,
+    "checkboxes": 0,
+    "units": 13
+   }
+  },
+  "200-FDE交付与客户学习/090-归档-原始底稿/质量体系-阿里-原始底稿.md": {
+   "path": "200-FDE交付与客户学习/090-归档-原始底稿/质量体系-阿里-原始底稿.md",
+   "basename": "质量体系-阿里-原始底稿",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "精选评论`r`n`r`n",
+   "h1_count": 0,
+   "chars": 2186,
+   "cjk": 1588,
+   "units": 8,
+   "density": 3.7,
+   "unit_breakdown": {
+    "headings": 1,
+    "table_rows": 0,
+    "list_items": 3,
+    "numbers": 4,
+    "checkboxes": 0,
+    "units": 8
+   }
+  },
+  "210-销售能力学习/000-索引-销售能力学习.md": {
+   "path": "210-销售能力学习/000-索引-销售能力学习.md",
+   "basename": "000-索引-销售能力学习",
+   "archive": false,
+   "fm": {
+    "title": "销售能力学习库 · 索引（MOC）",
+    "tags": "[MOC, 销售, toB, 索引, 规范]",
+    "status": "active",
+    "updated": "2026-11-22",
+    "version": "2.0",
+    "owner": "销售负责人",
+    "audience": "销售 / 售前 / 产品转销售 / 带教经理",
+    "scope": "210-销售能力学习 全库"
+   },
+   "has_fm": true,
+   "h1": "销售能力学习库 · 索引",
+   "h1_count": 1,
+   "chars": 6595,
+   "cjk": 3011,
+   "units": 416,
+   "density": 63.1,
+   "unit_breakdown": {
+    "headings": 17,
+    "table_rows": 42,
+    "list_items": 41,
+    "numbers": 316,
+    "checkboxes": 18,
+    "units": 416
+   }
+  },
+  "210-销售能力学习/010-销售方法论/010-销售的本质-toB职业规划.md": {
+   "path": "210-销售能力学习/010-销售方法论/010-销售的本质-toB职业规划.md",
+   "basename": "010-销售的本质-toB职业规划",
+   "archive": false,
+   "fm": {
+    "title": "销售的本质（toB · 职业规划版）",
+    "tags": "[销售, toB, 职业规划, 方法论, 决策]",
+    "status": "active",
+    "updated": "2026-11-22",
+    "version": "2.0",
+    "audience": "高学历、零销售经验、转岗 toB 销售",
+    "upstream": "无（本库认知底座）",
+    "downstream": "[[020-大厂ToB销售-岗位流程与学习地图]]、[[030-10天销冠训练营-课程表与教案]]、[[040-ToB销售实战案例集]]、[[050-销售总监高难度面试题库-260题]]"
+   },
+   "has_fm": true,
+   "h1": "销售的本质（toB · 职业规划版）",
+   "h1_count": 1,
+   "chars": 9045,
+   "cjk": 6174,
+   "units": 220,
+   "density": 24.3,
+   "unit_breakdown": {
+    "headings": 28,
+    "table_rows": 24,
+    "list_items": 37,
+    "numbers": 131,
+    "checkboxes": 0,
+    "units": 220
+   }
+  },
+  "210-销售能力学习/010-销售方法论/020-大厂ToB销售-岗位流程与学习地图.md": {
+   "path": "210-销售能力学习/010-销售方法论/020-大厂ToB销售-岗位流程与学习地图.md",
+   "basename": "020-大厂ToB销售-岗位流程与学习地图",
+   "archive": false,
+   "fm": {
+    "title": "大厂 toB 销售：岗位图谱 · 准入要求 · 流程节点 · 学习映射",
+    "tags": "[销售, toB, 大厂, 岗位, 流程, 学习路径]",
+    "status": "active",
+    "updated": "2026-11-22",
+    "version": "2.0",
+    "audience": "想进大厂做 toB 销售 / 已在岗要补能力",
+    "upstream": "[[010-销售的本质-toB职业规划]]",
+    "downstream": "[[030-10天销冠训练营-课程表与教案]]、[[060-大厂ToB销售总监-八周实战路线]]"
+   },
+   "has_fm": true,
+   "h1": "大厂 toB 销售：岗位 · 要求 · 流程 · 学什么",
+   "h1_count": 1,
+   "chars": 7633,
+   "cjk": 4694,
+   "units": 236,
+   "density": 30.9,
+   "unit_breakdown": {
+    "headings": 27,
+    "table_rows": 61,
+    "list_items": 10,
+    "numbers": 138,
+    "checkboxes": 0,
+    "units": 236
+   }
+  },
+  "210-销售能力学习/020-训练体系/030-10天销冠训练营-课程表与教案.md": {
+   "path": "210-销售能力学习/020-训练体系/030-10天销冠训练营-课程表与教案.md",
+   "basename": "030-10天销冠训练营-课程表与教案",
+   "archive": false,
+   "fm": {
+    "title": "10 天销冠训练营 · 课程表与教案（FEMAI 版）",
+    "tags": "[销售, 培训, 课程设计, FEMAI, 高学历]",
+    "status": "active",
+    "updated": "2026-11-22",
+    "version": "2.0",
+    "audience": "清航飞迈销售 / 售前 / 产品转销售（硕博为主）",
+    "upstream": "[[010-销售的本质-toB职业规划]]、[[020-大厂ToB销售-岗位流程与学习地图]]、[[080-FEMAI客户版演讲稿]]",
+    "downstream": "[[040-ToB销售实战案例集]]、[[060-大厂ToB销售总监-八周实战路线]]"
+   },
+   "has_fm": true,
+   "h1": "10 天销冠训练营 · 课程表与教案",
+   "h1_count": 1,
+   "chars": 11930,
+   "cjk": 7334,
+   "units": 731,
+   "density": 61.3,
+   "unit_breakdown": {
+    "headings": 27,
+    "table_rows": 42,
+    "list_items": 127,
+    "numbers": 535,
+    "checkboxes": 17,
+    "units": 731
+   }
+  },
+  "210-销售能力学习/020-训练体系/040-ToB销售实战案例集.md": {
+   "path": "210-销售能力学习/020-训练体系/040-ToB销售实战案例集.md",
+   "basename": "040-ToB销售实战案例集",
+   "archive": false,
+   "fm": {
+    "title": "ToB 销售实战案例集（3 个完整复盘 + 20 个节点短案例）",
+    "tags": "[销售, 案例, 复盘, 训练, toB]",
+    "status": "active",
+    "updated": "2026-11-22",
+    "version": "2.0",
+    "audience": "销售新人 / 转岗者 / 带教经理",
+    "upstream": "[[010-销售的本质-toB职业规划]]、[[030-10天销冠训练营-课程表与教案]]",
+    "downstream": "[[050-销售总监高难度面试题库-260题]]"
+   },
+   "has_fm": true,
+   "h1": "ToB 销售实战案例集",
+   "h1_count": 1,
+   "chars": 8496,
+   "cjk": 5968,
+   "units": 365,
+   "density": 43.0,
+   "unit_breakdown": {
+    "headings": 42,
+    "table_rows": 15,
+    "list_items": 127,
+    "numbers": 181,
+    "checkboxes": 0,
+    "units": 365
+   }
+  },
+  "210-销售能力学习/030-面试与测评/050-销售总监高难度面试题库-260题.md": {
+   "path": "210-销售能力学习/030-面试与测评/050-销售总监高难度面试题库-260题.md",
+   "basename": "050-销售总监高难度面试题库-260题",
+   "archive": false,
+   "fm": {
+    "title": "大厂 ToB 销售总监 · 260 道高难度面试题",
+    "tags": "[销售, 面试, 题库, toB, 总监]",
+    "status": "active",
+    "updated": "2026-11-22",
+    "version": "2.0",
+    "audience": "有多年销售经验、从小公司转向大厂的候选人",
+    "upstream": "[[010-销售的本质-toB职业规划]]、[[020-大厂ToB销售-岗位流程与学习地图]]、[[040-ToB销售实战案例集]]",
+    "downstream": "[[060-大厂ToB销售总监-八周实战路线]]"
+   },
+   "has_fm": true,
+   "h1": "大厂 ToB 销售总监：260 道高难度面试题",
+   "h1_count": 1,
+   "chars": 16442,
+   "cjk": 10247,
+   "units": 624,
+   "density": 38.0,
+   "unit_breakdown": {
+    "headings": 43,
+    "table_rows": 50,
+    "list_items": 264,
+    "numbers": 267,
+    "checkboxes": 0,
+    "units": 624
+   }
+  },
+  "210-销售能力学习/030-面试与测评/060-大厂ToB销售总监-八周实战路线.md": {
+   "path": "210-销售能力学习/030-面试与测评/060-大厂ToB销售总监-八周实战路线.md",
+   "basename": "060-大厂ToB销售总监-八周实战路线",
+   "archive": false,
+   "fm": {
+    "title": "大厂 ToB 销售总监 · 八周实战路线（从项目复盘到独立赢单）",
+    "tags": "[销售, toB, 面试, 八周计划, 复盘, 证据]",
+    "status": "active",
+    "updated": "2026-11-22",
+    "version": "2.0",
+    "audience": "有多年销售经历、缺\"可讲清可验证的个人赢单\"的候选人",
+    "upstream": "[[020-大厂ToB销售-岗位流程与学习地图]]、[[050-销售总监高难度面试题库-260题]]",
+    "downstream": "面试与入职 90 天"
+   },
+   "has_fm": true,
+   "h1": "大厂 ToB 销售总监 · 八周实战路线",
+   "h1_count": 1,
+   "chars": 5238,
+   "cjk": 3598,
+   "units": 163,
+   "density": 31.1,
+   "unit_breakdown": {
+    "headings": 19,
+    "table_rows": 12,
+    "list_items": 42,
+    "numbers": 90,
+    "checkboxes": 0,
+    "units": 163
+   }
+  },
+  "210-销售能力学习/040-话术与素材/080-FEMAI客户版演讲稿.md": {
+   "path": "210-销售能力学习/040-话术与素材/080-FEMAI客户版演讲稿.md",
+   "basename": "080-FEMAI客户版演讲稿",
+   "archive": false,
+   "fm": {
+    "title": "FEMAI 销售演讲稿（客户版）",
+    "tags": "[销售, 演讲稿, FEMAI, 物理AI, 散热]",
+    "status": "active",
+    "updated": "2026-11-22",
+    "version": "2.0",
+    "audience": "销售 / 售前 / 创始人对外讲解",
+    "upstream": "[[090-FEMAI公司介绍-28页底稿]]",
+    "downstream": "[[030-10天销冠训练营-课程表与教案]]、[[040-ToB销售实战案例集]]"
+   },
+   "has_fm": true,
+   "h1": "FEMAI 销售演讲稿（客户版）",
+   "h1_count": 1,
+   "chars": 7635,
+   "cjk": 4809,
+   "units": 325,
+   "density": 42.6,
+   "unit_breakdown": {
+    "headings": 30,
+    "table_rows": 29,
+    "list_items": 43,
+    "numbers": 223,
+    "checkboxes": 0,
+    "units": 325
+   }
+  },
+  "210-销售能力学习/040-话术与素材/090-FEMAI公司介绍-28页底稿.md": {
+   "path": "210-销售能力学习/040-话术与素材/090-FEMAI公司介绍-28页底稿.md",
+   "basename": "090-FEMAI公司介绍-28页底稿",
+   "archive": false,
+   "fm": {
+    "title": "FEMAI 公司介绍 · 28 页底稿（事实卡 + 原文附录）",
+    "tags": "[FEMAI, 公司介绍, 事实源, 销售素材, 物理AI]",
+    "status": "active",
+    "updated": "2026-11-22",
+    "version": "2.0",
+    "source": "FEMAI-公司介绍（10.30).pptx，28 页",
+    "audience": "销售 / 售前 / 市场 / 创始人对外讲解",
+    "downstream": "[[080-FEMAI客户版演讲稿]]、[[030-10天销冠训练营-课程表与教案]]"
+   },
+   "has_fm": true,
+   "h1": "FEMAI 公司介绍 · 28 页底稿",
+   "h1_count": 1,
+   "chars": 9773,
+   "cjk": 6522,
+   "units": 270,
+   "density": 27.6,
+   "unit_breakdown": {
+    "headings": 50,
+    "table_rows": 68,
+    "list_items": 10,
+    "numbers": 142,
+    "checkboxes": 7,
+    "units": 270
+   }
+  },
+  "210-销售能力学习/900-原始归档/10天销冠训练营-课程表与教案-2026-11.md": {
+   "path": "210-销售能力学习/900-原始归档/10天销冠训练营-课程表与教案-2026-11.md",
+   "basename": "10天销冠训练营-课程表与教案-2026-11",
+   "archive": false,
+   "fm": {
+    "title": "10 天销冠训练营 · 课程表与教案（FEMAI 版）",
+    "tags": "[销售, 培训, 课程设计, FEMAI, 高学历]",
+    "status": "active",
+    "updated": "2026-11-17",
+    "version": "1.0",
+    "companion": "[[FEMAI销售演讲稿-客户版-2026-11]]"
+   },
+   "has_fm": true,
+   "h1": "10 天销冠训练营 · 课程表与教案",
+   "h1_count": 1,
+   "chars": 8509,
+   "cjk": 5194,
+   "units": 563,
+   "density": 66.2,
+   "unit_breakdown": {
+    "headings": 20,
+    "table_rows": 29,
+    "list_items": 93,
+    "numbers": 421,
+    "checkboxes": 0,
+    "units": 563
+   }
+  },
+  "210-销售能力学习/900-原始归档/FEMAI销售演讲稿-客户版-2026-11.md": {
+   "path": "210-销售能力学习/900-原始归档/FEMAI销售演讲稿-客户版-2026-11.md",
+   "basename": "FEMAI销售演讲稿-客户版-2026-11",
+   "archive": false,
+   "fm": {
+    "title": "FEMAI 销售演讲稿（客户版）",
+    "tags": "[销售, 演讲稿, FEMAI, 物理AI, 散热]",
+    "status": "active",
+    "updated": "2026-11-17",
+    "version": "1.0",
+    "source": "FEMAI-公司介绍（10.30）28 页",
+    "companion": "[[10天销冠训练营-课程表与教案-2026-11]]"
+   },
+   "has_fm": true,
+   "h1": "FEMAI 销售演讲稿（客户版）",
+   "h1_count": 1,
+   "chars": 4922,
+   "cjk": 3203,
+   "units": 173,
+   "density": 35.1,
+   "unit_breakdown": {
+    "headings": 18,
+    "table_rows": 6,
+    "list_items": 9,
+    "numbers": 140,
+    "checkboxes": 0,
+    "units": 173
+   }
+  },
+  "210-销售能力学习/900-原始归档/ToB销售实战案例集.md": {
+   "path": "210-销售能力学习/900-原始归档/ToB销售实战案例集.md",
+   "basename": "ToB销售实战案例集",
+   "archive": false,
+   "fm": {},
+   "has_fm": false,
+   "h1": "ToB 销售实战案例集：3 个完整复盘与 20 个短案例",
+   "h1_count": 1,
+   "chars": 5622,
+   "cjk": 4281,
+   "units": 207,
+   "density": 36.8,
+   "unit_breakdown": {
+    "headings": 26,
+    "table_rows": 5,
+    "list_items": 80,
+    "numbers": 96,
+    "checkboxes": 0,
+    "units": 207
+   }
+  },
+  "210-销售能力学习/900-原始归档/大厂toB销售-岗位流程与学习地图.md": {
+   "path": "210-销售能力学习/900-原始归档/大厂toB销售-岗位流程与学习地图.md",
+   "basename": "大厂toB销售-岗位流程与学习地图",
+   "archive": false,
+   "fm": {
+    "title": "大厂 toB 销售：岗位图谱 · 准入要求 · 流程节点 · 学习映射",
+    "tags": "[销售, toB, 大厂, 岗位, 流程, 学习路径]",
+    "status": "active",
+    "updated": "2026-11-13",
+    "version": "1.0",
+    "companion": "[[销售的本质-toB职业规划版]]"
+   },
+   "has_fm": true,
+   "h1": "大厂 toB 销售：岗位 · 要求 · 流程 · 学什么",
+   "h1_count": 1,
+   "chars": 5213,
+   "cjk": 3063,
+   "units": 175,
+   "density": 33.6,
+   "unit_breakdown": {
+    "headings": 23,
+    "table_rows": 65,
+    "list_items": 7,
+    "numbers": 80,
+    "checkboxes": 0,
+    "units": 175
+   }
+  },
+  "210-销售能力学习/900-原始归档/大厂ToB销售总监-学习与实战路线.md": {
+   "path": "210-销售能力学习/900-原始归档/大厂ToB销售总监-学习与实战路线.md",
+   "basename": "大厂ToB销售总监-学习与实战路线",
+   "archive": false,
+   "fm": {},
+   "has_fm": false,
+   "h1": "大厂 ToB 销售备战路线：从参与项目到独立赢单，再到带队经营",
+   "h1_count": 1,
+   "chars": 2032,
+   "cjk": 1553,
+   "units": 24,
+   "density": 11.8,
+   "unit_breakdown": {
+    "headings": 5,
+    "table_rows": 4,
+    "list_items": 3,
+    "numbers": 12,
+    "checkboxes": 0,
+    "units": 24
+   }
+  },
+  "210-销售能力学习/900-原始归档/大厂ToB销售总监-高难度面试题库.md": {
+   "path": "210-销售能力学习/900-原始归档/大厂ToB销售总监-高难度面试题库.md",
+   "basename": "大厂ToB销售总监-高难度面试题库",
+   "archive": false,
+   "fm": {},
+   "has_fm": false,
+   "h1": "大厂 ToB 销售总监：260 道高难度面试题",
+   "h1_count": 1,
+   "chars": 11724,
+   "cjk": 7831,
+   "units": 419,
+   "density": 35.7,
+   "unit_breakdown": {
+    "headings": 29,
+    "table_rows": 0,
+    "list_items": 260,
+    "numbers": 130,
+    "checkboxes": 0,
+    "units": 419
+   }
+  },
+  "210-销售能力学习/900-原始归档/销售的本质-toB职业规划版.md": {
+   "path": "210-销售能力学习/900-原始归档/销售的本质-toB职业规划版.md",
+   "basename": "销售的本质-toB职业规划版",
+   "archive": false,
+   "fm": {
+    "title": "销售的本质（toB · 职业规划版）",
+    "tags": "[销售, toB, 职业规划, 方法论, 决策]",
+    "status": "active",
+    "updated": "2026-11-13",
+    "version": "1.0",
+    "audience": "高学历、零销售经验、转岗 toB 销售"
+   },
+   "has_fm": true,
+   "h1": "销售的本质（toB · 职业规划版）",
+   "h1_count": 1,
+   "chars": 3778,
+   "cjk": 2626,
+   "units": 106,
+   "density": 28.1,
+   "unit_breakdown": {
+    "headings": 17,
+    "table_rows": 12,
+    "list_items": 32,
+    "numbers": 45,
+    "checkboxes": 0,
+    "units": 106
+   }
+  },
+  "220-AI工程与智能体学习/00-Agent知识体系索引.md": {
+   "path": "220-AI工程与智能体学习/00-Agent知识体系索引.md",
+   "basename": "00-Agent知识体系索引",
+   "archive": false,
+   "fm": {
+    "title": "AI 工程索引",
+    "tags": "[MOC, AI工程]",
+    "status": "active",
+    "updated": "2026-10-26"
+   },
+   "has_fm": true,
+   "h1": "AI 工程索引",
+   "h1_count": 1,
+   "chars": 2929,
+   "cjk": 1187,
+   "units": 134,
+   "density": 45.7,
+   "unit_breakdown": {
+    "headings": 7,
+    "table_rows": 20,
+    "list_items": 10,
+    "numbers": 97,
+    "checkboxes": 5,
+    "units": 134
+   }
+  },
+  "220-AI工程与智能体学习/010-基础理论/LLM原理与局限性.md": {
+   "path": "220-AI工程与智能体学习/010-基础理论/LLM原理与局限性.md",
+   "basename": "LLM原理与局限性",
+   "archive": false,
+   "fm": {},
+   "has_fm": false,
+   "h1": "LLM 原理与局限性 (Agent 开发视角)",
+   "h1_count": 1,
+   "chars": 631,
+   "cjk": 247,
+   "units": 27,
+   "density": 42.8,
+   "unit_breakdown": {
+    "headings": 4,
+    "table_rows": 0,
+    "list_items": 12,
+    "numbers": 11,
+    "checkboxes": 0,
+    "units": 27
+   }
+  },
+  "220-AI工程与智能体学习/010-基础理论/Prompt-Engineering-Advanced.md": {
+   "path": "220-AI工程与智能体学习/010-基础理论/Prompt-Engineering-Advanced.md",
+   "basename": "Prompt-Engineering-Advanced",
+   "archive": false,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Prompt Engineering 高级技巧",
+   "h1_count": 2,
+   "chars": 1039,
+   "cjk": 266,
+   "units": 32,
+   "density": 30.8,
+   "unit_breakdown": {
+    "headings": 7,
+    "table_rows": 0,
+    "list_items": 9,
+    "numbers": 16,
+    "checkboxes": 0,
+    "units": 32
+   }
+  },
+  "220-AI工程与智能体学习/020-agent学习教程/README.md": {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/README.md",
+   "basename": "README",
+   "archive": false,
+   "fm": {},
+   "has_fm": false,
+   "h1": "100-AI-Agent-工程：1个月（21天）Mini-DeerFlow 课程包",
+   "h1_count": 1,
+   "chars": 765,
+   "cjk": 333,
+   "units": 46,
+   "density": 60.1,
+   "unit_breakdown": {
+    "headings": 4,
+    "table_rows": 0,
+    "list_items": 31,
+    "numbers": 11,
+    "checkboxes": 0,
+    "units": 46
+   }
+  },
+  "220-AI工程与智能体学习/020-agent学习教程/每日/00-每日目录.md": {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/每日/00-每日目录.md",
+   "basename": "00-每日目录",
+   "archive": false,
+   "fm": {},
+   "has_fm": false,
+   "h1": "每日目录（21天）",
+   "h1_count": 1,
+   "chars": 813,
+   "cjk": 281,
+   "units": 27,
+   "density": 33.2,
+   "unit_breakdown": {
+    "headings": 5,
+    "table_rows": 0,
+    "list_items": 21,
+    "numbers": 1,
+    "checkboxes": 0,
+    "units": 27
+   }
+  },
+  "220-AI工程与智能体学习/020-agent学习教程/每日/Day01.md": {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/每日/Day01.md",
+   "basename": "Day01",
+   "archive": false,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Day01（4×45min）：工程化入门 + 最小 API + 课程仓库建立",
+   "h1_count": 1,
+   "chars": 1767,
+   "cjk": 713,
+   "units": 93,
+   "density": 52.6,
+   "unit_breakdown": {
+    "headings": 24,
+    "table_rows": 0,
+    "list_items": 43,
+    "numbers": 26,
+    "checkboxes": 0,
+    "units": 93
+   }
+  },
+  "220-AI工程与智能体学习/020-agent学习教程/每日/Day02.md": {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/每日/Day02.md",
+   "basename": "Day02",
+   "archive": false,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Day02（4×45min）：LLM 调用封装 + Prompt 结构 + 配置管理",
+   "h1_count": 1,
+   "chars": 1468,
+   "cjk": 582,
+   "units": 76,
+   "density": 51.8,
+   "unit_breakdown": {
+    "headings": 20,
+    "table_rows": 0,
+    "list_items": 38,
+    "numbers": 18,
+    "checkboxes": 0,
+    "units": 76
+   }
+  },
+  "220-AI工程与智能体学习/020-agent学习教程/每日/Day03.md": {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/每日/Day03.md",
+   "basename": "Day03",
+   "archive": false,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Day03（4×45min）：LangGraph/状态机思维 + 最小 Lead Agent 跑通",
+   "h1_count": 1,
+   "chars": 1503,
+   "cjk": 516,
+   "units": 74,
+   "density": 49.2,
+   "unit_breakdown": {
+    "headings": 20,
+    "table_rows": 0,
+    "list_items": 35,
+    "numbers": 19,
+    "checkboxes": 0,
+    "units": 74
+   }
+  },
+  "220-AI工程与智能体学习/020-agent学习教程/每日/Day04.md": {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/每日/Day04.md",
+   "basename": "Day04",
+   "archive": false,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Day04（4×45min）：Tool Calling + 工具注册与错误治理",
+   "h1_count": 1,
+   "chars": 1485,
+   "cjk": 603,
+   "units": 77,
+   "density": 51.9,
+   "unit_breakdown": {
+    "headings": 20,
+    "table_rows": 0,
+    "list_items": 35,
+    "numbers": 22,
+    "checkboxes": 0,
+    "units": 77
+   }
+  },
+  "220-AI工程与智能体学习/020-agent学习教程/每日/Day05.md": {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/每日/Day05.md",
+   "basename": "Day05",
+   "archive": false,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Day05（4×45min）：Artifacts 产物系统 + 本地 Sandbox（文件读写边界）",
+   "h1_count": 1,
+   "chars": 1701,
+   "cjk": 570,
+   "units": 76,
+   "density": 44.7,
+   "unit_breakdown": {
+    "headings": 20,
+    "table_rows": 0,
+    "list_items": 38,
+    "numbers": 18,
+    "checkboxes": 0,
+    "units": 76
+   }
+  },
+  "220-AI工程与智能体学习/020-agent学习教程/每日/Day06.md": {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/每日/Day06.md",
+   "basename": "Day06",
+   "archive": false,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Day06（4×45min）：Middleware 链（横切关注点的工程化实现）",
+   "h1_count": 1,
+   "chars": 1383,
+   "cjk": 511,
+   "units": 69,
+   "density": 49.9,
+   "unit_breakdown": {
+    "headings": 20,
+    "table_rows": 0,
+    "list_items": 31,
+    "numbers": 18,
+    "checkboxes": 0,
+    "units": 69
+   }
+  },
+  "220-AI工程与智能体学习/020-agent学习教程/每日/Day07.md": {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/每日/Day07.md",
+   "basename": "Day07",
+   "archive": false,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Day07（4×45min）：线程目录隔离 + 上传注入（Uploads Middleware）",
+   "h1_count": 1,
+   "chars": 1443,
+   "cjk": 510,
+   "units": 70,
+   "density": 48.5,
+   "unit_breakdown": {
+    "headings": 20,
+    "table_rows": 0,
+    "list_items": 33,
+    "numbers": 17,
+    "checkboxes": 0,
+    "units": 70
+   }
+  },
+  "220-AI工程与智能体学习/020-agent学习教程/每日/Day08.md": {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/每日/Day08.md",
+   "basename": "Day08",
+   "archive": false,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Day08（4×45min）：上下文治理（摘要/裁剪/保留策略）",
+   "h1_count": 1,
+   "chars": 1163,
+   "cjk": 504,
+   "units": 69,
+   "density": 59.3,
+   "unit_breakdown": {
+    "headings": 20,
+    "table_rows": 0,
+    "list_items": 31,
+    "numbers": 18,
+    "checkboxes": 0,
+    "units": 69
+   }
+  },
+  "220-AI工程与智能体学习/020-agent学习教程/每日/Day09.md": {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/每日/Day09.md",
+   "basename": "Day09",
+   "archive": false,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Day09（4×45min）：长期记忆（抽取→存储→注入）+ Memory Middleware",
+   "h1_count": 1,
+   "chars": 1306,
+   "cjk": 516,
+   "units": 69,
+   "density": 52.8,
+   "unit_breakdown": {
+    "headings": 20,
+    "table_rows": 0,
+    "list_items": 31,
+    "numbers": 18,
+    "checkboxes": 0,
+    "units": 69
+   }
+  },
+  "220-AI工程与智能体学习/020-agent学习教程/每日/Day10.md": {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/每日/Day10.md",
+   "basename": "Day10",
+   "archive": false,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Day10（4×45min）：网关 API 完整化（threads/history/artifacts/tools）",
+   "h1_count": 1,
+   "chars": 1393,
+   "cjk": 372,
+   "units": 67,
+   "density": 48.1,
+   "unit_breakdown": {
+    "headings": 20,
+    "table_rows": 0,
+    "list_items": 32,
+    "numbers": 15,
+    "checkboxes": 0,
+    "units": 67
+   }
+  },
+  "220-AI工程与智能体学习/020-agent学习教程/每日/Day11.md": {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/每日/Day11.md",
+   "basename": "Day11",
+   "archive": false,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Day11（4×45min）：Subagent 执行器（并发/超时/聚合）",
+   "h1_count": 1,
+   "chars": 1238,
+   "cjk": 488,
+   "units": 72,
+   "density": 58.2,
+   "unit_breakdown": {
+    "headings": 20,
+    "table_rows": 0,
+    "list_items": 32,
+    "numbers": 20,
+    "checkboxes": 0,
+    "units": 72
+   }
+  },
+  "220-AI工程与智能体学习/020-agent学习教程/每日/Day12.md": {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/每日/Day12.md",
+   "basename": "Day12",
+   "archive": false,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Day12（4×45min）：规划-执行-检查（Planner/Executor/Checker）模式",
+   "h1_count": 1,
+   "chars": 1400,
+   "cjk": 494,
+   "units": 73,
+   "density": 52.1,
+   "unit_breakdown": {
+    "headings": 20,
+    "table_rows": 0,
+    "list_items": 32,
+    "numbers": 21,
+    "checkboxes": 0,
+    "units": 73
+   }
+  },
+  "220-AI工程与智能体学习/020-agent学习教程/每日/Day13.md": {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/每日/Day13.md",
+   "basename": "Day13",
+   "archive": false,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Day13（4×45min）：Sandbox 加固（命令白名单/资源限制/虚拟路径）",
+   "h1_count": 1,
+   "chars": 1422,
+   "cjk": 572,
+   "units": 79,
+   "density": 55.6,
+   "unit_breakdown": {
+    "headings": 20,
+    "table_rows": 0,
+    "list_items": 41,
+    "numbers": 18,
+    "checkboxes": 0,
+    "units": 79
+   }
+  },
+  "220-AI工程与智能体学习/020-agent学习教程/每日/Day14.md": {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/每日/Day14.md",
+   "basename": "Day14",
+   "archive": false,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Day14（4×45min）：Skills 系统（发现/加载/命名冲突/能力注入）",
+   "h1_count": 1,
+   "chars": 1395,
+   "cjk": 500,
+   "units": 79,
+   "density": 56.6,
+   "unit_breakdown": {
+    "headings": 20,
+    "table_rows": 0,
+    "list_items": 39,
+    "numbers": 20,
+    "checkboxes": 0,
+    "units": 79
+   }
+  },
+  "220-AI工程与智能体学习/020-agent学习教程/每日/Day15.md": {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/每日/Day15.md",
+   "basename": "Day15",
+   "archive": false,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Day15（4×45min）：测试与回归（关键路径覆盖 + 契约测试）",
+   "h1_count": 1,
+   "chars": 1153,
+   "cjk": 522,
+   "units": 79,
+   "density": 68.5,
+   "unit_breakdown": {
+    "headings": 20,
+    "table_rows": 0,
+    "list_items": 41,
+    "numbers": 18,
+    "checkboxes": 0,
+    "units": 79
+   }
+  },
+  "220-AI工程与智能体学习/020-agent学习教程/每日/Day16.md": {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/每日/Day16.md",
+   "basename": "Day16",
+   "archive": false,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Day16（4×45min）：模块边界与分层（Gateway vs Runtime vs Providers）",
+   "h1_count": 1,
+   "chars": 1223,
+   "cjk": 521,
+   "units": 76,
+   "density": 62.1,
+   "unit_breakdown": {
+    "headings": 20,
+    "table_rows": 0,
+    "list_items": 40,
+    "numbers": 16,
+    "checkboxes": 0,
+    "units": 76
+   }
+  },
+  "220-AI工程与智能体学习/020-agent学习教程/每日/Day17.md": {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/每日/Day17.md",
+   "basename": "Day17",
+   "archive": false,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Day17（4×45min）：可观测性与事件流（trace + task 事件 + SSE 选做）",
+   "h1_count": 1,
+   "chars": 1274,
+   "cjk": 425,
+   "units": 68,
+   "density": 53.4,
+   "unit_breakdown": {
+    "headings": 20,
+    "table_rows": 0,
+    "list_items": 32,
+    "numbers": 16,
+    "checkboxes": 0,
+    "units": 68
+   }
+  },
+  "220-AI工程与智能体学习/020-agent学习教程/每日/Day18.md": {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/每日/Day18.md",
+   "basename": "Day18",
+   "archive": false,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Day18（4×45min）：安全工程（输入校验/最小权限/密钥管理/红线清单）",
+   "h1_count": 1,
+   "chars": 1309,
+   "cjk": 560,
+   "units": 86,
+   "density": 65.7,
+   "unit_breakdown": {
+    "headings": 20,
+    "table_rows": 0,
+    "list_items": 44,
+    "numbers": 22,
+    "checkboxes": 0,
+    "units": 86
+   }
+  },
+  "220-AI工程与智能体学习/020-agent学习教程/每日/Day19.md": {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/每日/Day19.md",
+   "basename": "Day19",
+   "archive": false,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Day19（4×45min）：性能与成本（缓存/并发/token 策略/分层模型）",
+   "h1_count": 1,
+   "chars": 1107,
+   "cjk": 541,
+   "units": 85,
+   "density": 76.8,
+   "unit_breakdown": {
+    "headings": 20,
+    "table_rows": 0,
+    "list_items": 47,
+    "numbers": 18,
+    "checkboxes": 0,
+    "units": 85
+   }
+  },
+  "220-AI工程与智能体学习/020-agent学习教程/每日/Day20.md": {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/每日/Day20.md",
+   "basename": "Day20",
+   "archive": false,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Day20（4×45min）：对照阅读 DeerFlow 源码并复刻“骨架”",
+   "h1_count": 1,
+   "chars": 1406,
+   "cjk": 505,
+   "units": 81,
+   "density": 57.6,
+   "unit_breakdown": {
+    "headings": 20,
+    "table_rows": 0,
+    "list_items": 39,
+    "numbers": 22,
+    "checkboxes": 0,
+    "units": 81
+   }
+  },
+  "220-AI工程与智能体学习/020-agent学习教程/每日/Day21.md": {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/每日/Day21.md",
+   "basename": "Day21",
+   "archive": false,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Day21（4×45min）：毕业项目整合 + 答辩脚本 + 故障演练",
+   "h1_count": 1,
+   "chars": 1307,
+   "cjk": 565,
+   "units": 93,
+   "density": 71.2,
+   "unit_breakdown": {
+    "headings": 20,
+    "table_rows": 0,
+    "list_items": 51,
+    "numbers": 22,
+    "checkboxes": 0,
+    "units": 93
+   }
+  },
+  "220-AI工程与智能体学习/020-agent学习教程/课程资料/00-课纲与里程碑.md": {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/课程资料/00-课纲与里程碑.md",
+   "basename": "00-课纲与里程碑",
+   "archive": false,
+   "fm": {},
+   "has_fm": false,
+   "h1": "1个月（21天）从零到“能手搓类 DeerFlow 智能体系统”的课程课纲",
+   "h1_count": 1,
+   "chars": 2401,
+   "cjk": 1052,
+   "units": 74,
+   "density": 30.8,
+   "unit_breakdown": {
+    "headings": 14,
+    "table_rows": 0,
+    "list_items": 52,
+    "numbers": 8,
+    "checkboxes": 0,
+    "units": 74
+   }
+  },
+  "220-AI工程与智能体学习/020-agent学习教程/课程资料/01-教师总教案.md": {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/课程资料/01-教师总教案.md",
+   "basename": "01-教师总教案",
+   "archive": false,
+   "fm": {},
+   "has_fm": false,
+   "h1": "教师总教案（21天通用）",
+   "h1_count": 1,
+   "chars": 993,
+   "cjk": 612,
+   "units": 65,
+   "density": 65.5,
+   "unit_breakdown": {
+    "headings": 11,
+    "table_rows": 0,
+    "list_items": 31,
+    "numbers": 23,
+    "checkboxes": 0,
+    "units": 65
+   }
+  },
+  "220-AI工程与智能体学习/020-agent学习教程/课程资料/02-学生总手册.md": {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/课程资料/02-学生总手册.md",
+   "basename": "02-学生总手册",
+   "archive": false,
+   "fm": {},
+   "has_fm": false,
+   "h1": "学生总手册（21天通用）",
+   "h1_count": 1,
+   "chars": 736,
+   "cjk": 375,
+   "units": 37,
+   "density": 50.3,
+   "unit_breakdown": {
+    "headings": 6,
+    "table_rows": 0,
+    "list_items": 24,
+    "numbers": 7,
+    "checkboxes": 0,
+    "units": 37
+   }
+  },
+  "220-AI工程与智能体学习/020-agent学习教程/附录/00-环境搭建与自检.md": {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/附录/00-环境搭建与自检.md",
+   "basename": "00-环境搭建与自检",
+   "archive": false,
+   "fm": {},
+   "has_fm": false,
+   "h1": "环境搭建与自检（建议 Day01 课前完成）",
+   "h1_count": 1,
+   "chars": 600,
+   "cjk": 125,
+   "units": 17,
+   "density": 28.3,
+   "unit_breakdown": {
+    "headings": 9,
+    "table_rows": 0,
+    "list_items": 4,
+    "numbers": 4,
+    "checkboxes": 0,
+    "units": 17
+   }
+  },
+  "220-AI工程与智能体学习/020-agent学习教程/附录/01-评分量表与提交规范.md": {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/附录/01-评分量表与提交规范.md",
+   "basename": "01-评分量表与提交规范",
+   "archive": false,
+   "fm": {},
+   "has_fm": false,
+   "h1": "评分量表与提交规范（老师/学生通用）",
+   "h1_count": 1,
+   "chars": 448,
+   "cjk": 271,
+   "units": 27,
+   "density": 60.3,
+   "unit_breakdown": {
+    "headings": 4,
+    "table_rows": 0,
+    "list_items": 15,
+    "numbers": 8,
+    "checkboxes": 0,
+    "units": 27
+   }
+  },
+  "220-AI工程与智能体学习/020-agent学习教程/附录/02-DeerFlow对照阅读索引.md": {
+   "path": "220-AI工程与智能体学习/020-agent学习教程/附录/02-DeerFlow对照阅读索引.md",
+   "basename": "02-DeerFlow对照阅读索引",
+   "archive": false,
+   "fm": {},
+   "has_fm": false,
+   "h1": "DeerFlow 对照阅读索引（建议 Day20 使用）",
+   "h1_count": 1,
+   "chars": 1226,
+   "cjk": 336,
+   "units": 46,
+   "density": 37.5,
+   "unit_breakdown": {
+    "headings": 13,
+    "table_rows": 0,
+    "list_items": 26,
+    "numbers": 7,
+    "checkboxes": 0,
+    "units": 46
+   }
+  },
+  "220-AI工程与智能体学习/030-实战笔记/README.md": {
+   "path": "220-AI工程与智能体学习/030-实战笔记/README.md",
+   "basename": "README",
+   "archive": false,
+   "fm": {},
+   "has_fm": false,
+   "h1": "智泊AI大模型应用开发实战 - 学习路线",
+   "h1_count": 1,
+   "chars": 1083,
+   "cjk": 314,
+   "units": 39,
+   "density": 36.0,
+   "unit_breakdown": {
+    "headings": 6,
+    "table_rows": 0,
+    "list_items": 21,
+    "numbers": 12,
+    "checkboxes": 18,
+    "units": 39
+   }
+  },
+  "220-AI工程与智能体学习/030-实战笔记/01-大模型基础与Prompt/01-LLM核心原理.md": {
+   "path": "220-AI工程与智能体学习/030-实战笔记/01-大模型基础与Prompt/01-LLM核心原理.md",
+   "basename": "01-LLM核心原理",
+   "archive": false,
+   "fm": {},
+   "has_fm": false,
+   "h1": "大模型基础核心原理 (LLM Foundation)",
+   "h1_count": 1,
+   "chars": 1578,
+   "cjk": 582,
+   "units": 73,
+   "density": 46.3,
+   "unit_breakdown": {
+    "headings": 10,
+    "table_rows": 6,
+    "list_items": 27,
+    "numbers": 30,
+    "checkboxes": 0,
+    "units": 73
+   }
+  },
+  "220-AI工程与智能体学习/030-实战笔记/01-大模型基础与Prompt/02-Prompt工程进阶.md": {
+   "path": "220-AI工程与智能体学习/030-实战笔记/01-大模型基础与Prompt/02-Prompt工程进阶.md",
+   "basename": "02-Prompt工程进阶",
+   "archive": false,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Prompt Engineering 进阶指南",
+   "h1_count": 5,
+   "chars": 1695,
+   "cjk": 617,
+   "units": 64,
+   "density": 37.8,
+   "unit_breakdown": {
+    "headings": 14,
+    "table_rows": 0,
+    "list_items": 30,
+    "numbers": 20,
+    "checkboxes": 0,
+    "units": 64
+   }
+  },
+  "220-AI工程与智能体学习/030-实战笔记/02-RAG检索增强生成/01-RAG架构与实战.md": {
+   "path": "220-AI工程与智能体学习/030-实战笔记/02-RAG检索增强生成/01-RAG架构与实战.md",
+   "basename": "01-RAG架构与实战",
+   "archive": false,
+   "fm": {},
+   "has_fm": false,
+   "h1": "RAG 检索增强生成 (Retrieval-Augmented Generation)",
+   "h1_count": 6,
+   "chars": 1710,
+   "cjk": 593,
+   "units": 67,
+   "density": 39.2,
+   "unit_breakdown": {
+    "headings": 16,
+    "table_rows": 5,
+    "list_items": 18,
+    "numbers": 28,
+    "checkboxes": 0,
+    "units": 67
+   }
+  },
+  "220-AI工程与智能体学习/030-实战笔记/03-LangChain开发实战/01-LangChain核心组件.md": {
+   "path": "220-AI工程与智能体学习/030-实战笔记/03-LangChain开发实战/01-LangChain核心组件.md",
+   "basename": "01-LangChain核心组件",
+   "archive": false,
+   "fm": {},
+   "has_fm": false,
+   "h1": "LangChain 开发与 Agent 实战",
+   "h1_count": 7,
+   "chars": 2746,
+   "cjk": 620,
+   "units": 69,
+   "density": 25.1,
+   "unit_breakdown": {
+    "headings": 19,
+    "table_rows": 0,
+    "list_items": 24,
+    "numbers": 26,
+    "checkboxes": 0,
+    "units": 69
+   }
+  },
+  "220-AI工程与智能体学习/040-框架选型/LangGraph-vs-CrewAI.md": {
+   "path": "220-AI工程与智能体学习/040-框架选型/LangGraph-vs-CrewAI.md",
+   "basename": "LangGraph-vs-CrewAI",
+   "archive": false,
+   "fm": {},
+   "has_fm": false,
+   "h1": "LangChain (LangGraph) vs CrewAI vs AutoGen",
+   "h1_count": 1,
+   "chars": 859,
+   "cjk": 357,
+   "units": 32,
+   "density": 37.3,
+   "unit_breakdown": {
+    "headings": 5,
+    "table_rows": 0,
+    "list_items": 20,
+    "numbers": 7,
+    "checkboxes": 0,
+    "units": 32
+   }
+  },
+  "220-AI工程与智能体学习/090-归档-历史快照/Paper-List-2025.md": {
+   "path": "220-AI工程与智能体学习/090-归档-历史快照/Paper-List-2025.md",
+   "basename": "Paper-List-2025",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "2025 AI Agent 必读论文列表",
+   "h1_count": 1,
+   "chars": 1199,
+   "cjk": 353,
+   "units": 44,
+   "density": 36.7,
+   "unit_breakdown": {
+    "headings": 5,
+    "table_rows": 0,
+    "list_items": 14,
+    "numbers": 25,
+    "checkboxes": 0,
+    "units": 44
+   }
+  },
+  "220-AI工程与智能体学习/090-归档-历史快照/Paper-List-2026.md": {
+   "path": "220-AI工程与智能体学习/090-归档-历史快照/Paper-List-2026.md",
+   "basename": "Paper-List-2026",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "2026 AI Agent 前沿论文趋势 (推演与关注)",
+   "h1_count": 1,
+   "chars": 1106,
+   "cjk": 351,
+   "units": 36,
+   "density": 32.5,
+   "unit_breakdown": {
+    "headings": 5,
+    "table_rows": 0,
+    "list_items": 12,
+    "numbers": 19,
+    "checkboxes": 0,
+    "units": 36
+   }
+  },
+  "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/00-Agent知识体系索引.md": {
+   "path": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/00-Agent知识体系索引.md",
+   "basename": "00-Agent知识体系索引",
+   "archive": true,
+   "fm": {
+    "title": "AI 工程索引",
+    "tags": "[MOC, AI工程]",
+    "status": "active",
+    "updated": "2026-10-26"
+   },
+   "has_fm": true,
+   "h1": "AI 工程索引",
+   "h1_count": 1,
+   "chars": 2929,
+   "cjk": 1187,
+   "units": 134,
+   "density": 45.7,
+   "unit_breakdown": {
+    "headings": 7,
+    "table_rows": 20,
+    "list_items": 10,
+    "numbers": 97,
+    "checkboxes": 5,
+    "units": 134
+   }
+  },
+  "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/010-基础理论/LLM原理与局限性.md": {
+   "path": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/010-基础理论/LLM原理与局限性.md",
+   "basename": "LLM原理与局限性",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "LLM 原理与局限性 (Agent 开发视角)",
+   "h1_count": 1,
+   "chars": 631,
+   "cjk": 247,
+   "units": 27,
+   "density": 42.8,
+   "unit_breakdown": {
+    "headings": 4,
+    "table_rows": 0,
+    "list_items": 12,
+    "numbers": 11,
+    "checkboxes": 0,
+    "units": 27
+   }
+  },
+  "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/010-基础理论/Prompt-Engineering-Advanced.md": {
+   "path": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/010-基础理论/Prompt-Engineering-Advanced.md",
+   "basename": "Prompt-Engineering-Advanced",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Prompt Engineering 高级技巧",
+   "h1_count": 2,
+   "chars": 1039,
+   "cjk": 266,
+   "units": 32,
+   "density": 30.8,
+   "unit_breakdown": {
+    "headings": 7,
+    "table_rows": 0,
+    "list_items": 9,
+    "numbers": 16,
+    "checkboxes": 0,
+    "units": 32
+   }
+  },
+  "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/README.md": {
+   "path": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/README.md",
+   "basename": "README",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "100-AI-Agent-工程：1个月（21天）Mini-DeerFlow 课程包",
+   "h1_count": 1,
+   "chars": 765,
+   "cjk": 333,
+   "units": 46,
+   "density": 60.1,
+   "unit_breakdown": {
+    "headings": 4,
+    "table_rows": 0,
+    "list_items": 31,
+    "numbers": 11,
+    "checkboxes": 0,
+    "units": 46
+   }
+  },
+  "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/每日/00-每日目录.md": {
+   "path": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/每日/00-每日目录.md",
+   "basename": "00-每日目录",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "每日目录（21天）",
+   "h1_count": 1,
+   "chars": 813,
+   "cjk": 281,
+   "units": 27,
+   "density": 33.2,
+   "unit_breakdown": {
+    "headings": 5,
+    "table_rows": 0,
+    "list_items": 21,
+    "numbers": 1,
+    "checkboxes": 0,
+    "units": 27
+   }
+  },
+  "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/每日/Day01.md": {
+   "path": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/每日/Day01.md",
+   "basename": "Day01",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Day01（4×45min）：工程化入门 + 最小 API + 课程仓库建立",
+   "h1_count": 1,
+   "chars": 1767,
+   "cjk": 713,
+   "units": 93,
+   "density": 52.6,
+   "unit_breakdown": {
+    "headings": 24,
+    "table_rows": 0,
+    "list_items": 43,
+    "numbers": 26,
+    "checkboxes": 0,
+    "units": 93
+   }
+  },
+  "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/每日/Day02.md": {
+   "path": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/每日/Day02.md",
+   "basename": "Day02",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Day02（4×45min）：LLM 调用封装 + Prompt 结构 + 配置管理",
+   "h1_count": 1,
+   "chars": 1468,
+   "cjk": 582,
+   "units": 76,
+   "density": 51.8,
+   "unit_breakdown": {
+    "headings": 20,
+    "table_rows": 0,
+    "list_items": 38,
+    "numbers": 18,
+    "checkboxes": 0,
+    "units": 76
+   }
+  },
+  "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/每日/Day03.md": {
+   "path": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/每日/Day03.md",
+   "basename": "Day03",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Day03（4×45min）：LangGraph/状态机思维 + 最小 Lead Agent 跑通",
+   "h1_count": 1,
+   "chars": 1503,
+   "cjk": 516,
+   "units": 74,
+   "density": 49.2,
+   "unit_breakdown": {
+    "headings": 20,
+    "table_rows": 0,
+    "list_items": 35,
+    "numbers": 19,
+    "checkboxes": 0,
+    "units": 74
+   }
+  },
+  "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/每日/Day04.md": {
+   "path": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/每日/Day04.md",
+   "basename": "Day04",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Day04（4×45min）：Tool Calling + 工具注册与错误治理",
+   "h1_count": 1,
+   "chars": 1485,
+   "cjk": 603,
+   "units": 77,
+   "density": 51.9,
+   "unit_breakdown": {
+    "headings": 20,
+    "table_rows": 0,
+    "list_items": 35,
+    "numbers": 22,
+    "checkboxes": 0,
+    "units": 77
+   }
+  },
+  "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/每日/Day05.md": {
+   "path": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/每日/Day05.md",
+   "basename": "Day05",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Day05（4×45min）：Artifacts 产物系统 + 本地 Sandbox（文件读写边界）",
+   "h1_count": 1,
+   "chars": 1701,
+   "cjk": 570,
+   "units": 76,
+   "density": 44.7,
+   "unit_breakdown": {
+    "headings": 20,
+    "table_rows": 0,
+    "list_items": 38,
+    "numbers": 18,
+    "checkboxes": 0,
+    "units": 76
+   }
+  },
+  "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/每日/Day06.md": {
+   "path": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/每日/Day06.md",
+   "basename": "Day06",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Day06（4×45min）：Middleware 链（横切关注点的工程化实现）",
+   "h1_count": 1,
+   "chars": 1383,
+   "cjk": 511,
+   "units": 69,
+   "density": 49.9,
+   "unit_breakdown": {
+    "headings": 20,
+    "table_rows": 0,
+    "list_items": 31,
+    "numbers": 18,
+    "checkboxes": 0,
+    "units": 69
+   }
+  },
+  "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/每日/Day07.md": {
+   "path": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/每日/Day07.md",
+   "basename": "Day07",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Day07（4×45min）：线程目录隔离 + 上传注入（Uploads Middleware）",
+   "h1_count": 1,
+   "chars": 1443,
+   "cjk": 510,
+   "units": 70,
+   "density": 48.5,
+   "unit_breakdown": {
+    "headings": 20,
+    "table_rows": 0,
+    "list_items": 33,
+    "numbers": 17,
+    "checkboxes": 0,
+    "units": 70
+   }
+  },
+  "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/每日/Day08.md": {
+   "path": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/每日/Day08.md",
+   "basename": "Day08",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Day08（4×45min）：上下文治理（摘要/裁剪/保留策略）",
+   "h1_count": 1,
+   "chars": 1163,
+   "cjk": 504,
+   "units": 69,
+   "density": 59.3,
+   "unit_breakdown": {
+    "headings": 20,
+    "table_rows": 0,
+    "list_items": 31,
+    "numbers": 18,
+    "checkboxes": 0,
+    "units": 69
+   }
+  },
+  "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/每日/Day09.md": {
+   "path": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/每日/Day09.md",
+   "basename": "Day09",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Day09（4×45min）：长期记忆（抽取→存储→注入）+ Memory Middleware",
+   "h1_count": 1,
+   "chars": 1306,
+   "cjk": 516,
+   "units": 69,
+   "density": 52.8,
+   "unit_breakdown": {
+    "headings": 20,
+    "table_rows": 0,
+    "list_items": 31,
+    "numbers": 18,
+    "checkboxes": 0,
+    "units": 69
+   }
+  },
+  "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/每日/Day10.md": {
+   "path": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/每日/Day10.md",
+   "basename": "Day10",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Day10（4×45min）：网关 API 完整化（threads/history/artifacts/tools）",
+   "h1_count": 1,
+   "chars": 1393,
+   "cjk": 372,
+   "units": 67,
+   "density": 48.1,
+   "unit_breakdown": {
+    "headings": 20,
+    "table_rows": 0,
+    "list_items": 32,
+    "numbers": 15,
+    "checkboxes": 0,
+    "units": 67
+   }
+  },
+  "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/每日/Day11.md": {
+   "path": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/每日/Day11.md",
+   "basename": "Day11",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Day11（4×45min）：Subagent 执行器（并发/超时/聚合）",
+   "h1_count": 1,
+   "chars": 1238,
+   "cjk": 488,
+   "units": 72,
+   "density": 58.2,
+   "unit_breakdown": {
+    "headings": 20,
+    "table_rows": 0,
+    "list_items": 32,
+    "numbers": 20,
+    "checkboxes": 0,
+    "units": 72
+   }
+  },
+  "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/每日/Day12.md": {
+   "path": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/每日/Day12.md",
+   "basename": "Day12",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Day12（4×45min）：规划-执行-检查（Planner/Executor/Checker）模式",
+   "h1_count": 1,
+   "chars": 1400,
+   "cjk": 494,
+   "units": 73,
+   "density": 52.1,
+   "unit_breakdown": {
+    "headings": 20,
+    "table_rows": 0,
+    "list_items": 32,
+    "numbers": 21,
+    "checkboxes": 0,
+    "units": 73
+   }
+  },
+  "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/每日/Day13.md": {
+   "path": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/每日/Day13.md",
+   "basename": "Day13",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Day13（4×45min）：Sandbox 加固（命令白名单/资源限制/虚拟路径）",
+   "h1_count": 1,
+   "chars": 1422,
+   "cjk": 572,
+   "units": 79,
+   "density": 55.6,
+   "unit_breakdown": {
+    "headings": 20,
+    "table_rows": 0,
+    "list_items": 41,
+    "numbers": 18,
+    "checkboxes": 0,
+    "units": 79
+   }
+  },
+  "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/每日/Day14.md": {
+   "path": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/每日/Day14.md",
+   "basename": "Day14",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Day14（4×45min）：Skills 系统（发现/加载/命名冲突/能力注入）",
+   "h1_count": 1,
+   "chars": 1395,
+   "cjk": 500,
+   "units": 79,
+   "density": 56.6,
+   "unit_breakdown": {
+    "headings": 20,
+    "table_rows": 0,
+    "list_items": 39,
+    "numbers": 20,
+    "checkboxes": 0,
+    "units": 79
+   }
+  },
+  "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/每日/Day15.md": {
+   "path": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/每日/Day15.md",
+   "basename": "Day15",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Day15（4×45min）：测试与回归（关键路径覆盖 + 契约测试）",
+   "h1_count": 1,
+   "chars": 1153,
+   "cjk": 522,
+   "units": 79,
+   "density": 68.5,
+   "unit_breakdown": {
+    "headings": 20,
+    "table_rows": 0,
+    "list_items": 41,
+    "numbers": 18,
+    "checkboxes": 0,
+    "units": 79
+   }
+  },
+  "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/每日/Day16.md": {
+   "path": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/每日/Day16.md",
+   "basename": "Day16",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Day16（4×45min）：模块边界与分层（Gateway vs Runtime vs Providers）",
+   "h1_count": 1,
+   "chars": 1223,
+   "cjk": 521,
+   "units": 76,
+   "density": 62.1,
+   "unit_breakdown": {
+    "headings": 20,
+    "table_rows": 0,
+    "list_items": 40,
+    "numbers": 16,
+    "checkboxes": 0,
+    "units": 76
+   }
+  },
+  "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/每日/Day17.md": {
+   "path": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/每日/Day17.md",
+   "basename": "Day17",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Day17（4×45min）：可观测性与事件流（trace + task 事件 + SSE 选做）",
+   "h1_count": 1,
+   "chars": 1274,
+   "cjk": 425,
+   "units": 68,
+   "density": 53.4,
+   "unit_breakdown": {
+    "headings": 20,
+    "table_rows": 0,
+    "list_items": 32,
+    "numbers": 16,
+    "checkboxes": 0,
+    "units": 68
+   }
+  },
+  "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/每日/Day18.md": {
+   "path": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/每日/Day18.md",
+   "basename": "Day18",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Day18（4×45min）：安全工程（输入校验/最小权限/密钥管理/红线清单）",
+   "h1_count": 1,
+   "chars": 1309,
+   "cjk": 560,
+   "units": 86,
+   "density": 65.7,
+   "unit_breakdown": {
+    "headings": 20,
+    "table_rows": 0,
+    "list_items": 44,
+    "numbers": 22,
+    "checkboxes": 0,
+    "units": 86
+   }
+  },
+  "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/每日/Day19.md": {
+   "path": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/每日/Day19.md",
+   "basename": "Day19",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Day19（4×45min）：性能与成本（缓存/并发/token 策略/分层模型）",
+   "h1_count": 1,
+   "chars": 1107,
+   "cjk": 541,
+   "units": 85,
+   "density": 76.8,
+   "unit_breakdown": {
+    "headings": 20,
+    "table_rows": 0,
+    "list_items": 47,
+    "numbers": 18,
+    "checkboxes": 0,
+    "units": 85
+   }
+  },
+  "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/每日/Day20.md": {
+   "path": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/每日/Day20.md",
+   "basename": "Day20",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Day20（4×45min）：对照阅读 DeerFlow 源码并复刻“骨架”",
+   "h1_count": 1,
+   "chars": 1406,
+   "cjk": 505,
+   "units": 81,
+   "density": 57.6,
+   "unit_breakdown": {
+    "headings": 20,
+    "table_rows": 0,
+    "list_items": 39,
+    "numbers": 22,
+    "checkboxes": 0,
+    "units": 81
+   }
+  },
+  "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/每日/Day21.md": {
+   "path": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/每日/Day21.md",
+   "basename": "Day21",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Day21（4×45min）：毕业项目整合 + 答辩脚本 + 故障演练",
+   "h1_count": 1,
+   "chars": 1307,
+   "cjk": 565,
+   "units": 93,
+   "density": 71.2,
+   "unit_breakdown": {
+    "headings": 20,
+    "table_rows": 0,
+    "list_items": 51,
+    "numbers": 22,
+    "checkboxes": 0,
+    "units": 93
+   }
+  },
+  "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/课程资料/00-课纲与里程碑.md": {
+   "path": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/课程资料/00-课纲与里程碑.md",
+   "basename": "00-课纲与里程碑",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "1个月（21天）从零到“能手搓类 DeerFlow 智能体系统”的课程课纲",
+   "h1_count": 1,
+   "chars": 2401,
+   "cjk": 1052,
+   "units": 74,
+   "density": 30.8,
+   "unit_breakdown": {
+    "headings": 14,
+    "table_rows": 0,
+    "list_items": 52,
+    "numbers": 8,
+    "checkboxes": 0,
+    "units": 74
+   }
+  },
+  "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/课程资料/01-教师总教案.md": {
+   "path": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/课程资料/01-教师总教案.md",
+   "basename": "01-教师总教案",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "教师总教案（21天通用）",
+   "h1_count": 1,
+   "chars": 993,
+   "cjk": 612,
+   "units": 65,
+   "density": 65.5,
+   "unit_breakdown": {
+    "headings": 11,
+    "table_rows": 0,
+    "list_items": 31,
+    "numbers": 23,
+    "checkboxes": 0,
+    "units": 65
+   }
+  },
+  "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/课程资料/02-学生总手册.md": {
+   "path": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/课程资料/02-学生总手册.md",
+   "basename": "02-学生总手册",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "学生总手册（21天通用）",
+   "h1_count": 1,
+   "chars": 736,
+   "cjk": 375,
+   "units": 37,
+   "density": 50.3,
+   "unit_breakdown": {
+    "headings": 6,
+    "table_rows": 0,
+    "list_items": 24,
+    "numbers": 7,
+    "checkboxes": 0,
+    "units": 37
+   }
+  },
+  "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/附录/00-环境搭建与自检.md": {
+   "path": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/附录/00-环境搭建与自检.md",
+   "basename": "00-环境搭建与自检",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "环境搭建与自检（建议 Day01 课前完成）",
+   "h1_count": 1,
+   "chars": 600,
+   "cjk": 125,
+   "units": 17,
+   "density": 28.3,
+   "unit_breakdown": {
+    "headings": 9,
+    "table_rows": 0,
+    "list_items": 4,
+    "numbers": 4,
+    "checkboxes": 0,
+    "units": 17
+   }
+  },
+  "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/附录/01-评分量表与提交规范.md": {
+   "path": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/附录/01-评分量表与提交规范.md",
+   "basename": "01-评分量表与提交规范",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "评分量表与提交规范（老师/学生通用）",
+   "h1_count": 1,
+   "chars": 448,
+   "cjk": 271,
+   "units": 27,
+   "density": 60.3,
+   "unit_breakdown": {
+    "headings": 4,
+    "table_rows": 0,
+    "list_items": 15,
+    "numbers": 8,
+    "checkboxes": 0,
+    "units": 27
+   }
+  },
+  "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/附录/02-DeerFlow对照阅读索引.md": {
+   "path": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/020-agent学习教程/附录/02-DeerFlow对照阅读索引.md",
+   "basename": "02-DeerFlow对照阅读索引",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "DeerFlow 对照阅读索引（建议 Day20 使用）",
+   "h1_count": 1,
+   "chars": 1226,
+   "cjk": 336,
+   "units": 46,
+   "density": 37.5,
+   "unit_breakdown": {
+    "headings": 13,
+    "table_rows": 0,
+    "list_items": 26,
+    "numbers": 7,
+    "checkboxes": 0,
+    "units": 46
+   }
+  },
+  "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/030-实战笔记/README.md": {
+   "path": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/030-实战笔记/README.md",
+   "basename": "README",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "智泊AI大模型应用开发实战 - 学习路线",
+   "h1_count": 1,
+   "chars": 1083,
+   "cjk": 314,
+   "units": 39,
+   "density": 36.0,
+   "unit_breakdown": {
+    "headings": 6,
+    "table_rows": 0,
+    "list_items": 21,
+    "numbers": 12,
+    "checkboxes": 18,
+    "units": 39
+   }
+  },
+  "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/030-实战笔记/01-大模型基础与Prompt/01-LLM核心原理.md": {
+   "path": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/030-实战笔记/01-大模型基础与Prompt/01-LLM核心原理.md",
+   "basename": "01-LLM核心原理",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "大模型基础核心原理 (LLM Foundation)",
+   "h1_count": 1,
+   "chars": 1578,
+   "cjk": 582,
+   "units": 73,
+   "density": 46.3,
+   "unit_breakdown": {
+    "headings": 10,
+    "table_rows": 6,
+    "list_items": 27,
+    "numbers": 30,
+    "checkboxes": 0,
+    "units": 73
+   }
+  },
+  "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/030-实战笔记/01-大模型基础与Prompt/02-Prompt工程进阶.md": {
+   "path": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/030-实战笔记/01-大模型基础与Prompt/02-Prompt工程进阶.md",
+   "basename": "02-Prompt工程进阶",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Prompt Engineering 进阶指南",
+   "h1_count": 5,
+   "chars": 1695,
+   "cjk": 617,
+   "units": 64,
+   "density": 37.8,
+   "unit_breakdown": {
+    "headings": 14,
+    "table_rows": 0,
+    "list_items": 30,
+    "numbers": 20,
+    "checkboxes": 0,
+    "units": 64
+   }
+  },
+  "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/030-实战笔记/02-RAG检索增强生成/01-RAG架构与实战.md": {
+   "path": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/030-实战笔记/02-RAG检索增强生成/01-RAG架构与实战.md",
+   "basename": "01-RAG架构与实战",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "RAG 检索增强生成 (Retrieval-Augmented Generation)",
+   "h1_count": 6,
+   "chars": 1710,
+   "cjk": 593,
+   "units": 67,
+   "density": 39.2,
+   "unit_breakdown": {
+    "headings": 16,
+    "table_rows": 5,
+    "list_items": 18,
+    "numbers": 28,
+    "checkboxes": 0,
+    "units": 67
+   }
+  },
+  "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/030-实战笔记/03-LangChain开发实战/01-LangChain核心组件.md": {
+   "path": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/030-实战笔记/03-LangChain开发实战/01-LangChain核心组件.md",
+   "basename": "01-LangChain核心组件",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "LangChain 开发与 Agent 实战",
+   "h1_count": 7,
+   "chars": 2746,
+   "cjk": 620,
+   "units": 69,
+   "density": 25.1,
+   "unit_breakdown": {
+    "headings": 19,
+    "table_rows": 0,
+    "list_items": 24,
+    "numbers": 26,
+    "checkboxes": 0,
+    "units": 69
+   }
+  },
+  "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/040-框架选型/LangGraph-vs-CrewAI.md": {
+   "path": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/040-框架选型/LangGraph-vs-CrewAI.md",
+   "basename": "LangGraph-vs-CrewAI",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "LangChain (LangGraph) vs CrewAI vs AutoGen",
+   "h1_count": 1,
+   "chars": 859,
+   "cjk": 357,
+   "units": 32,
+   "density": 37.3,
+   "unit_breakdown": {
+    "headings": 5,
+    "table_rows": 0,
+    "list_items": 20,
+    "numbers": 7,
+    "checkboxes": 0,
+    "units": 32
+   }
+  },
+  "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/090-归档-历史快照/Paper-List-2025.md": {
+   "path": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/090-归档-历史快照/Paper-List-2025.md",
+   "basename": "Paper-List-2025",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "2025 AI Agent 必读论文列表",
+   "h1_count": 1,
+   "chars": 1199,
+   "cjk": 353,
+   "units": 44,
+   "density": 36.7,
+   "unit_breakdown": {
+    "headings": 5,
+    "table_rows": 0,
+    "list_items": 14,
+    "numbers": 25,
+    "checkboxes": 0,
+    "units": 44
+   }
+  },
+  "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/090-归档-历史快照/Paper-List-2026.md": {
+   "path": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/090-归档-历史快照/Paper-List-2026.md",
+   "basename": "Paper-List-2026",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "2026 AI Agent 前沿论文趋势 (推演与关注)",
+   "h1_count": 1,
+   "chars": 1106,
+   "cjk": 351,
+   "units": 36,
+   "density": 32.5,
+   "unit_breakdown": {
+    "headings": 5,
+    "table_rows": 0,
+    "list_items": 12,
+    "numbers": 19,
+    "checkboxes": 0,
+    "units": 36
+   }
+  },
+  "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/090-归档-历史快照/大厂落地/Google-Gemini-Eco.md": {
+   "path": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/090-归档-历史快照/大厂落地/Google-Gemini-Eco.md",
+   "basename": "Google-Gemini-Eco",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Google Gemini Agent 生态 (2026 现状)",
+   "h1_count": 1,
+   "chars": 1046,
+   "cjk": 268,
+   "units": 41,
+   "density": 39.2,
+   "unit_breakdown": {
+    "headings": 4,
+    "table_rows": 0,
+    "list_items": 13,
+    "numbers": 24,
+    "checkboxes": 0,
+    "units": 41
+   }
+  },
+  "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/090-归档-历史快照/大厂落地/Microsoft-Autonomous-Agents.md": {
+   "path": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/090-归档-历史快照/大厂落地/Microsoft-Autonomous-Agents.md",
+   "basename": "Microsoft-Autonomous-Agents",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Microsoft Copilot 自主 Agent 生态",
+   "h1_count": 1,
+   "chars": 852,
+   "cjk": 291,
+   "units": 31,
+   "density": 36.4,
+   "unit_breakdown": {
+    "headings": 3,
+    "table_rows": 0,
+    "list_items": 13,
+    "numbers": 15,
+    "checkboxes": 0,
+    "units": 31
+   }
+  },
+  "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/090-归档-历史快照/大厂落地/OpenAI-Operator.md": {
+   "path": "220-AI工程与智能体学习/090-归档-历史快照/_baseline-2026-11-22/090-归档-历史快照/大厂落地/OpenAI-Operator.md",
+   "basename": "OpenAI-Operator",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "OpenAI \"Operator\" 与 Assistants API 演进",
+   "h1_count": 1,
+   "chars": 1043,
+   "cjk": 376,
+   "units": 32,
+   "density": 30.7,
+   "unit_breakdown": {
+    "headings": 4,
+    "table_rows": 0,
+    "list_items": 10,
+    "numbers": 18,
+    "checkboxes": 0,
+    "units": 32
+   }
+  },
+  "220-AI工程与智能体学习/090-归档-历史快照/大厂落地/Google-Gemini-Eco.md": {
+   "path": "220-AI工程与智能体学习/090-归档-历史快照/大厂落地/Google-Gemini-Eco.md",
+   "basename": "Google-Gemini-Eco",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Google Gemini Agent 生态 (2026 现状)",
+   "h1_count": 1,
+   "chars": 1046,
+   "cjk": 268,
+   "units": 41,
+   "density": 39.2,
+   "unit_breakdown": {
+    "headings": 4,
+    "table_rows": 0,
+    "list_items": 13,
+    "numbers": 24,
+    "checkboxes": 0,
+    "units": 41
+   }
+  },
+  "220-AI工程与智能体学习/090-归档-历史快照/大厂落地/Microsoft-Autonomous-Agents.md": {
+   "path": "220-AI工程与智能体学习/090-归档-历史快照/大厂落地/Microsoft-Autonomous-Agents.md",
+   "basename": "Microsoft-Autonomous-Agents",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Microsoft Copilot 自主 Agent 生态",
+   "h1_count": 1,
+   "chars": 852,
+   "cjk": 291,
+   "units": 31,
+   "density": 36.4,
+   "unit_breakdown": {
+    "headings": 3,
+    "table_rows": 0,
+    "list_items": 13,
+    "numbers": 15,
+    "checkboxes": 0,
+    "units": 31
+   }
+  },
+  "220-AI工程与智能体学习/090-归档-历史快照/大厂落地/OpenAI-Operator.md": {
+   "path": "220-AI工程与智能体学习/090-归档-历史快照/大厂落地/OpenAI-Operator.md",
+   "basename": "OpenAI-Operator",
+   "archive": true,
+   "fm": {},
+   "has_fm": false,
+   "h1": "OpenAI \"Operator\" 与 Assistants API 演进",
+   "h1_count": 1,
+   "chars": 1043,
+   "cjk": 376,
+   "units": 32,
+   "density": 30.7,
+   "unit_breakdown": {
+    "headings": 4,
+    "table_rows": 0,
+    "list_items": 10,
+    "numbers": 18,
+    "checkboxes": 0,
+    "units": 32
+   }
+  },
+  "220-AI工程与智能体学习/_meta/00-知识库规范.md": {
+   "path": "220-AI工程与智能体学习/_meta/00-知识库规范.md",
+   "basename": "00-知识库规范",
+   "archive": false,
+   "fm": {
+    "title": "知识库规范",
+    "tags": "[MOC, 规范, 文档工程]",
+    "status": "active",
+    "updated": "2026-11-22",
+    "owner": "刘国亮",
+    "version": "1.0"
+   },
+   "has_fm": true,
+   "h1": "知识库规范（220-AI工程与智能体学习）",
+   "h1_count": 1,
+   "chars": 2853,
+   "cjk": 1324,
+   "units": 150,
+   "density": 52.6,
+   "unit_breakdown": {
+    "headings": 20,
+    "table_rows": 9,
+    "list_items": 54,
+    "numbers": 67,
+    "checkboxes": 8,
+    "units": 150
+   }
+  },
+  "220-AI工程与智能体学习/_meta/01-文档模板.md": {
+   "path": "220-AI工程与智能体学习/_meta/01-文档模板.md",
+   "basename": "01-文档模板",
+   "archive": false,
+   "fm": {
+    "title": "文档模板",
+    "tags": "[模板, 文档工程]",
+    "status": "active",
+    "updated": "2026-11-22",
+    "owner": "刘国亮",
+    "version": "1.0"
+   },
+   "has_fm": true,
+   "h1": "文档模板",
+   "h1_count": 6,
+   "chars": 1670,
+   "cjk": 641,
+   "units": 99,
+   "density": 59.3,
+   "unit_breakdown": {
+    "headings": 48,
+    "table_rows": 0,
+    "list_items": 34,
+    "numbers": 17,
+    "checkboxes": 7,
+    "units": 99
+   }
+  },
+  "220-AI工程与智能体学习/_meta/audit/baseline.md": {
+   "path": "220-AI工程与智能体学习/_meta/audit/baseline.md",
+   "basename": "baseline",
+   "archive": false,
+   "fm": {},
+   "has_fm": false,
+   "h1": "知识库审计报告（baseline）",
+   "h1_count": 1,
+   "chars": 5777,
+   "cjk": 1112,
+   "units": 330,
+   "density": 57.1,
+   "unit_breakdown": {
+    "headings": 5,
+    "table_rows": 13,
+    "list_items": 74,
+    "numbers": 238,
+    "checkboxes": 0,
+    "units": 330
+   }
+  },
+  "230-工业设计仿真制造学习/00-索引与学习路线.md": {
+   "path": "230-工业设计仿真制造学习/00-索引与学习路线.md",
+   "basename": "00-索引与学习路线",
+   "archive": false,
+   "fm": {
+    "title": "230 工业设计·仿真·制造 学习库 · 索引与学习路线",
+    "type": "索引",
+    "status": "active",
+    "tags": "[工业设计, 仿真, 制造, 学习路线, MOC]",
+    "updated": "2026-11-22",
+    "version": "1.0",
+    "baseline": "空目录（2026-11-22 建库）"
+   },
+   "has_fm": true,
+   "h1": "230 工业设计 · 仿真 · 制造 学习库",
+   "h1_count": 1,
+   "chars": 2074,
+   "cjk": 1058,
+   "units": 140,
+   "density": 67.5,
+   "unit_breakdown": {
+    "headings": 7,
+    "table_rows": 10,
+    "list_items": 3,
+    "numbers": 120,
+    "checkboxes": 0,
+    "units": 140
+   }
+  },
+  "230-工业设计仿真制造学习/01-设计/011-结构设计流程与评审检查清单.md": {
+   "path": "230-工业设计仿真制造学习/01-设计/011-结构设计流程与评审检查清单.md",
+   "basename": "011-结构设计流程与评审检查清单",
+   "archive": false,
+   "fm": {
+    "title": "结构设计流程与评审检查清单",
+    "type": "方法",
+    "status": "v1",
+    "tags": "[结构设计, 流程, 评审, 检查清单]",
+    "updated": "2026-11-22",
+    "version": "1.0"
+   },
+   "has_fm": true,
+   "h1": "结构设计流程与评审检查清单",
+   "h1_count": 1,
+   "chars": 2692,
+   "cjk": 1591,
+   "units": 141,
+   "density": 52.4,
+   "unit_breakdown": {
+    "headings": 16,
+    "table_rows": 17,
+    "list_items": 8,
+    "numbers": 100,
+    "checkboxes": 0,
+    "units": 141
+   }
+  },
+  "230-工业设计仿真制造学习/01-设计/012-材料与工艺选型对照.md": {
+   "path": "230-工业设计仿真制造学习/01-设计/012-材料与工艺选型对照.md",
+   "basename": "012-材料与工艺选型对照",
+   "archive": false,
+   "fm": {
+    "title": "材料与工艺选型对照",
+    "type": "方法",
+    "status": "v1",
+    "tags": "[材料, 选型, 工艺匹配, 导热材料]",
+    "updated": "2026-11-22",
+    "version": "1.0"
+   },
+   "has_fm": true,
+   "h1": "材料与工艺选型对照",
+   "h1_count": 1,
+   "chars": 2907,
+   "cjk": 1246,
+   "units": 243,
+   "density": 83.6,
+   "unit_breakdown": {
+    "headings": 8,
+    "table_rows": 22,
+    "list_items": 10,
+    "numbers": 203,
+    "checkboxes": 0,
+    "units": 243
+   }
+  },
+  "230-工业设计仿真制造学习/01-设计/013-公差与装配分析.md": {
+   "path": "230-工业设计仿真制造学习/01-设计/013-公差与装配分析.md",
+   "basename": "013-公差与装配分析",
+   "archive": false,
+   "fm": {
+    "title": "公差与装配分析",
+    "type": "方法",
+    "status": "v1",
+    "tags": "[公差, 尺寸链, 装配, CPK]",
+    "updated": "2026-11-22",
+    "version": "1.0"
+   },
+   "has_fm": true,
+   "h1": "公差与装配分析",
+   "h1_count": 1,
+   "chars": 2255,
+   "cjk": 1136,
+   "units": 115,
+   "density": 51.0,
+   "unit_breakdown": {
+    "headings": 10,
+    "table_rows": 14,
+    "list_items": 7,
+    "numbers": 84,
+    "checkboxes": 0,
+    "units": 115
+   }
+  },
+  "230-工业设计仿真制造学习/02-仿真/021-结构静力与模态分析判据.md": {
+   "path": "230-工业设计仿真制造学习/02-仿真/021-结构静力与模态分析判据.md",
+   "basename": "021-结构静力与模态分析判据",
+   "archive": false,
+   "fm": {
+    "title": "结构静力与模态分析判据",
+    "type": "方法",
+    "status": "v1",
+    "tags": "[有限元, 静力, 模态, 判据, 收敛]",
+    "updated": "2026-11-22",
+    "version": "1.0"
+   },
+   "has_fm": true,
+   "h1": "结构静力与模态分析判据",
+   "h1_count": 1,
+   "chars": 1844,
+   "cjk": 1188,
+   "units": 85,
+   "density": 46.1,
+   "unit_breakdown": {
+    "headings": 9,
+    "table_rows": 24,
+    "list_items": 3,
+    "numbers": 49,
+    "checkboxes": 0,
+    "units": 85
+   }
+  },
+  "230-工业设计仿真制造学习/02-仿真/022-热与流体仿真判据.md": {
+   "path": "230-工业设计仿真制造学习/02-仿真/022-热与流体仿真判据.md",
+   "basename": "022-热与流体仿真判据",
+   "archive": false,
+   "fm": {
+    "title": "热与流体仿真判据",
+    "type": "方法",
+    "status": "v1",
+    "tags": "[热仿真, CFD, 热阻, 结温, 液冷]",
+    "updated": "2026-11-22",
+    "version": "1.0"
+   },
+   "has_fm": true,
+   "h1": "热与流体仿真判据",
+   "h1_count": 1,
+   "chars": 1896,
+   "cjk": 1059,
+   "units": 92,
+   "density": 48.5,
+   "unit_breakdown": {
+    "headings": 9,
+    "table_rows": 19,
+    "list_items": 3,
+    "numbers": 61,
+    "checkboxes": 0,
+    "units": 92
+   }
+  },
+  "230-工业设计仿真制造学习/02-仿真/023-显式动力学与跌落仿真.md": {
+   "path": "230-工业设计仿真制造学习/02-仿真/023-显式动力学与跌落仿真.md",
+   "basename": "023-显式动力学与跌落仿真",
+   "archive": false,
+   "fm": {
+    "title": "显式动力学与跌落仿真",
+    "type": "方法",
+    "status": "v1",
+    "tags": "[显式动力学, 跌落, 冲击, 应变率]",
+    "updated": "2026-11-22",
+    "version": "1.0"
+   },
+   "has_fm": true,
+   "h1": "显式动力学与跌落仿真",
+   "h1_count": 1,
+   "chars": 1554,
+   "cjk": 910,
+   "units": 88,
+   "density": 56.6,
+   "unit_breakdown": {
+    "headings": 8,
+    "table_rows": 20,
+    "list_items": 8,
+    "numbers": 52,
+    "checkboxes": 0,
+    "units": 88
+   }
+  },
+  "230-工业设计仿真制造学习/02-仿真/024-网格质量与验证V&V.md": {
+   "path": "230-工业设计仿真制造学习/02-仿真/024-网格质量与验证V&V.md",
+   "basename": "024-网格质量与验证V&V",
+   "archive": false,
+   "fm": {
+    "title": "网格质量与验证 V&V",
+    "type": "方法",
+    "status": "v1",
+    "tags": "[网格, GCI, 网格无关性, VVUQ, 验证]",
+    "updated": "2026-11-22",
+    "version": "1.0"
+   },
+   "has_fm": true,
+   "h1": "网格质量与验证 V&V",
+   "h1_count": 1,
+   "chars": 1909,
+   "cjk": 927,
+   "units": 89,
+   "density": 46.6,
+   "unit_breakdown": {
+    "headings": 8,
+    "table_rows": 12,
+    "list_items": 10,
+    "numbers": 59,
+    "checkboxes": 0,
+    "units": 89
+   }
+  },
+  "230-工业设计仿真制造学习/03-制造/031-注塑压铸钣金DFM规则.md": {
+   "path": "230-工业设计仿真制造学习/03-制造/031-注塑压铸钣金DFM规则.md",
+   "basename": "031-注塑压铸钣金DFM规则",
+   "archive": false,
+   "fm": {
+    "title": "注塑压铸钣金 DFM 规则",
+    "type": "方法",
+    "status": "v1",
+    "tags": "[DFM, 注塑, 压铸, 钣金, 可制造性]",
+    "updated": "2026-11-22",
+    "version": "1.0"
+   },
+   "has_fm": true,
+   "h1": "注塑 / 压铸 / 钣金 DFM 规则",
+   "h1_count": 1,
+   "chars": 2062,
+   "cjk": 1121,
+   "units": 137,
+   "density": 66.4,
+   "unit_breakdown": {
+    "headings": 8,
+    "table_rows": 23,
+    "list_items": 3,
+    "numbers": 103,
+    "checkboxes": 0,
+    "units": 137
+   }
+  },
+  "230-工业设计仿真制造学习/03-制造/032-增材制造设计约束.md": {
+   "path": "230-工业设计仿真制造学习/03-制造/032-增材制造设计约束.md",
+   "basename": "032-增材制造设计约束",
+   "archive": false,
+   "fm": {
+    "title": "增材制造设计约束",
+    "type": "方法",
+    "status": "v1",
+    "tags": "[增材制造, 3D打印, DfAM, 支撑, 后处理]",
+    "updated": "2026-11-22",
+    "version": "1.0"
+   },
+   "has_fm": true,
+   "h1": "增材制造设计约束（DfAM）",
+   "h1_count": 1,
+   "chars": 1759,
+   "cjk": 853,
+   "units": 114,
+   "density": 64.8,
+   "unit_breakdown": {
+    "headings": 7,
+    "table_rows": 18,
+    "list_items": 3,
+    "numbers": 86,
+    "checkboxes": 0,
+    "units": 114
+   }
+  },
+  "230-工业设计仿真制造学习/04-AI融合/041-代理模型与神经算子.md": {
+   "path": "230-工业设计仿真制造学习/04-AI融合/041-代理模型与神经算子.md",
+   "basename": "041-代理模型与神经算子",
+   "archive": false,
+   "fm": {
+    "title": "代理模型与神经算子",
+    "type": "方法",
+    "status": "v1",
+    "tags": "[代理模型, 降阶, FNO, 神经算子, 主动学习]",
+    "updated": "2026-11-22",
+    "version": "1.0"
+   },
+   "has_fm": true,
+   "h1": "代理模型与神经算子",
+   "h1_count": 1,
+   "chars": 1847,
+   "cjk": 1069,
+   "units": 69,
+   "density": 37.4,
+   "unit_breakdown": {
+    "headings": 9,
+    "table_rows": 20,
+    "list_items": 3,
+    "numbers": 37,
+    "checkboxes": 0,
+    "units": 69
+   }
+  },
+  "230-工业设计仿真制造学习/04-AI融合/042-仿真数据生成与AI可信度.md": {
+   "path": "230-工业设计仿真制造学习/04-AI融合/042-仿真数据生成与AI可信度.md",
+   "basename": "042-仿真数据生成与AI可信度",
+   "archive": false,
+   "fm": {
+    "title": "仿真数据生成与 AI 可信度",
+    "type": "方法",
+    "status": "v1",
+    "tags": "[合成数据, 数据生成, 不确定度, 可信度, 盲测]",
+    "updated": "2026-11-22",
+    "version": "1.0"
+   },
+   "has_fm": true,
+   "h1": "仿真数据生成与 AI 可信度",
+   "h1_count": 1,
+   "chars": 1672,
+   "cjk": 1014,
+   "units": 71,
+   "density": 42.5,
+   "unit_breakdown": {
+    "headings": 9,
+    "table_rows": 17,
+    "list_items": 3,
+    "numbers": 42,
+    "checkboxes": 0,
+    "units": 71
+   }
+  },
+  "230-工业设计仿真制造学习/05-标准/051-常用标准清单与适用边界.md": {
+   "path": "230-工业设计仿真制造学习/05-标准/051-常用标准清单与适用边界.md",
+   "basename": "051-常用标准清单与适用边界",
+   "archive": false,
+   "fm": {
+    "title": "常用标准清单与适用边界",
+    "type": "参考",
+    "status": "v1",
+    "tags": "[标准, 规范, 验收, 引用纪律]",
+    "updated": "2026-11-22",
+    "version": "1.0"
+   },
+   "has_fm": true,
+   "h1": "常用标准清单与适用边界",
+   "h1_count": 1,
+   "chars": 1928,
+   "cjk": 930,
+   "units": 103,
+   "density": 53.4,
+   "unit_breakdown": {
+    "headings": 10,
+    "table_rows": 25,
+    "list_items": 3,
+    "numbers": 65,
+    "checkboxes": 0,
+    "units": 103
+   }
+  },
+  "400-分享/02-vibe coding分享/Vibe Coding 之后_演讲稿_研究批判与优化版.md": {
+   "path": "400-分享/02-vibe coding分享/Vibe Coding 之后_演讲稿_研究批判与优化版.md",
+   "basename": "Vibe Coding 之后_演讲稿_研究批判与优化版",
+   "archive": false,
+   "fm": {},
+   "has_fm": false,
+   "h1": "Vibe Coding 之后：研究批判与 60 分钟优化讲稿",
+   "h1_count": 2,
+   "chars": 7358,
+   "cjk": 5753,
+   "units": 230,
+   "density": 31.3,
+   "unit_breakdown": {
+    "headings": 42,
+    "table_rows": 0,
+    "list_items": 3,
+    "numbers": 185,
+    "checkboxes": 0,
+    "units": 230
+   }
+  },
+  "500-模板与规范/FDE工作日志模板.md": {
+   "path": "500-模板与规范/FDE工作日志模板.md",
+   "basename": "FDE工作日志模板",
+   "archive": false,
+   "fm": {
+    "title": "{{title}}",
+    "tags": "",
+    "date": "{{date}}",
+    "created": "{{date}} {{time}}"
+   },
+   "has_fm": true,
+   "h1": "{{title}}",
+   "h1_count": 1,
+   "chars": 491,
+   "cjk": 262,
+   "units": 35,
+   "density": 71.3,
+   "unit_breakdown": {
+    "headings": 10,
+    "table_rows": 4,
+    "list_items": 18,
+    "numbers": 3,
+    "checkboxes": 3,
+    "units": 35
+   }
+  },
+  "500-模板与规范/PoC方案模板.md": {
+   "path": "500-模板与规范/PoC方案模板.md",
+   "basename": "PoC方案模板",
+   "archive": false,
+   "fm": {
+    "title": "PoC 方案模板",
+    "tags": "[模板, PoC, 售前]",
+    "status": "active",
+    "updated": "2026-10-26"
+   },
+   "has_fm": true,
+   "h1": "PoC 方案 · {{客户名称}} · {{项目名}}",
+   "h1_count": 1,
+   "chars": 1187,
+   "cjk": 632,
+   "units": 48,
+   "density": 40.4,
+   "unit_breakdown": {
+    "headings": 14,
+    "table_rows": 8,
+    "list_items": 10,
+    "numbers": 16,
+    "checkboxes": 5,
+    "units": 48
+   }
+  },
+  "500-模板与规范/失效复盘模板.md": {
+   "path": "500-模板与规范/失效复盘模板.md",
+   "basename": "失效复盘模板",
+   "archive": false,
+   "fm": {
+    "title": "失效复盘模板",
+    "tags": "[模板, 复盘, 失效分析, FMEA]",
+    "status": "active",
+    "updated": "2026-10-26"
+   },
+   "has_fm": true,
+   "h1": "失效复盘 · {{项目名}} · {{日期}}",
+   "h1_count": 1,
+   "chars": 1387,
+   "cjk": 692,
+   "units": 46,
+   "density": 33.2,
+   "unit_breakdown": {
+    "headings": 15,
+    "table_rows": 0,
+    "list_items": 9,
+    "numbers": 22,
+    "checkboxes": 4,
+    "units": 46
+   }
+  },
+  "500-模板与规范/客户档案模板.md": {
+   "path": "500-模板与规范/客户档案模板.md",
+   "basename": "客户档案模板",
+   "archive": false,
+   "fm": {
+    "title": "客户档案模板",
+    "tags": "[模板, 客户, 需求契约]",
+    "status": "active",
+    "updated": "2026-10-26"
+   },
+   "has_fm": true,
+   "h1": "客户档案 · {{客户名称}}",
+   "h1_count": 1,
+   "chars": 1533,
+   "cjk": 745,
+   "units": 56,
+   "density": 36.5,
+   "unit_breakdown": {
+    "headings": 16,
+    "table_rows": 11,
+    "list_items": 16,
+    "numbers": 13,
+    "checkboxes": 7,
+    "units": 56
+   }
+  },
+  "500-模板与规范/工作坊与赋能课模板.md": {
+   "path": "500-模板与规范/工作坊与赋能课模板.md",
+   "basename": "工作坊与赋能课模板",
+   "archive": false,
+   "fm": {
+    "title": "{{title}}",
+    "tags": "",
+    "date": "{{date}}"
+   },
+   "has_fm": true,
+   "h1": "{{title}}",
+   "h1_count": 1,
+   "chars": 1533,
+   "cjk": 803,
+   "units": 100,
+   "density": 65.2,
+   "unit_breakdown": {
+    "headings": 14,
+    "table_rows": 12,
+    "list_items": 30,
+    "numbers": 44,
+    "checkboxes": 28,
+    "units": 100
+   }
+  },
+  "500-模板与规范/模板索引.md": {
+   "path": "500-模板与规范/模板索引.md",
+   "basename": "模板索引",
+   "archive": false,
+   "fm": {
+    "title": "模板索引",
+    "tags": "[MOC, 模板]",
+    "status": "active",
+    "updated": "2026-10-26"
+   },
+   "has_fm": true,
+   "h1": "模板与规范索引",
+   "h1_count": 1,
+   "chars": 802,
+   "cjk": 335,
+   "units": 29,
+   "density": 36.2,
+   "unit_breakdown": {
+    "headings": 7,
+    "table_rows": 8,
+    "list_items": 2,
+    "numbers": 12,
+    "checkboxes": 0,
+    "units": 29
+   }
+  },
+  "500-模板与规范/100-角色作业标准/110-产品经理作业标准.md": {
+   "path": "500-模板与规范/100-角色作业标准/110-产品经理作业标准.md",
+   "basename": "110-产品经理作业标准",
+   "archive": false,
+   "fm": {
+    "title": "产品经理作业标准",
+    "tags": "[角色, 产品经理, 模板, 门禁, 500]",
+    "status": "active",
+    "updated": "2026-11-22",
+    "version": "1.0",
+    "evidence_level": "D",
+    "owner": "产品线",
+    "scope": "FEMAI 物理 AI 产品（引擎 / Loopaxis / Loopaxis-Pro / AI 算力工作盒）"
+   },
+   "has_fm": true,
+   "h1": "产品经理（PM）作业标准",
+   "h1_count": 1,
+   "chars": 2390,
+   "cjk": 1431,
+   "units": 80,
+   "density": 33.5,
+   "unit_breakdown": {
+    "headings": 12,
+    "table_rows": 15,
+    "list_items": 4,
+    "numbers": 49,
+    "checkboxes": 0,
+    "units": 80
+   }
+  },
+  "600-工作日志与记录/2026-11-12.md": {
+   "path": "600-工作日志与记录/2026-11-12.md",
+   "basename": "2026-11-12",
+   "archive": false,
+   "fm": {
+    "title": "2026-11-12",
+    "tags": "",
+    "date": "2026-11-12",
+    "created": "2026-11-12 15:04"
+   },
+   "has_fm": true,
+   "h1": "2026-11-12",
+   "h1_count": 1,
+   "chars": 492,
+   "cjk": 262,
+   "units": 38,
+   "density": 77.2,
+   "unit_breakdown": {
+    "headings": 10,
+    "table_rows": 4,
+    "list_items": 18,
+    "numbers": 6,
+    "checkboxes": 3,
+    "units": 38
+   }
+  },
+  "600-工作日志与记录/README.md": {
+   "path": "600-工作日志与记录/README.md",
+   "basename": "README",
+   "archive": false,
+   "fm": {
+    "title": "工作日志与记录",
+    "tags": "[MOC, 日志]",
+    "status": "active",
+    "updated": "2026-10-26"
+   },
+   "has_fm": true,
+   "h1": "工作日志与记录",
+   "h1_count": 1,
+   "chars": 449,
+   "cjk": 204,
+   "units": 21,
+   "density": 46.8,
+   "unit_breakdown": {
+    "headings": 5,
+    "table_rows": 1,
+    "list_items": 5,
+    "numbers": 10,
+    "checkboxes": 0,
+    "units": 21
+   }
+  },
+  "600-工作日志与记录/提示词模板.md": {
+   "path": "600-工作日志与记录/提示词模板.md",
+   "basename": "提示词模板",
+   "archive": false,
+   "fm": {
+    "title": "2026-10-28",
+    "tags": "",
+    "date": "2026-10-28",
+    "created": "2026-10-28 14:41"
+   },
+   "has_fm": true,
+   "h1": "",
+   "h1_count": 0,
+   "chars": 203,
+   "cjk": 176,
+   "units": 10,
+   "density": 49.3,
+   "unit_breakdown": {
+    "headings": 0,
+    "table_rows": 0,
+    "list_items": 4,
+    "numbers": 6,
+    "checkboxes": 0,
+    "units": 10
+   }
+  },
+  "700-清航公司项目对接情况/03-林总CEO规划/FEMAI一底三翼_终极深度调研与产品工程落地手册_2026-11-02.md": {
+   "path": "700-清航公司项目对接情况/03-林总CEO规划/FEMAI一底三翼_终极深度调研与产品工程落地手册_2026-11-02.md",
+   "basename": "FEMAI一底三翼_终极深度调研与产品工程落地手册_2026-11-02",
+   "archive": false,
+   "fm": {},
+   "has_fm": false,
+   "h1": "FEMAI「一底三翼」终极深度调研与产品/工程落地手册（2026-11-02）",
+   "h1_count": 1,
+   "chars": 18477,
+   "cjk": 9193,
+   "units": 584,
+   "density": 31.6,
+   "unit_breakdown": {
+    "headings": 22,
+    "table_rows": 47,
+    "list_items": 63,
+    "numbers": 452,
+    "checkboxes": 0,
+    "units": 584
+   }
+  },
+  "700-清航公司项目对接情况/03-林总CEO规划/官网板块/00_README.md": {
+   "path": "700-清航公司项目对接情况/03-林总CEO规划/官网板块/00_README.md",
+   "basename": "00_README",
+   "archive": false,
+   "fm": {},
+   "has_fm": false,
+   "h1": "官网「物理 AI 引擎」板块 · 交付说明",
+   "h1_count": 4,
+   "chars": 1169,
+   "cjk": 482,
+   "units": 44,
+   "density": 37.6,
+   "unit_breakdown": {
+    "headings": 10,
+    "table_rows": 2,
+    "list_items": 11,
+    "numbers": 21,
+    "checkboxes": 0,
+    "units": 44
+   }
+  },
+  "700-清航公司项目对接情况/03-林总CEO规划/官网板块/FEMAI官网_AI可发现性实施规范_v1.0.md": {
+   "path": "700-清航公司项目对接情况/03-林总CEO规划/官网板块/FEMAI官网_AI可发现性实施规范_v1.0.md",
+   "basename": "FEMAI官网_AI可发现性实施规范_v1.0",
+   "archive": false,
+   "fm": {
+    "title": "FEMAI 官网「物理 AI 引擎」板块 · AI 可发现性实施规范",
+    "version": "1.0",
+    "date": "2026-11-06",
+    "owner": "刘国亮",
+    "status": "待前端 / SEO 评审"
+   },
+   "has_fm": true,
+   "h1": "FEMAI 官网「物理 AI 引擎」板块 · AI 可发现性实施规范",
+   "h1_count": 9,
+   "chars": 12414,
+   "cjk": 3700,
+   "units": 310,
+   "density": 25.0,
+   "unit_breakdown": {
+    "headings": 59,
+    "table_rows": 45,
+    "list_items": 82,
+    "numbers": 124,
+    "checkboxes": 24,
+    "units": 310
+   }
+  },
+  "700-清航公司项目对接情况/03-林总CEO规划/官网板块/FEMAI官网_物理AI引擎板块_文案总案_v1.0.md": {
+   "path": "700-清航公司项目对接情况/03-林总CEO规划/官网板块/FEMAI官网_物理AI引擎板块_文案总案_v1.0.md",
+   "basename": "FEMAI官网_物理AI引擎板块_文案总案_v1.0",
+   "archive": false,
+   "fm": {
+    "title": "FEMAI 官网「物理 AI 引擎」板块 · 文案总案",
+    "version": "1.0",
+    "date": "2026-11-06",
+    "owner": "刘国亮",
+    "status": "待评审（市场 / 技术 / 法务）",
+    "source": ""
+   },
+   "has_fm": true,
+   "h1": "FEMAI 官网「物理 AI 引擎」板块 · 文案总案",
+   "h1_count": 1,
+   "chars": 27436,
+   "cjk": 14843,
+   "units": 771,
+   "density": 28.1,
+   "unit_breakdown": {
+    "headings": 41,
+    "table_rows": 137,
+    "list_items": 204,
+    "numbers": 389,
+    "checkboxes": 0,
+    "units": 771
+   }
+  },
+  "700-清航公司项目对接情况/公司介绍/FEMAI-销售宣传稿件-v1-2026-11-22.md": {
+   "path": "700-清航公司项目对接情况/公司介绍/FEMAI-销售宣传稿件-v1-2026-11-22.md",
+   "basename": "FEMAI-销售宣传稿件-v1-2026-11-22",
+   "archive": false,
+   "fm": {
+    "title": "FEMAI 销售宣传稿件 v1",
+    "type": "销售素材",
+    "status": "draft-for-review",
+    "source": "700-清航公司项目对接情况/公司介绍/FEMAI-公司介绍（10.30).pptx（28 页）",
+    "source_pdf": "FEMAI-公司介绍（水印).pdf（同版导出版）",
+    "tags": "[销售, 话术, FEMAI, Loopaxis, 物理AI]",
+    "updated": "2026-11-22",
+    "version": "1.0"
+   },
+   "has_fm": true,
+   "h1": "FEMAI 销售宣传稿件 v1",
+   "h1_count": 1,
+   "chars": 7590,
+   "cjk": 4559,
+   "units": 290,
+   "density": 38.2,
+   "unit_breakdown": {
+    "headings": 20,
+    "table_rows": 36,
+    "list_items": 62,
+    "numbers": 172,
+    "checkboxes": 6,
+    "units": 290
+   }
+  },
+  "700-清航公司项目对接情况/本松项目/项目体验优化点.md": {
+   "path": "700-清航公司项目对接情况/本松项目/项目体验优化点.md",
+   "basename": "项目体验优化点",
+   "archive": false,
+   "fm": {},
+   "has_fm": false,
+   "h1": "",
+   "h1_count": 0,
+   "chars": 163,
+   "cjk": 133,
+   "units": 16,
+   "density": 98.2,
+   "unit_breakdown": {
+    "headings": 0,
+    "table_rows": 0,
+    "list_items": 8,
+    "numbers": 8,
+    "checkboxes": 0,
+    "units": 16
+   }
+  }
+ }
+}

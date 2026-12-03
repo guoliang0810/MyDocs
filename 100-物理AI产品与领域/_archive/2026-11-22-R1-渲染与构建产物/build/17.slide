@@ -1,0 +1,84 @@
+<Slide style={{
+    width: '1280px',
+    height: '720px',
+    padding: '56px 60px',
+    background: '#FFFFFF',
+    flexDirection: 'column',
+    gap: '20px',
+}}>
+    <Box style={{ flexDirection: 'column', gap: '12px' }}>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: '12px' }}>
+            <Box style={{ width: '30px', height: '30px', background: '#193B5B', borderRadius: '3px', justifyContent: 'center', alignItems: 'center' }}>
+                <Text style={{ fontSize: '15px', fontWeight: 'bold', color: '#FFFFFF' }}>02</Text>
+            </Box>
+            <Text style={{ fontSize: '30px', fontWeight: 'bold', color: '#193B5B', lineHeight: '1.25', flex: '1' }}>
+                JD 中的闭环表述频次，与签字凭证
+            </Text>
+        </Box>
+        <Box style={{ height: '1px', background: '#E7ECF0', width: '100%' }} />
+    </Box>
+    <Box style={{ flexDirection: 'row', gap: '22px', flex: '1' }}>
+        <Box style={{ flex: '1', flexDirection: 'column', gap: '12px' }}>
+                <Text style={{ fontSize: '17px', color: '#242D36', fontWeight: 'bold', lineHeight: '1.5' }}>
+                    甲方 JD 的四类表述
+                </Text>            <Box style={{ flexDirection: 'column', gap: '9px', padding: '16px', background: '#FFFFFF', border: '1px solid #D5D9DF', borderRadius: '6px' }}>
+                <Text style={{ fontSize: '16px', fontWeight: 'bold', color: '#7896B2', lineHeight: '1.4' }}>
+                    原文摘录
+                </Text>
+            <Box style={{ flexDirection: 'column', gap: '7px' }}>
+                <Box style={{ flexDirection: 'row', gap: '9px', alignItems: 'flex-start' }}>
+                    <Box style={{ width: '5px', height: '5px', background: '#7896B2', marginTop: '8px', borderRadius: '3px' }} />
+                    <Text style={{ fontSize: '15px', color: '#5B6B7B', lineHeight: '1.5', flex: '1' }}>「形成仿真-实测闭环迭代」</Text>
+                </Box>                <Box style={{ flexDirection: 'row', gap: '9px', alignItems: 'flex-start' }}>
+                    <Box style={{ width: '5px', height: '5px', background: '#7896B2', marginTop: '8px', borderRadius: '3px' }} />
+                    <Text style={{ fontSize: '15px', color: '#5B6B7B', lineHeight: '1.5', flex: '1' }}>「根据测试结果校正仿真模型」</Text>
+                </Box>                <Box style={{ flexDirection: 'row', gap: '9px', alignItems: 'flex-start' }}>
+                    <Box style={{ width: '5px', height: '5px', background: '#7896B2', marginTop: '8px', borderRadius: '3px' }} />
+                    <Text style={{ fontSize: '15px', color: '#5B6B7B', lineHeight: '1.5', flex: '1' }}>「对比仿真与实测数据，修正仿真模型」</Text>
+                </Box>                <Box style={{ flexDirection: 'row', gap: '9px', alignItems: 'flex-start' }}>
+                    <Box style={{ width: '5px', height: '5px', background: '#7896B2', marginTop: '8px', borderRadius: '3px' }} />
+                    <Text style={{ fontSize: '15px', color: '#5B6B7B', lineHeight: '1.5', flex: '1' }}>「仿真+测试双轮驱动」</Text>
+                </Box>            </Box>
+            </Box>                <Text style={{ fontSize: '16px', color: '#242D36', fontWeight: 'bold', lineHeight: '1.5' }}>
+                    ★ 产品单位为<b style="color:#B07D1F">仿真→实测→模型修正的闭环工作流</b>；该闭环为一维表格方法原理上不具备。
+                </Text>
+        </Box>
+        <Box style={{ flex: '1', flexDirection: 'column', gap: '12px' }}>
+            <Box style={{ flexDirection: 'column', gap: '9px', padding: '16px', background: '#FFFFFF', border: '1px solid #D5D9DF', borderRadius: '6px' }}>
+                <Text style={{ fontSize: '16px', fontWeight: 'bold', color: '#B07D1F', lineHeight: '1.4' }}>
+                    签字凭证：一份工程师自创的附件
+                </Text>
+                <Text style={{ fontSize: '15px', color: '#242D36', fontWeight: 'bold', lineHeight: '1.5' }}>
+                    「任何热仿真报告，必须附带一份<b style="color:#B07D1F">《参数真实性声明》</b>……这份声明，比仿真云图本身更有价值。」
+                </Text>
+            </Box>            <Box style={{ flexDirection: 'column', gap: '9px', padding: '16px', background: '#FFFFFF', border: '1px dashed #D8C0C0', borderRadius: '6px' }}>
+                <Text style={{ fontSize: '16px', fontWeight: 'bold', color: '#8A1E1E', lineHeight: '1.4' }}>
+                    同一来源披露的两个数
+                </Text>
+            <Box style={{ flexDirection: 'column', gap: '7px' }}>
+                <Box style={{ flexDirection: 'row', gap: '9px', alignItems: 'flex-start' }}>
+                    <Box style={{ width: '5px', height: '5px', background: '#7896B2', marginTop: '8px', borderRadius: '3px' }} />
+                    <Text style={{ fontSize: '15px', color: '#5B6B7B', lineHeight: '1.5', flex: '1' }}>Rθsa 标称 <b>0.35 ℃/W</b></Text>
+                </Box>                <Box style={{ flexDirection: 'row', gap: '9px', alignItems: 'flex-start' }}>
+                    <Box style={{ width: '5px', height: '5px', background: '#7896B2', marginTop: '8px', borderRadius: '3px' }} />
+                    <Text style={{ fontSize: '15px', color: '#5B6B7B', lineHeight: '1.5', flex: '1' }}>整机实测 <b style="color:#8A1E1E">1.8 ℃/W</b></Text>
+                </Box>                <Box style={{ flexDirection: 'row', gap: '9px', alignItems: 'flex-start' }}>
+                    <Box style={{ width: '5px', height: '5px', background: '#7896B2', marginTop: '8px', borderRadius: '3px' }} />
+                    <Text style={{ fontSize: '15px', color: '#5B6B7B', lineHeight: '1.5', flex: '1' }}>★ <b>相差 5.1 倍</b></Text>
+                </Box>            </Box>
+            </Box>            <Box style={{ flexDirection: 'column', gap: '9px', padding: '16px', background: '#FFFFFF', border: '1px solid #D5D9DF', borderRadius: '6px' }}>
+                <Text style={{ fontSize: '16px', fontWeight: 'bold', color: '#2F6B4F', lineHeight: '1.4' }}>
+                    交付物含可追溯不确定度边界（GB/T 8446.2 要求 Rth=X.XX±UK/W）
+                </Text>
+                <Text style={{ fontSize: '14px', color: '#5B6B7B', fontWeight: 'normal', lineHeight: '1.5' }}>
+                    TCL 寻源公告亦要求「自动校准 + 不确定性分析」—— 有明文出处。
+                </Text>
+            </Box>
+        </Box>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: '60px', right: '60px', bottom: '26px', flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+        <Text style={{ fontSize: '13px', color: '#8A97A5' }}>一手来源：JD 原文 + 工程师一手自述 ｜ 讲稿 2.3 · 1分40秒</Text>
+        <Text style={{ fontSize: '13px', color: '#8A97A5' }}>17 / 36</Text>
+    </Box>
+</Slide>

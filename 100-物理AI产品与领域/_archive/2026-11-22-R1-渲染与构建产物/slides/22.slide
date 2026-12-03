@@ -1,0 +1,76 @@
+<Slide style={{
+    width: '1280px',
+    height: '720px',
+    padding: '56px 60px',
+    background: '#FFFFFF',
+    flexDirection: 'column',
+    gap: '20px',
+}}>
+    <Box style={{ flexDirection: 'column', gap: '12px' }}>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: '12px' }}>
+            <Box style={{ width: '30px', height: '30px', background: '#193B5B', borderRadius: '3px', justifyContent: 'center', alignItems: 'center' }}>
+                <Text style={{ fontSize: '15px', fontWeight: 'bold', color: '#FFFFFF' }}>04</Text>
+            </Box>
+            <Text style={{ fontSize: '30px', fontWeight: 'bold', color: '#193B5B', lineHeight: '1.25', flex: '1' }}>
+                TCL 寻源公告：能力项要求与资质门槛对照
+            </Text>
+        </Box>
+        <Box style={{ height: '1px', background: '#E7ECF0', width: '100%' }} />
+    </Box>
+    <Box style={{ flexDirection: 'row', gap: '22px', flex: '1' }}>
+        <Box style={{ flex: '1.25', flexDirection: 'column', gap: '12px' }}>
+                <Text style={{ fontSize: '15px', color: '#242D36', fontWeight: 'bold', lineHeight: '1.5' }}>
+                    TCL（茂佳科技）2026-03-19 寻源公告 — 国内最完整的一份「热仿真客户验收标准清单」
+                </Text>            <Table
+                style={{ width: '100%', height: '200px' }}
+                defaultTextStyle={{ fontSize: '14px', textAlign: 'left', color: '#242D36' }}
+                defaultCellStyle={{
+                    border: {
+                        left: { width: 1, color: '#E7ECF0' },
+                        right: { width: 1, color: '#E7ECF0' },
+                        top: { width: 1, color: '#E7ECF0' },
+                        bottom: { width: 1, color: '#E7ECF0' },
+                    },
+                    padding: '8px 12px',
+                    verticalAlign: 'middle',
+                }}
+                columnWidths={[2.6, 1.6]}
+                cells={[[{"text": "客户要的能力", "textStyle": {"bold": true, "color": "#FFFFFF"}, "cellStyle": {"background": {"color": "#193B5B"}}}, {"text": "我们的状态", "textStyle": {"bold": true, "color": "#FFFFFF"}, "cellStyle": {"background": {"color": "#193B5B"}}}], [{"text": "全尺度热分析（芯片→板级→整机→环境）", "textStyle": {}, "cellStyle": {}}, {"text": "部分", "textStyle": {}, "cellStyle": {}}], [{"text": "ECAD / MCAD 双向接口", "textStyle": {}, "cellStyle": {}}, {"text": "部分", "textStyle": {}, "cellStyle": {}}], [{"text": "SmartParts 参数化库", "textStyle": {}, "cellStyle": {}}, {"text": "部分", "textStyle": {}, "cellStyle": {}}], [{"text": "★ 与热测试数据自动校准接口 + 不确定性分析", "textStyle": {}, "cellStyle": {}}, {"text": "我们有，且不公开", "textStyle": {}, "cellStyle": {}}], [{"text": "VBA / Python 脚本", "textStyle": {}, "cellStyle": {}}, {"text": "有", "textStyle": {}, "cellStyle": {}}]]}
+            />                <Text style={{ fontSize: '13px', color: '#8A97A5', fontWeight: 'normal', lineHeight: '1.5' }}>
+                    一手来源：MOKA 公众号寻源公告
+                </Text>
+        </Box>
+        <Box style={{ flex: '1', flexDirection: 'column', gap: '12px' }}>
+            <Box style={{ flexDirection: 'column', gap: '9px', padding: '16px', background: '#FFFFFF', border: '1px dashed #D8C0C0', borderRadius: '6px' }}>
+                <Text style={{ fontSize: '16px', fontWeight: 'bold', color: '#8A1E1E', lineHeight: '1.4' }}>
+                    资质门槛三项与我们的状态
+                </Text>
+            <Box style={{ flexDirection: 'column', gap: '7px' }}>
+                <Box style={{ flexDirection: 'row', gap: '9px', alignItems: 'flex-start' }}>
+                    <Box style={{ width: '5px', height: '5px', background: '#7896B2', marginTop: '8px', borderRadius: '3px' }} />
+                    <Text style={{ fontSize: '14px', color: '#5B6B7B', lineHeight: '1.5', flex: '1' }}>Siemens DISW 授权代理商</Text>
+                </Box>                <Box style={{ flexDirection: 'row', gap: '9px', alignItems: 'flex-start' }}>
+                    <Box style={{ width: '5px', height: '5px', background: '#7896B2', marginTop: '8px', borderRadius: '3px' }} />
+                    <Text style={{ fontSize: '14px', color: '#5B6B7B', lineHeight: '1.5', flex: '1' }}>近 3 年同行业销售及实施案例</Text>
+                </Box>                <Box style={{ flexDirection: 'row', gap: '9px', alignItems: 'flex-start' }}>
+                    <Box style={{ width: '5px', height: '5px', background: '#7896B2', marginTop: '8px', borderRadius: '3px' }} />
+                    <Text style={{ fontSize: '14px', color: '#5B6B7B', lineHeight: '1.5', flex: '1' }}>CAE 技术工程师团队 + 现场培训</Text>
+                </Box>            </Box>                <Text style={{ fontSize: '15px', color: '#8A1E1E', fontWeight: 'bold', lineHeight: '1.5' }}>
+                    → 直客模式在头部客户处走不通
+                </Text>
+            </Box>            <Box style={{ flexDirection: 'column', gap: '9px', padding: '16px', background: '#193B5B', border: '1px solid #D5D9DF', borderRadius: '6px' }}>
+                <Text style={{ fontSize: '16px', fontWeight: 'bold', color: '#FFFFFF', lineHeight: '1.4' }}>
+                    能力对位
+                </Text>
+                <Text style={{ fontSize: '15px', color: '#242D36', fontWeight: 'bold', lineHeight: '1.5' }}>
+                    Flotherm / Icepak 覆盖<b>「算得准」</b>；招标另列<b style="color:#B07D1F">「自动校准 + 不确定性分析」</b>项。<br />★ 该项即我们的能力对位项。
+                </Text>
+            </Box>
+        </Box>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: '60px', right: '60px', bottom: '26px', flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+        <Text style={{ fontSize: '13px', color: '#8A97A5' }}>一手来源：TCL 寻源公告原文 ｜ 讲稿 4.1–4.2 · 3分30秒</Text>
+        <Text style={{ fontSize: '13px', color: '#8A97A5' }}>22 / 29</Text>
+    </Box>
+</Slide>

@@ -1,0 +1,98 @@
+<Slide style={{
+    width: '1280px',
+    height: '720px',
+    padding: '56px 60px',
+    background: '#FFFFFF',
+    flexDirection: 'column',
+    gap: '20px',
+}}>
+    <Box style={{ flexDirection: 'column', gap: '12px' }}>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: '12px' }}>
+            <Box style={{ width: '30px', height: '30px', background: '#193B5B', borderRadius: '3px', justifyContent: 'center', alignItems: 'center' }}>
+                <Text style={{ fontSize: '15px', fontWeight: 'bold', color: '#FFFFFF' }}>04</Text>
+            </Box>
+            <Text style={{ fontSize: '30px', fontWeight: 'bold', color: '#193B5B', lineHeight: '1.25', flex: '1' }}>
+                工程师上手成本基线 —— 从零到能出报告，周期 6–12 个月
+            </Text>
+        </Box>
+        <Box style={{ height: '1px', background: '#E7ECF0', width: '100%' }} />
+    </Box>
+
+    <Box style={{ flexDirection: 'column', gap: '12px', flex: '1' }}>
+        <Table
+            style={{ width: '100%', height: '262px' }}
+            defaultTextStyle={{ fontSize: '12px', textAlign: 'left', color: '#242D36' }}
+            defaultCellStyle={{
+                border: {
+                    left: { width: 1, color: '#E7ECF0' },
+                    right: { width: 1, color: '#E7ECF0' },
+                    top: { width: 1, color: '#E7ECF0' },
+                    bottom: { width: 1, color: '#E7ECF0' },
+                },
+                padding: '7px 11px',
+                verticalAlign: 'middle',
+            }}
+            columnWidths={[1.7, 4.0, 1.9]}
+            cells={[
+                [
+                    { text: '路径', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#193B5B' } } },
+                    { text: '周期 / 步数', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#193B5B' } } },
+                    { text: '逐字证据', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#193B5B' } } },
+                ],
+                [
+                    { text: '中国工程师自述六阶段路径' },
+                    { text: '基础入门 1–2 月 → 工具学习 2–3 月 → 选型 2–3 月 → 设计实践 3–4 月 → 测量验证 2–3 月 → 项目实战 6–12 月' },
+                    { text: '《资深硬件专家修炼手册：热设计篇》' },
+                ],
+                [
+                    { text: 'Icepak 系统课' },
+                    { text: '177 讲 / 总时长 1 天 10 小时 55 分 / 播放 100232 / 学员超 1000 人' },
+                    { text: '陈继良《从零开始学散热》' },
+                ],
+                [
+                    { text: 'Icepak 速成课' },
+                    { text: '6 讲 / 1 小时 37 分（热设计→自然对流→热辐射→瞬态→网格→优化）' },
+                    { text: '仿真秀' },
+                ],
+                [
+                    { text: 'Simdroid 企业内部落地' },
+                    { text: '两天集中培训 + 十多名工程师 + 核心熟练 3–4 周' },
+                    { text: '江海电容访谈' },
+                ],
+                [
+                    { text: 'Flotherm 单点实操课' },
+                    { text: '90 分钟 / 课（4 门专题）' },
+                    { text: '莱歌数字' },
+                ],
+                [
+                    { text: 'OpenFOAM' },
+                    { text: '操作流程 1–2 个月 + 撸工具程序 1 个月；「急活还是省省好了，商业软件是最佳选择」' },
+                    { text: '析模界' },
+                ],
+            ]}
+        />
+        <Box style={{ flexDirection: 'row', gap: '18px', flex: '1' }}>
+            <Box style={{ flex: '1', flexDirection: 'column', gap: '8px', padding: '15px', border: '1px solid #D5D9DF', borderRadius: '6px' }}>
+                <Text style={{ fontSize: '14px', fontWeight: 'bold', color: '#242D36' }}>
+                    ⭐ 行业自建的可用性基线
+                </Text>
+                <Text style={{ fontSize: '12px', color: '#5B6B7B', lineHeight: '1.5' }}>
+                    入门 → 能出报告 = 6–12 个月。这是客户预算周期与采购周期的物理下限 —— 也是我们任何产品形态的时间约束。
+                </Text>
+            </Box>
+            <Box style={{ flex: '1', flexDirection: 'column', gap: '8px', padding: '15px', border: '1px dashed #C3CDD6', borderRadius: '6px' }}>
+                <Text style={{ fontSize: '14px', fontWeight: 'bold', color: '#B07D1F' }}>
+                    ⭐ 反过来的机会
+                </Text>
+                <Text style={{ fontSize: '12px', color: '#5B6B7B', lineHeight: '1.5' }}>
+                    Simdroid 的落地方式被市场验证过：两天集中培训 + 十多名工程师 + 3–4 周熟练 + 不同工程师结果大差不差（精度不依赖「高手」）。这是国产软件唯一被验证过的落地模型 —— 也是我们的产品设计约束。
+                </Text>
+            </Box>
+        </Box>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: '60px', right: '60px', bottom: '26px', flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+        <Text style={{ fontSize: '13px', color: '#8A97A5' }}>一手来源：取证4 E 段（逐字）｜ 讲稿 五 · 1分30秒</Text>
+        <Text style={{ fontSize: '13px', color: '#8A97A5' }}>@@PG@@ / @@TOTAL@@</Text>
+    </Box>
+</Slide>

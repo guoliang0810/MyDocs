@@ -1,0 +1,90 @@
+<Slide style={{
+    width: '1280px',
+    height: '720px',
+    padding: '56px 60px',
+    background: '#FFFFFF',
+    flexDirection: 'column',
+    gap: '20px',
+}}>
+    <Box style={{ flexDirection: 'column', gap: '12px' }}>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: '12px' }}>
+            <Box style={{ width: '30px', height: '30px', background: '#193B5B', borderRadius: '3px', justifyContent: 'center', alignItems: 'center' }}>
+                <Text style={{ fontSize: '15px', fontWeight: 'bold', color: '#FFFFFF' }}>05</Text>
+            </Box>
+            <Text style={{ fontSize: '30px', fontWeight: 'bold', color: '#193B5B', lineHeight: '1.25', flex: '1' }}>
+                产品定义对标：k=0.5 与商品化材料区间
+            </Text>
+        </Box>
+        <Box style={{ height: '1px', background: '#E7ECF0', width: '100%' }} />
+    </Box>
+    <Box style={{ flexDirection: 'row', gap: '22px', flex: '1' }}>
+        <Box style={{ flex: '1.15', flexDirection: 'column', gap: '12px' }}>
+            <Box style={{ flexDirection: 'column', gap: '9px', padding: '16px', background: '#FFFFFF', border: '1px solid #D5D9DF', borderRadius: '6px' }}>
+                <Text style={{ fontSize: '16px', fontWeight: 'bold', color: '#8A1E1E', lineHeight: '1.4' }}>
+                    我们的对外 k 值：0.5 W/(m·K)
+                </Text>
+                <Text style={{ fontSize: '15px', color: '#242D36', fontWeight: 'normal', lineHeight: '1.5' }}>
+                    这个数落在<b>未改性聚合物基体</b>的水平 — 传统聚合物基体本征导热系数 0.1–0.5，本质是热绝缘体。
+                </Text>
+            </Box>            <Table
+                style={{ width: '100%', height: '165px' }}
+                defaultTextStyle={{ fontSize: '14px', textAlign: 'left', color: '#242D36' }}
+                defaultCellStyle={{
+                    border: {
+                        left: { width: 1, color: '#E7ECF0' },
+                        right: { width: 1, color: '#E7ECF0' },
+                        top: { width: 1, color: '#E7ECF0' },
+                        bottom: { width: 1, color: '#E7ECF0' },
+                    },
+                    padding: '8px 12px',
+                    verticalAlign: 'middle',
+                }}
+                columnWidths={[2.4, 1.9, 1.2]}
+                cells={[[{"text": "类型", "textStyle": {"bold": true, "color": "#FFFFFF"}, "cellStyle": {"background": {"color": "#193B5B"}}}, {"text": "导热系数 W/(m·K)", "textStyle": {"bold": true, "color": "#FFFFFF"}, "cellStyle": {"background": {"color": "#193B5B"}}}, {"text": "", "textStyle": {"bold": true, "color": "#FFFFFF"}, "cellStyle": {"background": {"color": "#193B5B"}}}], [{"text": "传统聚合物基体", "textStyle": {}, "cellStyle": {}}, {"text": "0.1–0.5", "textStyle": {}, "cellStyle": {}}, {"text": "★ 我们在这", "textStyle": {}, "cellStyle": {}}], [{"text": "绝缘型商品化（Al₂O₃/BN/AlN）", "textStyle": {}, "cellStyle": {}}, {"text": "1.0–5.0，顶尖复配 8–10", "textStyle": {}, "cellStyle": {}}, {"text": "客户已在用", "textStyle": {}, "cellStyle": {}}], [{"text": "导电型（石墨/CNT/金属粉）", "textStyle": {}, "cellStyle": {}}, {"text": "5–20", "textStyle": {}, "cellStyle": {}}, {"text": "客户已在用", "textStyle": {}, "cellStyle": {}}]]}
+            />            <Box style={{ flexDirection: 'column', gap: '9px', padding: '16px', background: '#FFFFFF', border: '1px solid #D5D9DF', borderRadius: '6px' }}>
+                <Text style={{ fontSize: '16px', fontWeight: 'bold', color: '#7896B2', lineHeight: '1.4' }}>
+                    技术长文直接点名了这个错误
+                </Text>
+                <Text style={{ fontSize: '14px', color: '#242D36', fontWeight: 'normal', lineHeight: '1.5' }}>
+                    「把填料本征 λ（AlN 170–320）直接写成导热塑料可达值」是概念混淆。
+                </Text>
+            </Box>
+        </Box>
+        <Box style={{ flex: '1', flexDirection: 'column', gap: '12px' }}>
+            <Box style={{ flexDirection: 'column', gap: '9px', padding: '16px', background: '#FFFFFF', border: '1px solid #D5D9DF', borderRadius: '6px' }}>
+                <Text style={{ fontSize: '16px', fontWeight: 'bold', color: '#B07D1F', lineHeight: '1.4' }}>
+                    定义层差异
+                </Text>
+                <Text style={{ fontSize: '15px', color: '#242D36', fontWeight: 'bold', lineHeight: '1.5' }}>
+                    k=0.5 落在未改性基体区间；客户实际命题为<b style="color:#B07D1F">「导热塑料能否替掉压铸铝」</b>。
+                </Text>
+            </Box>            <Box style={{ flexDirection: 'column', gap: '9px', padding: '16px', background: '#FFFFFF', border: '1px solid #D5D9DF', borderRadius: '6px' }}>
+                <Text style={{ fontSize: '16px', fontWeight: 'bold', color: '#2F6B4F', lineHeight: '1.4' }}>
+                    客户量产对标数字
+                </Text>
+                <Text style={{ fontSize: '18px', color: '#242D36', fontWeight: 'bold', lineHeight: '1.5' }}>
+                    替换压铸铝后常温温升仅增加 <b style="color:#B07D1F">3.3 ℃</b>、重量降 <b style="color:#B07D1F">30%</b>
+                </Text>                <Text style={{ fontSize: '13px', color: '#5B6B7B', fontWeight: 'normal', lineHeight: '1.5' }}>
+                    ★ 作为验收标准原型：在客户自身工况下算出 3.3℃ 与 30%，且可签字。（🟡 单点来源，需一手验证）
+                </Text>
+            </Box>            <Box style={{ flexDirection: 'column', gap: '9px', padding: '16px', background: '#FFFFFF', border: '1px solid #D5D9DF', borderRadius: '6px' }}>
+                <Text style={{ fontSize: '16px', fontWeight: 'bold', color: '#193B5B', lineHeight: '1.4' }}>
+                    两项指标判断
+                </Text>
+            <Box style={{ flexDirection: 'column', gap: '7px' }}>
+                <Box style={{ flexDirection: 'row', gap: '9px', alignItems: 'flex-start' }}>
+                    <Box style={{ width: '5px', height: '5px', background: '#7896B2', marginTop: '8px', borderRadius: '3px' }} />
+                    <Text style={{ fontSize: '14px', color: '#5B6B7B', lineHeight: '1.5', flex: '1' }}><b>主指标</b> — 离散决策场景适用<b>设计决策翻转率</b>，非 L2 相对误差</Text>
+                </Box>                <Box style={{ flexDirection: 'row', gap: '9px', alignItems: 'flex-start' }}>
+                    <Box style={{ width: '5px', height: '5px', background: '#7896B2', marginTop: '8px', borderRadius: '3px' }} />
+                    <Text style={{ fontSize: '14px', color: '#5B6B7B', lineHeight: '1.5', flex: '1' }}><b>成本结构</b> — 散热件成本：原材料 60–65%、制造 25–30%、研发 10–15%</Text>
+                </Box>            </Box>
+            </Box>
+        </Box>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: '60px', right: '60px', bottom: '26px', flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+        <Text style={{ fontSize: '13px', color: '#8A97A5' }}>一手来源：技术长文 + 客户量产对标数 ｜ 讲稿 5.1 · 2分30秒</Text>
+        <Text style={{ fontSize: '13px', color: '#8A97A5' }}>24 / 29</Text>
+    </Box>
+</Slide>

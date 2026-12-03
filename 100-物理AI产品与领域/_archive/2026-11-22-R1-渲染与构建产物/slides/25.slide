@@ -1,0 +1,72 @@
+<Slide style={{
+    width: '1280px',
+    height: '720px',
+    padding: '56px 60px',
+    background: '#FFFFFF',
+    flexDirection: 'column',
+    gap: '20px',
+}}>
+    <Box style={{ flexDirection: 'column', gap: '12px' }}>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: '12px' }}>
+            <Box style={{ width: '30px', height: '30px', background: '#193B5B', borderRadius: '3px', justifyContent: 'center', alignItems: 'center' }}>
+                <Text style={{ fontSize: '15px', fontWeight: 'bold', color: '#FFFFFF' }}>05</Text>
+            </Box>
+            <Text style={{ fontSize: '30px', fontWeight: 'bold', color: '#193B5B', lineHeight: '1.25', flex: '1' }}>
+                三层能力对照与三项支持证据
+            </Text>
+        </Box>
+        <Box style={{ height: '1px', background: '#E7ECF0', width: '100%' }} />
+    </Box>
+    <Box style={{ flexDirection: 'column', gap: '14px', flex: '1' }}>
+            <Table
+                style={{ width: '100%', height: '175px' }}
+                defaultTextStyle={{ fontSize: '15px', textAlign: 'left', color: '#242D36' }}
+                defaultCellStyle={{
+                    border: {
+                        left: { width: 1, color: '#E7ECF0' },
+                        right: { width: 1, color: '#E7ECF0' },
+                        top: { width: 1, color: '#E7ECF0' },
+                        bottom: { width: 1, color: '#E7ECF0' },
+                    },
+                    padding: '8px 12px',
+                    verticalAlign: 'middle',
+                }}
+                columnWidths={[1.2, 1.9, 3.4]}
+                cells={[[{"text": "层次", "textStyle": {"bold": true, "color": "#FFFFFF"}, "cellStyle": {"background": {"color": "#193B5B"}}}, {"text": "谁在做", "textStyle": {"bold": true, "color": "#FFFFFF"}, "cellStyle": {"background": {"color": "#193B5B"}}}, {"text": "我们的位置", "textStyle": {"bold": true, "color": "#FFFFFF"}, "cellStyle": {"background": {"color": "#193B5B"}}}], [{"text": "算得快", "textStyle": {}, "cellStyle": {}}, {"text": "云、GPU、并行调度", "textStyle": {}, "cellStyle": {}}, {"text": "❌ 不是我们的战场", "textStyle": {}, "cellStyle": {}}], [{"text": "算得准", "textStyle": {}, "cellStyle": {}}, {"text": "Flotherm、Icepak、Ansys", "textStyle": {}, "cellStyle": {}}, {"text": "❌ 四重锁死：工具习惯 + 生态集成 + 代理商体系 + 存量模型库", "textStyle": {}, "cellStyle": {}}], [{"text": "★ 算完敢签字", "textStyle": {}, "cellStyle": {}}, {"text": "没人系统性做", "textStyle": {}, "cellStyle": {}}, {"text": "✅ 我们的位置", "textStyle": {}, "cellStyle": {}}]]}
+            />
+        <Box style={{ flexDirection: 'row', gap: '20px', flex: '1' }}>
+            <Box style={{ flex: '1', flexDirection: 'column', gap: '11px', padding: '18px', background: '#193B5B', borderRadius: '6px' }}>
+                                <Text style={{ fontSize: '17px', color: '#FFFFFF', fontWeight: 'bold', lineHeight: '1.5' }}>
+                    ★ 能力分层的收敛点
+                </Text>}
+                                <Text style={{ fontSize: '15px', color: '#C6D5E2', fontWeight: 'normal', lineHeight: '1.5' }}>
+                    「算得快」属云厂商；「算得准」属专业 CAE；<b style="color:#F0C060">「算完敢签字」位于两者之间，现有公开资料未见系统占位</b>。
+                </Text>}
+            </Box>
+            <Box style={{ flex: '1', flexDirection: 'column', gap: '10px', padding: '18px', border: '1px solid #D5D9DF', borderRadius: '6px' }}>
+                                <Text style={{ fontSize: '15px', color: '#242D36', fontWeight: 'bold', lineHeight: '1.5' }}>
+                    三项支持证据
+                </Text>}
+                            <Box style={{ flexDirection: 'column', gap: '7px' }}>
+                <Box style={{ flexDirection: 'row', gap: '9px', alignItems: 'flex-start' }}>
+                    <Box style={{ width: '5px', height: '5px', background: '#7896B2', marginTop: '8px', borderRadius: '3px' }} />
+                    <Text style={{ fontSize: '14px', color: '#5B6B7B', lineHeight: '1.5', flex: '1' }}>71.8% JD <b>零脚本要求</b> —— 需求指向可信结论</Text>
+                </Box>                <Box style={{ flexDirection: 'row', gap: '9px', alignItems: 'flex-start' }}>
+                    <Box style={{ width: '5px', height: '5px', background: '#7896B2', marginTop: '8px', borderRadius: '3px' }} />
+                    <Text style={{ fontSize: '14px', color: '#5B6B7B', lineHeight: '1.5', flex: '1' }}>TCL 招标点名<b>「自动校准 + 不确定性分析」</b> —— 有明文出处</Text>
+                </Box>                <Box style={{ flexDirection: 'row', gap: '9px', alignItems: 'flex-start' }}>
+                    <Box style={{ width: '5px', height: '5px', background: '#7896B2', marginTop: '8px', borderRadius: '3px' }} />
+                    <Text style={{ fontSize: '14px', color: '#5B6B7B', lineHeight: '1.5', flex: '1' }}>《参数真实性声明》<b>比云图更有价值</b> —— 一手工程师表述</Text>
+                </Box>            </Box>}
+                                <Text style={{ fontSize: '15px', color: '#B07D1F', fontWeight: 'bold', lineHeight: '1.5' }}>
+                    ★ 产品形态 = 带不确定度边界的热设计决策包
+                </Text>}
+            </Box>
+        </Box>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: '60px', right: '60px', bottom: '26px', flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+        <Text style={{ fontSize: '13px', color: '#8A97A5' }}>本页为讲稿 5.2 的收敛页 ｜ 无新增数据</Text>
+        <Text style={{ fontSize: '13px', color: '#8A97A5' }}>25 / 29</Text>
+    </Box>
+</Slide>

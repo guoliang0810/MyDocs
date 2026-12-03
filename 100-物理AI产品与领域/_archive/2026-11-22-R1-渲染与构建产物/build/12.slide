@@ -1,0 +1,74 @@
+<Slide style={{
+    width: '1280px',
+    height: '720px',
+    padding: '56px 60px',
+    background: '#FFFFFF',
+    flexDirection: 'column',
+    gap: '20px',
+}}>
+    <Box style={{ flexDirection: 'column', gap: '12px' }}>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: '12px' }}>
+            <Box style={{ width: '30px', height: '30px', background: '#193B5B', borderRadius: '3px', justifyContent: 'center', alignItems: 'center' }}>
+                <Text style={{ fontSize: '15px', fontWeight: 'bold', color: '#FFFFFF' }}>01</Text>
+            </Box>
+            <Text style={{ fontSize: '30px', fontWeight: 'bold', color: '#193B5B', lineHeight: '1.25', flex: '1' }}>
+                自查纠错三项：占比不可用 / 政策误传 / 客户分类错误
+            </Text>
+        </Box>
+        <Box style={{ height: '1px', background: '#E7ECF0', width: '100%' }} />
+    </Box>
+    <Box style={{ flexDirection: 'row', gap: '20px', flex: '1' }}>
+        <Box style={{ flex: '1', flexDirection: 'column', gap: '11px' }}>
+                <Text style={{ fontSize: '16px', color: '#242D36', fontWeight: 'bold', lineHeight: '1.5' }}>
+                    ① A 股「液冷收入占比」基本不能用
+                </Text>
+            <Table
+                style={{ width: '100%', height: '200px' }}
+                defaultTextStyle={{ fontSize: '14px', textAlign: 'left', color: '#242D36' }}
+                defaultCellStyle={{
+                    border: {
+                        left: { width: 1, color: '#E7ECF0' },
+                        right: { width: 1, color: '#E7ECF0' },
+                        top: { width: 1, color: '#E7ECF0' },
+                        bottom: { width: 1, color: '#E7ECF0' },
+                    },
+                    padding: '8px 12px',
+                    verticalAlign: 'middle',
+                }}
+                columnWidths={[1.2, 1.4, 2.6]}
+                cells={[[{"text": "标的", "textStyle": {"bold": true, "color": "#FFFFFF"}, "cellStyle": {"background": {"color": "#193B5B"}}}, {"text": "被广泛引用", "textStyle": {"bold": true, "color": "#FFFFFF"}, "cellStyle": {"background": {"color": "#193B5B"}}}, {"text": "真实口径", "textStyle": {"bold": true, "color": "#FFFFFF"}, "cellStyle": {"background": {"color": "#193B5B"}}}], [{"text": "科创新源 300731", "textStyle": {}, "cellStyle": {}}, {"text": "创源智热 +1,239.27%", "textStyle": {}, "cellStyle": {}}, {"text": "742.28 万元，占营收 1.44%；当期净利 −567.94 万", "textStyle": {}, "cellStyle": {}}], [{"text": "鸿富瀚 301086", "textStyle": {}, "cellStyle": {}}, {"text": "散热产品 18.3%", "textStyle": {}, "cellStyle": {}}, {"text": "含热管/VC/风冷，冷板未单列；1.85 亿是含税订单额", "textStyle": {}, "cellStyle": {}}], [{"text": "高澜股份 300499", "textStyle": {}, "cellStyle": {}}, {"text": "热管理 42.57%", "textStyle": {}, "cellStyle": {}}, {"text": "含储能，非纯数据中心液冷；毛利率仅 11.83%", "textStyle": {}, "cellStyle": {}}], [{"text": "思泉新材 301489", "textStyle": {}, "cellStyle": {}}, {"text": "—", "textStyle": {}, "cellStyle": {}}, {"text": "完全未披露", "textStyle": {}, "cellStyle": {}}]]}
+            />
+                <Text style={{ fontSize: '14px', color: '#8A1E1E', fontWeight: 'bold', lineHeight: '1.5' }}>
+                    ★ A 股仅 1 家可算出真实液冷收入占比，为 1.44%，当期净利为负
+                </Text>
+        </Box>
+        <Box style={{ flex: '1', flexDirection: 'column', gap: '11px' }}>
+                <Text style={{ fontSize: '16px', color: '#242D36', fontWeight: 'bold', lineHeight: '1.5' }}>
+                    ② 「国家要求 100% 液冷」是误传
+                </Text>
+            <Box style={{ flexDirection: 'column', gap: '9px', padding: '16px', background: '#FFFFFF', border: '1px dashed #D8C0C0', borderRadius: '6px' }}>
+                <Text style={{ fontSize: '16px', fontWeight: 'bold', color: '#8A1E1E', lineHeight: '1.4' }}>
+                    高澜 2026 半年报原文称政策要求「100% 采用液冷」，成文 2026 年 5 月
+                </Text>
+                <Text style={{ fontSize: '14px', color: '#242D36', fontWeight: 'normal', lineHeight: '1.5' }}>
+                    我逐字核对国能发科技〔2026〕34 号（成文 2026-04-08）：<br />❌ 没有「100%」　❌ 没有「万架规模」　❌ 没有「存量风冷改造」<br />真实硬约束只有两条：发改环资〔2024〕970 号 PUE ≤ 1.25（枢纽 ≤ 1.2）；工信部「十五五」到 2030 年新建大型超大型 PUE < 1.2
+                </Text>
+            </Box>
+                <Text style={{ fontSize: '16px', color: '#242D36', fontWeight: 'bold', lineHeight: '1.5' }}>
+                    ③ 客户清单两个分类错误
+                </Text>            <Box style={{ flexDirection: 'column', gap: '7px' }}>
+                <Box style={{ flexDirection: 'row', gap: '9px', alignItems: 'flex-start' }}>
+                    <Box style={{ width: '5px', height: '5px', background: '#7896B2', marginTop: '8px', borderRadius: '3px' }} />
+                    <Text style={{ fontSize: '14px', color: '#5B6B7B', lineHeight: '1.5', flex: '1' }}>紫竹高科（原威尔泰）— 主业已变锂电池铝塑膜，<b>应剔除出散热池</b></Text>
+                </Box>                <Box style={{ flexDirection: 'row', gap: '9px', alignItems: 'flex-start' }}>
+                    <Box style={{ width: '5px', height: '5px', background: '#7896B2', marginTop: '8px', borderRadius: '3px' }} />
+                    <Text style={{ fontSize: '14px', color: '#5B6B7B', lineHeight: '1.5', flex: '1' }}>东山精密 — 主营含电子电路，<b>旧清单业务分类不符</b></Text>
+                </Box>            </Box>
+        </Box>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: '60px', right: '60px', bottom: '26px', flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+        <Text style={{ fontSize: '13px', color: '#8A97A5' }}>一手来源：半年报 / 国能发科技〔2026〕34 号 ｜ 讲稿 1.4 · 1分20秒</Text>
+        <Text style={{ fontSize: '13px', color: '#8A97A5' }}>12 / 36</Text>
+    </Box>
+</Slide>

@@ -1,0 +1,105 @@
+<Slide style={{
+    width: '1280px',
+    height: '720px',
+    padding: '56px 60px',
+    background: '#FFFFFF',
+    flexDirection: 'column',
+    gap: '20px',
+}}>
+    <Box style={{ flexDirection: 'column', gap: '12px' }}>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: '12px' }}>
+            <Box style={{ width: '30px', height: '30px', background: '#193B5B', borderRadius: '3px', justifyContent: 'center', alignItems: 'center' }}>
+                <Text style={{ fontSize: '15px', fontWeight: 'bold', color: '#FFFFFF' }}>04</Text>
+            </Box>
+            <Text style={{ fontSize: '30px', fontWeight: 'bold', color: '#193B5B', lineHeight: '1.25', flex: '1' }}>
+                AI 解决不了什么 —— 五条行业共识与一个反直觉实证
+            </Text>
+        </Box>
+        <Box style={{ height: '1px', background: '#E7ECF0', width: '100%' }} />
+    </Box>
+
+    <Box style={{ flexDirection: 'column', gap: '13px', flex: '1' }}>
+        <Text style={{ fontSize: '16px', fontWeight: 'bold', color: '#242D36' }}>
+            行业原文：AI 替代什么、不替代什么
+        </Text>
+        <Table
+            style={{ width: '100%', height: '278px' }}
+            defaultTextStyle={{ fontSize: '13px', textAlign: 'left', color: '#242D36' }}
+            defaultCellStyle={{
+                border: {
+                    left: { width: 1, color: '#E7ECF0' },
+                    right: { width: 1, color: '#E7ECF0' },
+                    top: { width: 1, color: '#E7ECF0' },
+                    bottom: { width: 1, color: '#E7ECF0' },
+                },
+                padding: '7px 12px',
+                verticalAlign: 'middle',
+            }}
+            columnWidths={[0.4, 5.6, 1.4, 0.6]}
+            cells={[
+                [
+                    { text: '#', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#193B5B' } } },
+                    { text: '原话（逐字）', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#193B5B' } } },
+                    { text: '来源', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#193B5B' } } },
+                    { text: '等级', textStyle: { bold: true, color: '#FFFFFF' }, cellStyle: { background: { color: '#193B5B' } } },
+                ],
+                [
+                    { text: 'F1' },
+                    { text: '「AI无法在报告上签字，无法在法庭上为其错误导致的工程事故负责。它没有道德罗盘，无法在性能、成本、安全与伦理之间做出符合人类价值的权衡。」' },
+                    { text: '仿真秀' },
+                    { text: '✅' },
+                ],
+                [
+                    { text: 'F2' },
+                    { text: '「AI可以给出漂亮的应力云图，但无法解释为何此处应力集中、该结果是否由数值奇异导致、边界条件假设是否合理。当结果异常时，工程师缺乏对其进行物理审校的抓手。」' },
+                    { text: '同上' },
+                    { text: '✅' },
+                ],
+                [
+                    { text: 'F3' },
+                    { text: '「AI替代的是操作，无法替代的是判断；增强的是效率，无法承担的是责任。」' },
+                    { text: '同上' },
+                    { text: '✅' },
+                ],
+                [
+                    { text: 'F5' },
+                    { text: '「大多数AI仿真项目失败不是因为技术不行，而是组织流程没有跟上。」' },
+                    { text: 'CSDN' },
+                    { text: '✅' },
+                ],
+                [
+                    { text: 'F7' },
+                    { text: '「AI预测的结果再快，工程师也不敢拿它直接出正式报告。不敢，不是不信任技术，而是没有标准支撑。」' },
+                    { text: '国产CAE转向物理AI' },
+                    { text: '✅' },
+                ],
+            ]}
+        />
+        <Box style={{ flexDirection: 'row', gap: '18px' }}>
+            <Box style={{ flex: '1', flexDirection: 'column', gap: '8px', padding: '15px', border: '1px dashed #D8C0C0', borderRadius: '6px' }}>
+                <Text style={{ fontSize: '14px', fontWeight: 'bold', color: '#8A1E1E' }}>
+                    ⭐ 反直觉实证：一汽×清华 SST-CND
+                </Text>
+                <Text style={{ fontSize: '12px', color: '#5B6B7B', lineHeight: '1.5' }}>
+                    随机森林等黑箱求解时间是基础 SST 的 30 倍（一次仿真从 6 小时变 180 小时），工程师看不懂修正逻辑也不敢用。改用 PySR 搜索数学表达式以避免黑箱，误差 1.63% → 0.30%。
+                </Text>
+            </Box>
+            <Box style={{ flex: '1', flexDirection: 'column', gap: '7px', padding: '15px', background: '#193B5B', borderRadius: '6px' }}>
+                <Text style={{ fontSize: '14px', fontWeight: 'bold', color: '#C6D5E2' }}>
+                    结论的统计版本
+                </Text>
+                <Text style={{ fontSize: '13px', fontWeight: 'bold', color: '#FFFFFF', lineHeight: '1.5' }}>
+                    3 次零失败只能证明失败率低于 63%；要证明低于 10%，需要 30 次独立任务零失败。
+                </Text>
+                <Text style={{ fontSize: '13px', color: '#C6D5E2', lineHeight: '1.5' }}>
+                    ⭐ 「AI 有效」与「AI 可交付」是两个命题，样本量要求差 10 倍。
+                </Text>
+            </Box>
+        </Box>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: '60px', right: '60px', bottom: '26px', flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+        <Text style={{ fontSize: '13px', color: '#8A97A5' }}>一手来源：取证4 F1–F15 逐字 ｜ 讲稿 五 · 3分钟</Text>
+        <Text style={{ fontSize: '13px', color: '#8A97A5' }}>5 / 36</Text>
+    </Box>
+</Slide>

@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "backend": "native",
+  "rasterEngine": "libreoffice",
+  "source": "saved",
+  "inputPath": "C:\\Users\\liuguoliang\\Desktop\\MyDocs\\400-分享和调研\\01-产品调研\\散热市场产品调研\\散热调研CEO汇报\\_tmp_patched.pptx",
+  "sourceSha256": "0bae6feb85df7c735b090c2251ddd43062d3f35b294f09a2bce0af1eec55b44f",
+  "dpi": 144,
+  "pageCount": 46,
+  "images": [
+    {
+      "index": 1,
+      "page": 12,
+      "path": "C:\\Users\\liuguoliang\\Desktop\\MyDocs\\400-分享和调研\\01-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-fcd5065c8e0e4522a2ec15a5991fe770\\render\\page-0001.png",
+      "width": 1920,
+      "height": 1081,
+      "rectangle": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 720.0666666666667
+      },
+      "byteLength": 119415
+    },
+    {
+      "index": 2,
+      "page": 14,
+      "path": "C:\\Users\\liuguoliang\\Desktop\\MyDocs\\400-分享和调研\\01-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-fcd5065c8e0e4522a2ec15a5991fe770\\render\\page-0002.png",
+      "width": 1920,
+      "height": 1081,
+      "rectangle": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 720.0666666666667
+      },
+      "byteLength": 100562
+    },
+    {
+      "index": 3,
+      "page": 15,
+      "path": "C:\\Users\\liuguoliang\\Desktop\\MyDocs\\400-分享和调研\\01-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-fcd5065c8e0e4522a2ec15a5991fe770\\render\\page-0003.png",
+      "width": 1920,
+      "height": 1081,
+      "rectangle": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 720.0666666666667
+      },
+      "byteLength": 101892
+    },
+    {
+      "index": 4,
+      "page": 21,
+      "path": "C:\\Users\\liuguoliang\\Desktop\\MyDocs\\400-分享和调研\\01-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-fcd5065c8e0e4522a2ec15a5991fe770\\render\\page-0004.png",
+      "width": 1920,
+      "height": 1081,
+      "rectangle": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 720.0666666666667
+      },
+      "byteLength": 82335
+    },
+    {
+      "index": 5,
+      "page": 22,
+      "path": "C:\\Users\\liuguoliang\\Desktop\\MyDocs\\400-分享和调研\\01-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-fcd5065c8e0e4522a2ec15a5991fe770\\render\\page-0005.png",
+      "width": 1920,
+      "height": 1081,
+      "rectangle": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 720.0666666666667
+      },
+      "byteLength": 84767
+    },
+    {
+      "index": 6,
+      "page": 24,
+      "path": "C:\\Users\\liuguoliang\\Desktop\\MyDocs\\400-分享和调研\\01-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-fcd5065c8e0e4522a2ec15a5991fe770\\render\\page-0006.png",
+      "width": 1920,
+      "height": 1081,
+      "rectangle": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 720.0666666666667
+      },
+      "byteLength": 87613
+    },
+    {
+      "index": 7,
+      "page": 29,
+      "path": "C:\\Users\\liuguoliang\\Desktop\\MyDocs\\400-分享和调研\\01-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-fcd5065c8e0e4522a2ec15a5991fe770\\render\\page-0007.png",
+      "width": 1920,
+      "height": 1081,
+      "rectangle": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 720.0666666666667
+      },
+      "byteLength": 71342
+    },
+    {
+      "index": 8,
+      "page": 30,
+      "path": "C:\\Users\\liuguoliang\\Desktop\\MyDocs\\400-分享和调研\\01-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-fcd5065c8e0e4522a2ec15a5991fe770\\render\\page-0008.png",
+      "width": 1920,
+      "height": 1081,
+      "rectangle": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 720.0666666666667
+      },
+      "byteLength": 87687
+    },
+    {
+      "index": 9,
+      "page": 31,
+      "path": "C:\\Users\\liuguoliang\\Desktop\\MyDocs\\400-分享和调研\\01-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-fcd5065c8e0e4522a2ec15a5991fe770\\render\\page-0009.png",
+      "width": 1920,
+      "height": 1081,
+      "rectangle": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 720.0666666666667
+      },
+      "byteLength": 90263
+    },
+    {
+      "index": 10,
+      "page": 37,
+      "path": "C:\\Users\\liuguoliang\\Desktop\\MyDocs\\400-分享和调研\\01-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-fcd5065c8e0e4522a2ec15a5991fe770\\render\\page-0010.png",
+      "width": 1920,
+      "height": 1081,
+      "rectangle": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 720.0666666666667
+      },
+      "byteLength": 103647
+    },
+    {
+      "index": 11,
+      "page": 40,
+      "path": "C:\\Users\\liuguoliang\\Desktop\\MyDocs\\400-分享和调研\\01-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-fcd5065c8e0e4522a2ec15a5991fe770\\render\\page-0011.png",
+      "width": 1920,
+      "height": 1081,
+      "rectangle": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 720.0666666666667
+      },
+      "byteLength": 81782
+    },
+    {
+      "index": 12,
+      "page": 41,
+      "path": "C:\\Users\\liuguoliang\\Desktop\\MyDocs\\400-分享和调研\\01-产品调研\\散热市场产品调研\\散热调研CEO汇报\\.dsh-office-fcd5065c8e0e4522a2ec15a5991fe770\\render\\page-0012.png",
+      "width": 1920,
+      "height": 1081,
+      "rectangle": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 720.0666666666667
+      },
+      "byteLength": 72366
+    }
+  ],
+  "missingFonts": []
+}

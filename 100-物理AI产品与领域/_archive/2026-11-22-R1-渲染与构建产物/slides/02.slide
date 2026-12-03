@@ -1,0 +1,71 @@
+<Slide style={{
+    width: '1280px',
+    height: '720px',
+    padding: '56px 60px',
+    background: '#FFFFFF',
+    flexDirection: 'column',
+    gap: '20px',
+}}>
+    <Box style={{ flexDirection: 'column', gap: '12px' }}>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: '12px' }}>
+            <Box style={{ width: '30px', height: '30px', background: '#193B5B', borderRadius: '3px', justifyContent: 'center', alignItems: 'center' }}>
+                <Text style={{ fontSize: '15px', fontWeight: 'bold', color: '#FFFFFF' }}></Text>
+            </Box>
+            <Text style={{ fontSize: '30px', fontWeight: 'bold', color: '#193B5B', lineHeight: '1.25', flex: '1' }}>
+                目录
+            </Text>
+        </Box>
+        <Box style={{ height: '1px', background: '#E7ECF0', width: '100%' }} />
+    </Box>
+    <Box style={{ flexDirection: 'row', gap: '28px', flex: '1' }}>
+        <Box style={{ flex: '1', flexDirection: 'column', gap: '16px' }}>
+            <Box style={{ flexDirection: 'row', gap: '14px', alignItems: 'baseline' }}>
+                <Text style={{ fontSize: '17px', fontWeight: 'bold', color: '#B07D1F' }}>01</Text>
+                <Text style={{ fontSize: '19px', color: '#242D36' }}>我推翻了我们自己的三条</Text>
+            </Box>
+            <Box style={{ flexDirection: 'row', gap: '14px', alignItems: 'baseline' }}>
+                <Text style={{ fontSize: '17px', fontWeight: 'bold', color: '#B07D1F' }}>02</Text>
+                <Text style={{ fontSize: '19px', color: '#242D36' }}>真正的问题是什么</Text>
+            </Box>
+            <Box style={{ flexDirection: 'row', gap: '14px', alignItems: 'baseline' }}>
+                <Text style={{ fontSize: '17px', fontWeight: 'bold', color: '#B07D1F' }}>03</Text>
+                <Text style={{ fontSize: '19px', color: '#242D36' }}>市场与钱在哪</Text>
+            </Box>
+            <Box style={{ flexDirection: 'row', gap: '14px', alignItems: 'baseline' }}>
+                <Text style={{ fontSize: '17px', fontWeight: 'bold', color: '#B07D1F' }}>04</Text>
+                <Text style={{ fontSize: '19px', color: '#242D36' }}>我们进不去的那道门</Text>
+            </Box>
+            <Box style={{ flexDirection: 'row', gap: '14px', alignItems: 'baseline' }}>
+                <Text style={{ fontSize: '17px', fontWeight: 'bold', color: '#B07D1F' }}>05</Text>
+                <Text style={{ fontSize: '19px', color: '#242D36' }}>我们的产品定义错在哪</Text>
+            </Box>
+        </Box>
+        <Box style={{ width: '1px', background: '#E7ECF0' }} />
+        <Box style={{ flex: '1', flexDirection: 'column', gap: '16px' }}>
+            <Box style={{ flexDirection: 'row', gap: '14px', alignItems: 'baseline' }}>
+                <Text style={{ fontSize: '17px', fontWeight: 'bold', color: '#B07D1F' }}>06</Text>
+                <Text style={{ fontSize: '19px', color: '#242D36' }}>五件我还不知道的事</Text>
+            </Box>
+            <Box style={{ flexDirection: 'row', gap: '14px', alignItems: 'baseline' }}>
+                <Text style={{ fontSize: '17px', fontWeight: 'bold', color: '#B07D1F' }}>07</Text>
+                <Text style={{ fontSize: '19px', color: '#242D36' }}>请您拍三件事</Text>
+            </Box>
+            <Box style={{ marginTop: '18px', padding: '18px', background: '#FAFBFC', border: '1px dashed #C3CDD6', borderRadius: '6px', flexDirection: 'column', gap: '9px' }}>
+                <Text style={{ fontSize: '15px', color: '#242D36', fontWeight: 'bold', lineHeight: '1.5' }}>
+                    全场 29 页 · 35 分钟
+                </Text>                <Text style={{ fontSize: '15px', color: '#5B6B7B', fontWeight: 'normal', lineHeight: '1.5' }}>
+                    每页标题与页面内容均为数据与事实陈述。
+                </Text>                <Text style={{ fontSize: '15px', color: '#5B6B7B', fontWeight: 'normal', lineHeight: '1.5' }}>
+                    所有数字带等级标注：🅐 可复核 / 🟡 需带限定。
+                </Text>                <Text style={{ fontSize: '15px', color: '#5B6B7B', fontWeight: 'normal', lineHeight: '1.5' }}>
+                    页面不含结论性断言；结论与讲稿在演讲者备注中。
+                </Text>
+            </Box>
+        </Box>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: '60px', right: '60px', bottom: '26px', flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+        <Text style={{ fontSize: '13px', color: '#8A97A5' }}>汇报结构：7 段 · 35 分钟</Text>
+        <Text style={{ fontSize: '13px', color: '#8A97A5' }}>2 / 29</Text>
+    </Box>
+</Slide>

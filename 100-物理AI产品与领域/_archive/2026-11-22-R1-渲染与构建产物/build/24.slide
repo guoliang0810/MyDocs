@@ -1,0 +1,64 @@
+<Slide style={{
+    width: '1280px',
+    height: '720px',
+    padding: '56px 60px',
+    background: '#FFFFFF',
+    flexDirection: 'column',
+    gap: '20px',
+}}>
+    <Box style={{ flexDirection: 'column', gap: '12px' }}>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: '12px' }}>
+            <Box style={{ width: '30px', height: '30px', background: '#193B5B', borderRadius: '3px', justifyContent: 'center', alignItems: 'center' }}>
+                <Text style={{ fontSize: '15px', fontWeight: 'bold', color: '#FFFFFF' }}>03</Text>
+            </Box>
+            <Text style={{ fontSize: '30px', fontWeight: 'bold', color: '#193B5B', lineHeight: '1.25', flex: '1' }}>
+                六笔液冷相关收购与国内标的出清
+            </Text>
+        </Box>
+        <Box style={{ height: '1px', background: '#E7ECF0', width: '100%' }} />
+    </Box>
+    <Box style={{ flexDirection: 'column', gap: '13px', flex: '1' }}>
+            <Table
+                style={{ width: '100%', height: '230px' }}
+                defaultTextStyle={{ fontSize: '15px', textAlign: 'left', color: '#242D36' }}
+                defaultCellStyle={{
+                    border: {
+                        left: { width: 1, color: '#E7ECF0' },
+                        right: { width: 1, color: '#E7ECF0' },
+                        top: { width: 1, color: '#E7ECF0' },
+                        bottom: { width: 1, color: '#E7ECF0' },
+                    },
+                    padding: '8px 12px',
+                    verticalAlign: 'middle',
+                }}
+                columnWidths={[1.7, 1.7, 1.4, 1.9]}
+                cells={[[{"text": "时间", "textStyle": {"bold": true, "color": "#FFFFFF"}, "cellStyle": {"background": {"color": "#193B5B"}}}, {"text": "交易", "textStyle": {"bold": true, "color": "#FFFFFF"}, "cellStyle": {"background": {"color": "#193B5B"}}}, {"text": "对价", "textStyle": {"bold": true, "color": "#FFFFFF"}, "cellStyle": {"background": {"color": "#193B5B"}}}, {"text": "倍数", "textStyle": {"bold": true, "color": "#FFFFFF"}, "cellStyle": {"background": {"color": "#193B5B"}}}], [{"text": "2025-11", "textStyle": {}, "cellStyle": {}}, {"text": "Vertiv 收 PurgeRite", "textStyle": {}, "cellStyle": {}}, {"text": "约 10 亿美元", "textStyle": {}, "cellStyle": {}}, {"text": "10.0× 2026E EBITDA", "textStyle": {}, "cellStyle": {}}], [{"text": "2025-11 公告 / 2026-03 交割", "textStyle": {}, "cellStyle": {}}, {"text": "Eaton 收 Boyd Thermal", "textStyle": {}, "cellStyle": {}}, {"text": "95 亿美元", "textStyle": {}, "cellStyle": {}}, {"text": "22.5× 2026E 调整后 EBITDA", "textStyle": {}, "cellStyle": {}}], [{"text": "2026-03", "textStyle": {}, "cellStyle": {}}, {"text": "Ecolab 收 CoolIT", "textStyle": {}, "cellStyle": {}}, {"text": "约 47.5 亿美元", "textStyle": {}, "cellStyle": {}}, {"text": "29× NTM / 24× 2027E", "textStyle": {}, "cellStyle": {}}], [{"text": "2026-08", "textStyle": {}, "cellStyle": {}}, {"text": "nVent 收 Maverick Power", "textStyle": {}, "cellStyle": {}}, {"text": "17.5 亿美元", "textStyle": {}, "cellStyle": {}}, {"text": "11.5× 2026E EBITDA", "textStyle": {}, "cellStyle": {}}], [{"text": "2026-02", "textStyle": {}, "cellStyle": {}}, {"text": "Trane 收 LiquidStack", "textStyle": {}, "cellStyle": {}}, {"text": "未披露", "textStyle": {}, "cellStyle": {}}, {"text": "未披露", "textStyle": {}, "cellStyle": {}}], [{"text": "2026-06", "textStyle": {}, "cellStyle": {}}, {"text": "春秋电子收 Asetek", "textStyle": {}, "cellStyle": {}}, {"text": "≤5.47 亿丹麦克朗", "textStyle": {}, "cellStyle": {}}, {"text": "已完成 100%，退市", "textStyle": {}, "cellStyle": {}}]]}
+            />
+        <Box style={{ flexDirection: 'row', gap: '20px', flex: '1' }}>
+            <Box style={{ flex: '1', flexDirection: 'column', gap: '9px', padding: '16px', border: '1px dashed #D8C0C0', borderRadius: '6px' }}>
+                                <Text style={{ fontSize: '15px', color: '#8A1E1E', fontWeight: 'bold', lineHeight: '1.5' }}>
+                    ★ 倍数须标注锚定年份
+                </Text>}
+                                <Text style={{ fontSize: '13px', color: '#5B6B7B', fontWeight: 'normal', lineHeight: '1.5' }}>
+                    Boyd 22.5× 锚定 2026E 调整后 EBITDA；若改用 2025 实际营收则为 8.6–9.5×。倍数与业务纯度相关，与增速无关。
+                </Text>}
+            </Box>
+            <Box style={{ flex: '1', flexDirection: 'column', gap: '9px', padding: '16px', background: '#193B5B', borderRadius: '6px' }}>
+                                <Text style={{ fontSize: '15px', color: '#C6D5E2', fontWeight: 'bold', lineHeight: '1.5' }}>
+                    国内已出清标的
+                </Text>}
+                                <Text style={{ fontSize: '14px', color: '#FFFFFF', fontWeight: 'normal', lineHeight: '1.5' }}>
+                    五洋自控 6.81 亿收柯斯宇、金富 5.71 亿、领益 8.75 亿收立敏达、奕东 6120 万、捷邦收恒钜 — 都没了。
+                </Text>}
+                                <Text style={{ fontSize: '14px', color: '#C6D5E2', fontWeight: 'normal', lineHeight: '1.5' }}>
+                    ★ A 股纯正液冷标的稀缺，剩余为 Vertiv 与台系奇鋐、双鸿。未被收购的冷板/结构件/快接头小厂构成潜在标的池（由并购公告反推）。
+                </Text>}
+            </Box>
+        </Box>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: '60px', right: '60px', bottom: '26px', flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+        <Text style={{ fontSize: '13px', color: '#8A97A5' }}>一手来源：收购方官方公告 ｜ 讲稿 3.4 · 1分钟</Text>
+        <Text style={{ fontSize: '13px', color: '#8A97A5' }}>24 / 36</Text>
+    </Box>
+</Slide>

@@ -1,0 +1,46 @@
+<Slide style={{
+    width: '1280px',
+    height: '720px',
+    padding: '56px 60px',
+    background: '#FFFFFF',
+    flexDirection: 'column',
+    justifyContent: 'space-between',
+}}>
+    <Box style={{ flexDirection: 'column', gap: '10px' }}>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: '14px' }}>
+            <Box style={{ width: '44px', height: '6px', background: '#B07D1F' }} />
+            <Text style={{ fontSize: '16px', color: '#7896B2', letterSpacing: '3px' }}>03</Text>
+        </Box>
+        <Text style={{ fontSize: '54px', fontWeight: 'bold', color: '#193B5B', lineHeight: '1.2' }}>
+            市场与钱在哪
+        </Text>
+        <Text style={{ fontSize: '20px', color: '#5B6B7B', lineHeight: '1.5', marginTop: '4px' }}>
+            这一段我加了一层投资视角的校正，因为不校正会得出方向相反的结论。
+        </Text>
+    </Box>
+
+    <Box style={{ flexDirection: 'column', gap: '20px', padding: '32px 36px', background: '#193B5B', borderRadius: '8px' }}>
+            <Box style={{ flexDirection: 'row', gap: '12px', alignItems: 'flex-start' }}>
+                <Box style={{ width: '6px', height: '6px', background: '#B07D1F', marginTop: '9px', borderRadius: '3px' }} />
+                <Text style={{ fontSize: '19px', color: '#FFFFFF', lineHeight: '1.5', flex: '1' }}>
+                    池子的边界　<span style={{ color: '#9FB6CA', fontSize: '16px' }}>3.64 亿不是目标，是排除法的靶子</span>
+                </Text>
+            </Box>
+            <Box style={{ flexDirection: 'row', gap: '12px', alignItems: 'flex-start' }}>
+                <Box style={{ width: '6px', height: '6px', background: '#B07D1F', marginTop: '9px', borderRadius: '3px' }} />
+                <Text style={{ fontSize: '19px', color: '#FFFFFF', lineHeight: '1.5', flex: '1' }}>
+                    坐标系要换　<span style={{ color: '#9FB6CA', fontSize: '16px' }}>器件级 → 机柜级液冷，漏算一半价值</span>
+                </Text>
+            </Box>
+            <Box style={{ flexDirection: 'row', gap: '12px', alignItems: 'flex-start' }}>
+                <Box style={{ width: '6px', height: '6px', background: '#B07D1F', marginTop: '9px', borderRadius: '3px' }} />
+                <Text style={{ fontSize: '19px', color: '#FFFFFF', lineHeight: '1.5', flex: '1' }}>
+                    利润池在材料与连接　<span style={{ color: '#9FB6CA', fontSize: '16px' }}>整机集成增收不增利，客户没软件预算</span>
+                </Text>
+            </Box>
+    </Box>
+    <Box style={{ position: 'absolute', left: '60px', right: '60px', bottom: '26px', flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+        <Text style={{ fontSize: '13px', color: '#8A97A5' }}>三段：7 分钟</Text>
+        <Text style={{ fontSize: '13px', color: '#8A97A5' }}>20 / 36</Text>
+    </Box>
+</Slide>

@@ -1,0 +1,67 @@
+<Slide style={{
+    width: '1280px',
+    height: '720px',
+    padding: '56px 60px',
+    background: '#FFFFFF',
+    flexDirection: 'column',
+    gap: '20px',
+}}>
+    <Box style={{ flexDirection: 'column', gap: '12px' }}>
+        <Box style={{ flexDirection: 'row', alignItems: 'center', gap: '12px' }}>
+            <Box style={{ width: '30px', height: '30px', background: '#193B5B', borderRadius: '3px', justifyContent: 'center', alignItems: 'center' }}>
+                <Text style={{ fontSize: '15px', fontWeight: 'bold', color: '#FFFFFF' }}>04</Text>
+            </Box>
+            <Text style={{ fontSize: '30px', fontWeight: 'bold', color: '#193B5B', lineHeight: '1.25', flex: '1' }}>
+                五笔采购的金额量级与验收字段形态
+            </Text>
+        </Box>
+        <Box style={{ height: '1px', background: '#E7ECF0', width: '100%' }} />
+    </Box>
+    <Box style={{ flexDirection: 'column', gap: '13px', flex: '1' }}>
+            <Table
+                style={{ width: '100%', height: '210px' }}
+                defaultTextStyle={{ fontSize: '14px', textAlign: 'left', color: '#242D36' }}
+                defaultCellStyle={{
+                    border: {
+                        left: { width: 1, color: '#E7ECF0' },
+                        right: { width: 1, color: '#E7ECF0' },
+                        top: { width: 1, color: '#E7ECF0' },
+                        bottom: { width: 1, color: '#E7ECF0' },
+                    },
+                    padding: '8px 12px',
+                    verticalAlign: 'middle',
+                }}
+                columnWidths={[1.9, 2.6, 1.6, 1.4]}
+                cells={[[{"text": "采购方", "textStyle": {"bold": true, "color": "#FFFFFF"}, "cellStyle": {"background": {"color": "#193B5B"}}}, {"text": "买什么", "textStyle": {"bold": true, "color": "#FFFFFF"}, "cellStyle": {"background": {"color": "#193B5B"}}}, {"text": "金额", "textStyle": {"bold": true, "color": "#FFFFFF"}, "cellStyle": {"background": {"color": "#193B5B"}}}, {"text": "时间", "textStyle": {"bold": true, "color": "#FFFFFF"}, "cellStyle": {"background": {"color": "#193B5B"}}}], [{"text": "南方电网科学研究院", "textStyle": {}, "cellStyle": {}}, {"text": "全自主化多物理场仿真软件", "textStyle": {}, "cellStyle": {}}, {"text": "90 万元（最高限价）", "textStyle": {}, "cellStyle": {}}, {"text": "2026-09-11", "textStyle": {}, "cellStyle": {}}], [{"text": "中国电子技术标准化研究院", "textStyle": {}, "cellStyle": {}}, {"text": "半导体和高功率器件用高性能热界面材料", "textStyle": {}, "cellStyle": {}}, {"text": "100 万元", "textStyle": {}, "cellStyle": {}}, {"text": "2026-10-30", "textStyle": {}, "cellStyle": {}}], [{"text": "一汽 P701", "textStyle": {}, "cellStyle": {}}, {"text": "P701 项目热管理性能 CFD 仿真技术采购", "textStyle": {}, "cellStyle": {}}, {"text": "22.8 万元（不含税估价）", "textStyle": {}, "cellStyle": {}}, {"text": "最迟 2028-04-30", "textStyle": {}, "cellStyle": {}}], [{"text": "清华大学", "textStyle": {}, "cellStyle": {}}, {"text": "液冷板组件及热测试载具", "textStyle": {}, "cellStyle": {}}, {"text": "18 万元（最高限价）", "textStyle": {}, "cellStyle": {}}, {"text": "清采比选 20261125", "textStyle": {}, "cellStyle": {}}], [{"text": "某部（折叠翼无人机）", "textStyle": {}, "cellStyle": {}}, {"text": "热分析与处理", "textStyle": {}, "cellStyle": {}}, {"text": "9 万元", "textStyle": {}, "cellStyle": {}}, {"text": "2024", "textStyle": {}, "cellStyle": {}}]]}
+            />
+        <Box style={{ flexDirection: 'row', gap: '20px', flex: '1' }}>
+            <Box style={{ flex: '1', flexDirection: 'column', gap: '10px', padding: '18px', background: '#193B5B', borderRadius: '6px' }}>
+                                <Text style={{ fontSize: '17px', color: '#FFFFFF', fontWeight: 'bold', lineHeight: '1.5' }}>
+                    ★ 软件形态的天花板
+                </Text>}
+                                <Text style={{ fontSize: '15px', color: '#C6D5E2', fontWeight: 'normal', lineHeight: '1.5' }}>
+                    国家级研究院多物理场软件最高限价 90 万元；该量级下一次失败交付即可吞噬全部毛利。
+                </Text>}
+                                <Text style={{ fontSize: '15px', color: '#FFFFFF', fontWeight: 'bold', lineHeight: '1.5' }}>
+                    该金额量级构成先服务后软件的约束条件。
+                </Text>}
+            </Box>
+            <Box style={{ flex: '1', flexDirection: 'column', gap: '10px', padding: '18px', border: '1px solid #D5D9DF', borderRadius: '6px' }}>
+                                <Text style={{ fontSize: '15px', color: '#242D36', fontWeight: 'bold', lineHeight: '1.5' }}>
+                    清华液冷板测试载具的验收字段清单
+                </Text>}
+                                <Text style={{ fontSize: '13px', color: '#5B6B7B', fontWeight: 'normal', lineHeight: '1.5' }}>
+                    冷板设计热负荷 700–2000 W ｜ 8 卡系统满负荷 16 kW ｜ 要求提供流量—压降曲线（ΔP–Q）与流量—热阻曲线（Rth–Q）作为基准数据 ｜ 满负荷连续稳定运行 ≥ 1 h
+                </Text>}
+                                <Text style={{ fontSize: '14px', color: '#B07D1F', fontWeight: 'bold', lineHeight: '1.5' }}>
+                    ★ 招标已写死验收字段 —— 交付物模板可对齐此结构
+                </Text>}
+            </Box>
+        </Box>
+    </Box>
+
+    <Box style={{ position: 'absolute', left: '60px', right: '60px', bottom: '26px', flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
+        <Text style={{ fontSize: '13px', color: '#8A97A5' }}>一手来源：5 份采购公告原文 ｜ 讲稿 4.3 · 1分30秒</Text>
+        <Text style={{ fontSize: '13px', color: '#8A97A5' }}>23 / 29</Text>
+    </Box>
+</Slide>

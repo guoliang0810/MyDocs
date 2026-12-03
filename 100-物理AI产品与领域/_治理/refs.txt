@@ -1,0 +1,6 @@
+040-产品调研\散热市场产品调研\散热调研CEO汇报\DESIGN.md:1: # DESIGN.md — 散热调研 CEO 汇报（35 分钟高密度版）
+040-产品调研\散热市场产品调研\散热调研CEO汇报\DESIGN.md:96: **重生成**：`python build_deck.py`（依赖 `deck_lib.py`；环境变量 `DECK_OUT` 可改输出路径）。数据源只用 `../03-散热调研结论层.md`。
+040-产品调研\散热市场产品调研\散热调研CEO汇报\DESIGN.md:104: | 文件 | `散热市场调研-2026-11-集群版.pptx`；脚本 `build_deck_market.py` |
+040-产品调研\散热市场产品调研\散热调研CEO汇报\DESIGN.md:108: | 重生成 | `python build_deck_market.py`；`DECK_OUT` 可改输出路径 |
+040-产品调研\散热市场产品调研\散热调研CEO汇报\DESIGN.md:114: | 文件 | `散热调研CEO汇报-2026-11-能力对齐版.pptx`；脚本 `build_deck_ceo_v5.py` |
+040-产品调研\散热市场产品调研\散热调研CEO汇报\DESIGN.md:119: | 重生成 | `python build_deck_ceo_v5.py`（`DECK_OUT` 可改输出路径） |
